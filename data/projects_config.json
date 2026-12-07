@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "app_name": "esd-arp-navigator",
+  "default_project": "ncrmp_occ",
+  "project_groups": [
+    {
+      "id": "ncrmp_occ",
+      "title": "NCRMP Fixed Climate Stations (OCC)",
+      "short_name": "NCRMP OCC",
+      "badge_color": "#0284c7",
+      "description": "Long-term ocean climate and acidification monitoring stations featuring intensive multi-suite instrumentation across the Pacific.",
+      "site_data_url": "data/occ_sites.geojson",
+      "accession_filter_prefix": "OCC - ",
+      "supported_suites": [
+        { "id": "STR", "label": "STR (Subsurface Temp)", "tag": "OCC - STR" },
+        { "id": "CAUs/BMUs", "label": "CAUs & BMUs", "tag": "OCC - CAUs/BMUs" },
+        { "id": "CTD", "label": "CTD Casts", "tag": "OCC - CTD" },
+        { "id": "Diel Suite", "label": "Diel Suite", "tag": "OCC - Diel Suite" },
+        { "id": "H2O", "label": "Water Chemistry", "tag": "OCC - H2O" },
+        { "id": "CB", "label": "Carbonate Budget", "tag": "OCC - CB" }
+      ],
+      "benthic_suites": [
+        { "id": "Photoquad", "label": "Photoquad Imagery", "tag": "Benthic - Photoquad Imagery" },
+        { "id": "SfM", "label": "SfM 3D Imagery", "tag": "Benthic - SfM Imagery" }
+      ],
+      "external_links": {
+        "optics_portal": "https://github.com/MichaelAkridge-NOAA/optics-data-viewer",
+        "master_inport": "https://www.fisheries.noaa.gov/inport/item/71813"
+      }
+    },
+    {
+      "id": "crcp_lbsp",
+      "title": "LBSP: Land-Based Sources of Pollution",
+      "short_name": "LBSP Samoa",
+      "badge_color": "#d97706",
+      "description": "Targeted ridge-to-reef monitoring tracking watershed sediment and water quality mitigation in American Samoa (Faga'alu & Vatia).",
+      "site_data_url": "data/lbsp_sites.geojson",
+      "accession_filter_prefix": "LBSP - ",
+      "supported_suites": [
+        { "id": "Water Chemistry", "label": "Water Chemistry / Nutrients", "tag": "LBSP - Water Chemistry" },
+        { "id": "Benthic Cover", "label": "Benthic Cover", "tag": "LBSP - Benthic Cover" }
+      ]
+    },
+    {
+      "id": "crcp_special",
+      "title": "Special CRCP & Priority Initiatives",
+      "short_name": "Special Initiatives",
+      "badge_color": "#059669",
+      "description": "Targeted ecological resilience studies including cryptic diversity (ARMS), bleaching response, and marine debris.",
+      "site_data_url": "data/special_projects_sites.geojson",
+      "accession_filter_prefix": null,
+      "supported_suites": [
+        { "id": "Cryptic Diversity", "label": "Cryptic Diversity (ARMS)", "tag": "Cryptic Diversity" },
+        { "id": "Bleaching Data", "label": "Bleaching Response", "tag": "Bleaching Data" },
+        { "id": "Marine Debris", "label": "Marine Debris", "tag": "Marine Debris" },
+        { "id": "Kahekili", "label": "Kahekili HMA", "tag": "Kahekili - Imagery & Data" }
+      ]
+    }
+  ]
+}
