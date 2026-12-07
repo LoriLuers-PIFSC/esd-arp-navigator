@@ -1,28 +1,37 @@
 # esd-arp-navigator
 
-## Overview
-**esd-arp-navigator** is a high-performance, client-side geospatial web portal designed to showcase scientific datasets collected by the Ecosystem Sciences Division (ESD) Archipelago Research Program (ARP) across the Pacific (American Samoa, Mariana Archipelago, Main Hawaiian Islands, Northwestern Hawaiian Islands, and Pacific Remote Island Areas).
+![Dashboard Screenshot](./images/screenshot.png)
+<!-- Replace ./images/screenshot.png with your screenshot file name in the /images folder -->
 
-The portal serves as an interactive map and project portfolio viewer that allows researchers, managers, and partners to:
-- **Discover Research Stations:** Explore long-term National Coral Reef Monitoring Program (NCRMP) Ocean and Climate Change (OCC) fixed stations, Land-Based Sources of Pollution (LBSP) priority watersheds, and targeted Coral Reef Conservation Program (CRCP) initiatives.
-- **Inspect Monitoring Instrumentation & Suites:** Filter and view stations equipped with Subsurface Temperature Recorders (STR), Calcification & Bioerosion Monitoring Units (CAUs/BMUs), CTD and water chemistry sampling, Diel suites, Carbonate Budget surveys, and benthic imagery.
-- **Direct Archive & Metadata Integration:** Dynamically link research locations to regional NOAA InPort metadata catalog items and direct National Centers for Environmental Information (NCEI) accession download landing pages.
-- **Connect 3D Photogrammetry:** Deep-link directly to external visual tools, including the [Optics Data Viewer](https://github.com/MichaelAkridge-NOAA/optics-data-viewer), for interactive 3D point cloud and Structure-from-Motion (SfM) model exploration.
-- **Zero-Server-Cost Architecture:** Built entirely as a static web application hosted on GitHub Pages, eliminating server wake-up lag and cold-start delays.
+## Overview
+**esd-arp-navigator** is a static web map dashboard for exploring marine research sites and data packages from the Archipelago Research Program (ARP) at NOAA PIFSC Ecosystem Sciences Division (ESD).
+
+The tool provides an interactive map interface to browse PIFSC ESD ARP datasets. Selecting a project and clicking a site opens a sidebar with station details, instrument suite summaries, direct links to regional InPort metadata records, and download links for archived NCEI data packages.
+
+### Currently Supported Datasets
+* **NCRMP OCC Fixed Sites:** 876 long-term climate monitoring stations with records for:
+  * Subsurface Temperature Recorders (STR)
+  * Calcification & Bioerosion Monitoring Units (CAU/BMU)
+  * CTD casts & water chemistry (H2O)
+  * Diel suites & Carbonate Budget (CB)
+  * Benthic photoquads & SfM photogrammetry (links out to the Optics Data Viewer)
+* **Targeted Projects (in progress / modular):**
+  * Land-Based Sources of Pollution (LBSP) monitoring in American Samoa (Faga'alu, Vatia)
+  * Special CRCP initiatives (ARMS cryptic diversity, bleaching surveys, marine debris)
+
+The site is built with MapLibre GL JS and vanilla JavaScript. It runs entirely in the browser and is hosted via GitHub Pages, requiring no backend servers or database connections.
 
 ## Prerequisites
-To run, develop, or build datasets for this repository locally, you will need:
-- A modern web browser supporting WebGL (e.g., Google Chrome, Mozilla Firefox, Microsoft Edge, Safari)
-- [Git](https://git-scm.com/) installed on your machine
-- [Python 3.9+](https://www.python.org/) (optional, required only for local HTTP serving or running data ETL preprocessing scripts)
-  - Python packages for data processing: `pandas`, `geopandas` (optional)
+* A standard modern web browser (Chrome, Firefox, Safari, Edge)
+* [Git](https://git-scm.com/)
+* Optional (for local testing or running data build scripts):
+  * Python 3.9+ with `pandas`
 
 ## Installing
 
-### 1. Clone the Repository
-Clone the repository to your local development machine using Git:
+### 1. Clone the repository
 ```bash
-git clone [suspicious link removed]
+git clone https://github.com/LoriLuers-PIFSC/esd-arp-navigator.git
 cd esd-arp-navigator
 ```
 ## Resources
