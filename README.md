@@ -4,7 +4,7 @@
 <!-- Replace ./images/screenshot.png with your screenshot file name in the /images folder -->
 
 ## Overview
-**esd-arp-navigator** is a static web map dashboard for exploring marine research sites and data packages from the Archipelago Research Program (ARP) at NOAA PIFSC Ecosystem Sciences Division (ESD).
+**esd-arp-navigator** is a static web map dashboard for exploring marine research sites and data packages from the Archipelagic Research Program (ARP) at NOAA PIFSC Ecosystem Sciences Division (ESD).
 
 The tool provides an interactive map interface to browse PIFSC ESD ARP datasets. Selecting a project and clicking a site opens a sidebar with station details, instrument suite summaries, direct links to regional InPort metadata records, and download links for archived NCEI data packages.
 
