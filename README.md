@@ -1,6 +1,6 @@
 # esd-arp-navigator
 
-![Dashboard Screenshot](./images/screenshot.png)
+![Dashboard Screenshot](./images/ncrmp_occ_screenshot.png)
 <!-- Replace ./images/screenshot.png with your screenshot file name in the /images folder -->
 
 ## Overview
