@@ -33,7 +33,7 @@
       "title": "LBSP: Land-Based Sources of Pollution",
       "short_name": "LBSP Samoa",
       "badge_color": "#d97706",
-      "description": "Targeted ridge-to-reef monitoring tracking watershed sediment and water quality mitigation in American Samoa (Faga'alu & Vatia).",
+      "description": "Targeted ridge-to-reef monitoring tracking watershed sediment and water quality mitigation in American Samoa.",
       "site_data_url": "data/lbsp_sites.geojson",
       "accession_filter_prefix": "LBSP - ",
       "supported_suites": [

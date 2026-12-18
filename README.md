@@ -15,8 +15,8 @@ The tool provides an interactive map interface to browse PIFSC ESD ARP datasets.
   * CTD casts & water chemistry (H2O)
   * Diel suites & Carbonate Budget (CB)
   * Benthic photoquads & SfM photogrammetry (links out to the Optics Data Viewer)
+* **Land-Based Sources of Pollution (LBSP):** monitoring sites across watersheds in American Samoa.
 * **Targeted Projects (in progress / modular):**
-  * Land-Based Sources of Pollution (LBSP) monitoring in American Samoa (Faga'alu, Vatia)
   * Special CRCP initiatives (ARMS cryptic diversity, bleaching surveys, marine debris)
 
 The site is built with MapLibre GL JS and vanilla JavaScript. It runs entirely in the browser and is hosted via GitHub Pages, requiring no backend servers or database connections.
@@ -39,10 +39,11 @@ cd esd-arp-navigator
 
 After updating `source/LBSP_SITES.csv`, regenerate the map data from the repository root:
 
-```bash
-python scripts/etl_lbsp_sites.py
+```powershell
+py scripts\etl_lbsp_sites.py
 ```
 
+On macOS or Linux, use `python3 scripts/etl_lbsp_sites.py` instead.
 The script uses Python's standard library and writes `data/lbsp_sites.geojson`.
 Commit both the updated CSV and GeoJSON to publish the changes on GitHub Pages.
 

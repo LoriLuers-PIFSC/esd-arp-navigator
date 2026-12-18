@@ -9,7 +9,12 @@ from pathlib import Path
 def run_etl(input_csv, output_geojson):
     features = []
     with open(input_csv, newline="", encoding="utf-8-sig") as source:
-        for line, row in enumerate(csv.DictReader(source), start=2):
+        reader = csv.DictReader(source)
+        required = {"SITE", "LATITUDE", "LONGITUDE", "YEAR", "MISSIONID", "REGION", "WATERSHED"}
+        missing = required - set(reader.fieldnames or [])
+        if missing:
+            raise ValueError(f"Missing LBSP columns: {', '.join(sorted(missing))}")
+        for line, row in enumerate(reader, start=2):
             try:
                 longitude = float(row["LONGITUDE"])
                 latitude = float(row["LATITUDE"])
