@@ -34,6 +34,18 @@ The site is built with MapLibre GL JS and vanilla JavaScript. It runs entirely i
 git clone https://github.com/LoriLuers-PIFSC/esd-arp-navigator.git
 cd esd-arp-navigator
 ```
+
+### Update LBSP sites
+
+After updating `source/LBSP_SITES.csv`, regenerate the map data from the repository root:
+
+```bash
+python scripts/etl_lbsp_sites.py
+```
+
+The script uses Python's standard library and writes `data/lbsp_sites.geojson`.
+Commit both the updated CSV and GeoJSON to publish the changes on GitHub Pages.
+
 ## Resources
 
 ## Version Control Platform

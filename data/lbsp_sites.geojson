@@ -1,0 +1,652 @@
+{
+  "type": "FeatureCollection",
+  "totalFeatures": 38,
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.669158,
+          -14.278604
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6002",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.666576,
+          -14.273628
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6008",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.66486,
+          -14.272904
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6010",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.667487,
+          -14.272261
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6013",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.665036,
+          -14.273752
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6014",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.666864,
+          -14.276075
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6015",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.666355,
+          -14.281697
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6016",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.666603,
+          -14.271722
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6030",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.665989,
+          -14.272356
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6031",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.667544,
+          -14.273173
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6036",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.666273,
+          -14.27496
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6044",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.66785,
+          -14.27678
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6049",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.667232,
+          -14.279647
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6052",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.667172,
+          -14.281006
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6054",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.66545,
+          -14.284707
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6057",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.665191,
+          -14.285336
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6058",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.664881,
+          -14.286677
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6059",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.665194,
+          -14.288051
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6060",
+        "year": 2022,
+        "mission_id": "MP2206",
+        "region": "SAMOA",
+        "watershed": "Aua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.710779,
+          -14.323287
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6095",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.710701,
+          -14.324038
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6096",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.709274,
+          -14.324439
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6097",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.708357,
+          -14.323942
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6098",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.706108,
+          -14.323615
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6100",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.705346,
+          -14.323744
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6101",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.705223,
+          -14.323595
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6102",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.707754,
+          -14.324382
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6103",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.700951,
+          -14.318511
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6104",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.707887,
+          -14.323923
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6105",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.710835,
+          -14.323579
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6106",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.701005,
+          -14.318869
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6107",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.69994,
+          -14.31784
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6108",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.700474,
+          -14.318036
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6109",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.700995,
+          -14.319581
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6111",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.70089,
+          -14.320301
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6112",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.700722,
+          -14.320972
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6113",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.701047,
+          -14.321542
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6114",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.701528,
+          -14.321857
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6115",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.701832,
+          -14.322361
+        ]
+      },
+      "properties": {
+        "site_id": "TUT-6116",
+        "year": 2024,
+        "mission_id": "MP2502",
+        "region": "SAMOA",
+        "watershed": "Nuuuli"
+      }
+    }
+  ]
+}
