@@ -16,10 +16,13 @@ The tool provides an interactive map interface to browse PIFSC ESD ARP datasets.
   * Diel suites & Carbonate Budget (CB)
   * Benthic photoquads & SfM photogrammetry (links out to the Optics Data Viewer)
 * **Land-Based Sources of Pollution (LBSP):** monitoring sites across watersheds in American Samoa.
+* **Fish nSPC, Diel Suite, and Carbonate Budget:** survey or deployment records, with regional archive links.
 * **Targeted Projects (in progress / modular):**
   * Special CRCP initiatives (ARMS cryptic diversity, bleaching surveys, marine debris)
 
-The site is built with MapLibre GL JS and vanilla JavaScript. It runs entirely in the browser and is hosted via GitHub Pages, requiring no backend servers or database connections.
+The site is built with MapLibre GL JS, Esri World Imagery, and vanilla JavaScript. It runs entirely in the browser and is hosted via GitHub Pages, requiring no backend servers or database connections.
+
+For a new project, see [How to add a dataset](how-to-add-data.md).
 
 ## Prerequisites
 * A standard modern web browser (Chrome, Firefox, Safari, Edge)
@@ -37,15 +40,40 @@ cd esd-arp-navigator
 
 ### Update LBSP sites
 
-After updating `source/LBSP_SITES.csv`, regenerate the map data from the repository root:
+After updating `source/LBSP_SITES.csv`, open `scripts/etl_lbsp_sites.py` in
+VS Code and select **Run Python File**. Alternatively, run it from the
+repository root with a Python interpreter on your PATH:
 
 ```powershell
-py scripts\etl_lbsp_sites.py
+python scripts\etl_lbsp_sites.py
 ```
 
 On macOS or Linux, use `python3 scripts/etl_lbsp_sites.py` instead.
 The script uses Python's standard library and writes `data/lbsp_sites.geojson`.
 Commit both the updated CSV and GeoJSON to publish the changes on GitHub Pages.
+
+The Site Year filter uses the `year` property in each project's GeoJSON.
+LBSP gets this from the CSV's `YEAR` column. OCC currently has no year data;
+if a `YEAR` column is added to its source CSV, rerun `scripts/etl_occ_sites.py`
+(requires `pandas`) and publish the resulting GeoJSON. Sites without a year
+remain visible under All Years but are excluded when a specific year is selected.
+
+### Update fish, diel suite, or carbonate budget records
+
+After updating the corresponding CSV in `source`, run
+`scripts/etl_project_sites.py` using VS Code's **Run Python File** or:
+
+```powershell
+python scripts\etl_project_sites.py
+```
+
+This standard-library script rebuilds all three GeoJSON files. To rebuild just
+one, pass `fish`, `diel`, or `carbonate` as an argument. Each CSV row is a
+survey or deployment record; repeated site IDs are retained. Records missing
+both coordinates are reported and omitted from the map. Regional archive
+matches do not establish that an archive contains the selected record.
+When points overlap, select a record from the list in the site details.
+Commit updated source and GeoJSON files to publish them.
 
 ## Resources
 

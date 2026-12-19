@@ -42,6 +42,30 @@
       ]
     },
     {
+      "id": "fish_nspc",
+      "title": "Fish Surveys (nSPC)",
+      "short_name": "Fish nSPC",
+      "description": "Reef fish stationary point count survey records.",
+      "site_data_url": "data/fish_nspc_sites.geojson",
+      "accession_project_titles": ["Fish SPC"]
+    },
+    {
+      "id": "diel_suite",
+      "title": "Diel Suite Deployments",
+      "short_name": "Diel Suite",
+      "description": "Ocean climate diel suite deployment records.",
+      "site_data_url": "data/diel_suite_sites.geojson",
+      "accession_project_titles": ["OCC - Diel Suite"]
+    },
+    {
+      "id": "carbonate_budget",
+      "title": "Carbonate Budget Surveys",
+      "short_name": "Carbonate Budget",
+      "description": "Carbonate budget survey records at climate stations.",
+      "site_data_url": "data/carb_budgets_sites.geojson",
+      "accession_project_titles": ["OCC - CB"]
+    },
+    {
       "id": "crcp_special",
       "title": "Special CRCP & Priority Initiatives",
       "short_name": "Special Initiatives",

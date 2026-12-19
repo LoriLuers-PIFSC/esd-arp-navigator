@@ -1,0 +1,1734 @@
+{
+  "type": "FeatureCollection",
+  "totalFeatures": 64,
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -169.67419,
+          -14.15754
+        ]
+      },
+      "properties": {
+        "region": "AMSM",
+        "regioncode": "SAMOA",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Ofu & Olosega",
+        "locationcode": "OFU",
+        "occ_siteid": "OCC-OFU-002",
+        "latitude": "-14.15754",
+        "longitude": "-169.67419",
+        "depth_m": "14.6",
+        "localdate": "2026-06-06",
+        "site_id": "OCC-OFU-002",
+        "region_name": "American Samoa",
+        "accession_region": "AMSM",
+        "island": "Ofu & Olosega"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.17467,
+          21.59095
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "MP2404_OAH",
+        "location": "Oahu",
+        "locationcode": "OAH",
+        "occ_siteid": "OCC-OAH-002",
+        "latitude": "21.59095",
+        "longitude": "-158.17467",
+        "depth_m": "14",
+        "localdate": "2024-06-07",
+        "site_id": "OCC-OAH-002",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Oahu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -175.86167,
+          27.94055
+        ]
+      },
+      "properties": {
+        "region": "NWHI",
+        "regioncode": "NWHI",
+        "year": 2024,
+        "cruise_id": "SE2406_NWHI",
+        "location": "Pearl & Hermes",
+        "locationcode": "PHR",
+        "occ_siteid": "OCC-PHR-002",
+        "latitude": "27.94055",
+        "longitude": "-175.86167",
+        "depth_m": "15.8",
+        "localdate": "2024-08-25",
+        "site_id": "OCC-PHR-002",
+        "region_name": "Northwestern Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Pearl & Hermes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.68977,
+          15.15638
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Saipan",
+        "locationcode": "SAI",
+        "occ_siteid": "OCC-SAI-012",
+        "latitude": "15.15638",
+        "longitude": "145.68977",
+        "depth_m": "12.5",
+        "localdate": "2025-05-14",
+        "site_id": "OCC-SAI-012",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Saipan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.69742,
+          13.47675
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Guam",
+        "locationcode": "GUA",
+        "occ_siteid": "OCC-GUA-026",
+        "latitude": "13.47675",
+        "longitude": "144.69742",
+        "depth_m": "11.9",
+        "localdate": "2025-05-09",
+        "site_id": "OCC-GUA-026",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Guam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.643341,
+          13.443624
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Guam",
+        "locationcode": "GUA",
+        "occ_siteid": "OCC-GUA-024",
+        "latitude": "13.443624",
+        "longitude": "144.643341",
+        "depth_m": "7.3",
+        "localdate": "2025-06-28",
+        "site_id": "OCC-GUA-024",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Guam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.067,
+          21.2903
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "MP2404_OAH",
+        "location": "Oahu",
+        "locationcode": "OAH",
+        "occ_siteid": "OCC-OAH-038",
+        "latitude": "21.2903",
+        "longitude": "-158.067",
+        "depth_m": "9.5",
+        "localdate": "2024-05-30",
+        "site_id": "OCC-OAH-038",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Oahu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -162.13318,
+          5.88323
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Palmyra",
+        "locationcode": "PAL",
+        "occ_siteid": "OCC-PAL-017",
+        "latitude": "5.88323",
+        "longitude": "-162.13318",
+        "depth_m": "14.9",
+        "localdate": "2026-04-20",
+        "site_id": "OCC-PAL-017",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Palmyra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.06422,
+          21.08295
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "SE2406_MHI",
+        "location": "Molokai",
+        "locationcode": "MOL",
+        "occ_siteid": "OCC-MOL-006",
+        "latitude": "21.08295",
+        "longitude": "-157.06422",
+        "depth_m": "16.2",
+        "localdate": "2024-07-21",
+        "site_id": "OCC-MOL-006",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Molokai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.3781,
+          28.40905
+        ]
+      },
+      "properties": {
+        "region": "NWHI",
+        "regioncode": "NWHI",
+        "year": 2024,
+        "cruise_id": "SE2406_NWHI",
+        "location": "Kure",
+        "locationcode": "KUR",
+        "occ_siteid": "OCC-KUR-013",
+        "latitude": "28.40905",
+        "longitude": "-178.3781",
+        "depth_m": "15.2",
+        "localdate": "2024-08-21",
+        "site_id": "OCC-KUR-013",
+        "region_name": "Northwestern Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Kure"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.783,
+          21.47979
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "MP2404_OAH",
+        "location": "Oahu",
+        "locationcode": "OAH",
+        "occ_siteid": "OCC-OAH-005",
+        "latitude": "21.47979",
+        "longitude": "-157.783",
+        "depth_m": "12.5",
+        "localdate": "2024-06-06",
+        "site_id": "OCC-OAH-005",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Oahu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.560336,
+          20.600355
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "SE2406_MHI",
+        "location": "Kahoolawe",
+        "locationcode": "KAH",
+        "occ_siteid": "OCC-KAH-001",
+        "latitude": "20.600355",
+        "longitude": "-156.560336",
+        "depth_m": "9.8",
+        "localdate": "2024-07-15",
+        "site_id": "OCC-KAH-001",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Kahoolawe"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -171.09099,
+          -11.05861
+        ]
+      },
+      "properties": {
+        "region": "AMSM",
+        "regioncode": "SAMOA",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Swains",
+        "locationcode": "SWA",
+        "occ_siteid": "OCC-SWA-007",
+        "latitude": "-11.05861",
+        "longitude": "-171.09099",
+        "depth_m": "14.3",
+        "localdate": "2026-07-10",
+        "site_id": "OCC-SWA-007",
+        "region_name": "American Samoa",
+        "accession_region": "AMSM",
+        "island": "Swains"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.933,
+          21.2981
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "MP2404_OAH",
+        "location": "Oahu",
+        "locationcode": "OAH",
+        "occ_siteid": "OCC-OAH-040",
+        "latitude": "21.2981",
+        "longitude": "-157.933",
+        "depth_m": "11",
+        "localdate": "2024-06-04",
+        "site_id": "OCC-OAH-040",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Oahu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.47988,
+          0.1883
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Baker",
+        "locationcode": "BAK",
+        "occ_siteid": "OCC-BAK-008",
+        "latitude": "0.1883",
+        "longitude": "-176.47988",
+        "depth_m": "14.6",
+        "localdate": "2026-07-15",
+        "site_id": "OCC-BAK-008",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Baker"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -169.50099,
+          -14.25756
+        ]
+      },
+      "properties": {
+        "region": "AMSM",
+        "regioncode": "SAMOA",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Tau",
+        "locationcode": "TAU",
+        "occ_siteid": "OCC-TAU-011",
+        "latitude": "-14.25756",
+        "longitude": "-169.50099",
+        "depth_m": "14.3",
+        "localdate": "2026-05-27",
+        "site_id": "OCC-TAU-011",
+        "region_name": "American Samoa",
+        "accession_region": "AMSM",
+        "island": "Tau"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -162.38796,
+          6.43883
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Kingman",
+        "locationcode": "KIN",
+        "occ_siteid": "OCC-KIN-002",
+        "latitude": "6.43883",
+        "longitude": "-162.38796",
+        "depth_m": "14.3",
+        "localdate": "2026-04-27",
+        "site_id": "OCC-KIN-002",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Kingman"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -162.34211,
+          6.39252
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Kingman",
+        "locationcode": "KIN",
+        "occ_siteid": "OCC-KIN-005",
+        "latitude": "6.39252",
+        "longitude": "-162.34211",
+        "depth_m": "7",
+        "localdate": "2026-04-28",
+        "site_id": "OCC-KIN-005",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Kingman"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.99438,
+          25.98711
+        ]
+      },
+      "properties": {
+        "region": "NWHI",
+        "regioncode": "NWHI",
+        "year": 2024,
+        "cruise_id": "SE2406_NWHI",
+        "location": "Lisianski",
+        "locationcode": "LIS",
+        "occ_siteid": "OCC-LIS-013",
+        "latitude": "25.98711",
+        "longitude": "-173.99438",
+        "depth_m": "14.6",
+        "localdate": "2024-08-14",
+        "site_id": "OCC-LIS-013",
+        "region_name": "Northwestern Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Lisianski"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.68121,
+          13.46748
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Guam",
+        "locationcode": "GUA",
+        "occ_siteid": "OCC-GUA-025",
+        "latitude": "13.46748",
+        "longitude": "144.68121",
+        "depth_m": "12.5",
+        "localdate": "2025-05-11",
+        "site_id": "OCC-GUA-025",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Guam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.6162,
+          0.81991
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Howland",
+        "locationcode": "HOW",
+        "occ_siteid": "OCC-HOW-001",
+        "latitude": "0.81991",
+        "longitude": "-176.6162",
+        "depth_m": "12.8",
+        "localdate": "2026-07-19",
+        "site_id": "OCC-HOW-001",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Howland"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.99706,
+          26.07841
+        ]
+      },
+      "properties": {
+        "region": "NWHI",
+        "regioncode": "NWHI",
+        "year": 2024,
+        "cruise_id": "SE2406_NWHI",
+        "location": "Lisianski",
+        "locationcode": "LIS",
+        "occ_siteid": "OCC-LIS-002",
+        "latitude": "26.07841",
+        "longitude": "-173.99706",
+        "depth_m": "14",
+        "localdate": "2024-08-16",
+        "site_id": "OCC-LIS-002",
+        "region_name": "Northwestern Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Lisianski"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.34711,
+          28.45291
+        ]
+      },
+      "properties": {
+        "region": "NWHI",
+        "regioncode": "NWHI",
+        "year": 2024,
+        "cruise_id": "SE2406_NWHI",
+        "location": "Kure",
+        "locationcode": "KUR",
+        "occ_siteid": "OCC-KUR-002",
+        "latitude": "28.45291",
+        "longitude": "-178.34711",
+        "depth_m": "14.3",
+        "localdate": "2024-08-19",
+        "site_id": "OCC-KUR-002",
+        "region_name": "Northwestern Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Kure"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -175.88199,
+          27.7824
+        ]
+      },
+      "properties": {
+        "region": "NWHI",
+        "regioncode": "NWHI",
+        "year": 2024,
+        "cruise_id": "SE2406_NWHI",
+        "location": "Pearl & Hermes",
+        "locationcode": "PHR",
+        "occ_siteid": "OCC-PHR-012",
+        "latitude": "27.7824",
+        "longitude": "-175.88199",
+        "depth_m": "13.7",
+        "localdate": "2024-08-24",
+        "site_id": "OCC-PHR-012",
+        "region_name": "Northwestern Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Pearl & Hermes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.86533,
+          21.28842
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "MP2404_OAH",
+        "location": "Oahu",
+        "locationcode": "OAH",
+        "occ_siteid": "OCC-OAH-010",
+        "latitude": "21.28842",
+        "longitude": "-157.86533",
+        "depth_m": "12.2",
+        "localdate": "2024-05-29",
+        "site_id": "OCC-OAH-010",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Oahu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.60713,
+          20.804504
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "SE2406_MHI",
+        "location": "Maui",
+        "locationcode": "MAI",
+        "occ_siteid": "OCC-MAI-017",
+        "latitude": "20.804504",
+        "longitude": "-156.60713",
+        "depth_m": "10.7",
+        "localdate": "2024-07-04",
+        "site_id": "OCC-MAI-017",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Maui"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.64871,
+          18.80745
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Agrihan",
+        "locationcode": "AGR",
+        "occ_siteid": "OCC-AGR-001",
+        "latitude": "18.80745",
+        "longitude": "145.64871",
+        "depth_m": "14",
+        "localdate": "2025-06-22",
+        "site_id": "OCC-AGR-001",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Agrihan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.6205,
+          0.7989
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Howland",
+        "locationcode": "HOW",
+        "occ_siteid": "OCC-HOW-005",
+        "latitude": "0.7989",
+        "longitude": "-176.6205",
+        "depth_m": "13.7",
+        "localdate": "2026-07-19",
+        "site_id": "OCC-HOW-005",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Howland"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.60291,
+          14.99062
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Tinian",
+        "locationcode": "TIN",
+        "occ_siteid": "OCC-TIN-005",
+        "latitude": "14.99062",
+        "longitude": "145.60291",
+        "depth_m": "10.1",
+        "localdate": "2025-06-13",
+        "site_id": "OCC-TIN-005",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Tinian"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -168.16873,
+          -14.54867
+        ]
+      },
+      "properties": {
+        "region": "AMSM",
+        "regioncode": "SAMOA",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Rose",
+        "locationcode": "ROS",
+        "occ_siteid": "OCC-ROS-010",
+        "latitude": "-14.54867",
+        "longitude": "-168.16873",
+        "depth_m": "14.9",
+        "localdate": "2026-06-07",
+        "site_id": "OCC-ROS-010",
+        "region_name": "American Samoa",
+        "accession_region": "AMSM",
+        "island": "Rose"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.2247,
+          20.03567
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Maug",
+        "locationcode": "MAU",
+        "occ_siteid": "OCC-MAU-002",
+        "latitude": "20.03567",
+        "longitude": "145.2247",
+        "depth_m": "13.7",
+        "localdate": "2025-05-24",
+        "site_id": "OCC-MAU-002",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Maug"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.65132,
+          15.03461
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Tinian",
+        "locationcode": "TIN",
+        "occ_siteid": "OCC-TIN-002",
+        "latitude": "15.03461",
+        "longitude": "145.65132",
+        "depth_m": "17.9",
+        "localdate": "2025-06-14",
+        "site_id": "OCC-TIN-002",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Tinian"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -168.14581,
+          -14.53875
+        ]
+      },
+      "properties": {
+        "region": "AMSM",
+        "regioncode": "SAMOA",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Rose",
+        "locationcode": "ROS",
+        "occ_siteid": "OCC-ROS-002",
+        "latitude": "-14.53875",
+        "longitude": "-168.14581",
+        "depth_m": "15.5",
+        "localdate": "2026-05-29",
+        "site_id": "OCC-ROS-002",
+        "region_name": "American Samoa",
+        "accession_region": "AMSM",
+        "island": "Rose"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.86041,
+          20.26822
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "SE2406_MHI",
+        "location": "Hawaii",
+        "locationcode": "HAW",
+        "occ_siteid": "OCC-HAW-002",
+        "latitude": "20.26822",
+        "longitude": "-155.86041",
+        "depth_m": "14",
+        "localdate": "2024-07-06",
+        "site_id": "OCC-HAW-002",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Hawaii"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.90028,
+          19.2443
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "SE2406_MHI",
+        "location": "Hawaii",
+        "locationcode": "HAW",
+        "occ_siteid": "OCC-HAW-010",
+        "latitude": "19.2443",
+        "longitude": "-155.90028",
+        "depth_m": "14.3",
+        "localdate": "2024-07-05",
+        "site_id": "OCC-HAW-010",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Hawaii"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -166.29107,
+          23.87815
+        ]
+      },
+      "properties": {
+        "region": "NWHI",
+        "regioncode": "NWHI",
+        "year": 2024,
+        "cruise_id": "SE2406_NWHI",
+        "location": "French Frigate",
+        "locationcode": "FFS",
+        "occ_siteid": "OCC-FFS-002",
+        "latitude": "23.87815",
+        "longitude": "-166.29107",
+        "depth_m": "17.7",
+        "localdate": "2024-08-08",
+        "site_id": "OCC-FFS-002",
+        "region_name": "Northwestern Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "French Frigate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -166.11689,
+          23.83513
+        ]
+      },
+      "properties": {
+        "region": "NWHI",
+        "regioncode": "NWHI",
+        "year": 2024,
+        "cruise_id": "SE2406_NWHI",
+        "location": "French Frigate",
+        "locationcode": "FFS",
+        "occ_siteid": "OCC-FFS-007",
+        "latitude": "23.83513",
+        "longitude": "-166.11689",
+        "depth_m": "18",
+        "localdate": "2024-08-09",
+        "site_id": "OCC-FFS-007",
+        "region_name": "Northwestern Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "French Frigate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.2275,
+          20.014
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Maug",
+        "locationcode": "MAU",
+        "occ_siteid": "OCC-MAU-019",
+        "latitude": "20.014",
+        "longitude": "145.2275",
+        "depth_m": "10.4",
+        "localdate": "2025-05-25",
+        "site_id": "OCC-MAU-019",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Maug"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.47439,
+          0.20532
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Baker",
+        "locationcode": "BAK",
+        "occ_siteid": "OCC-BAK-003",
+        "latitude": "0.20532",
+        "longitude": "-176.47439",
+        "depth_m": "15.2",
+        "localdate": "2026-07-17",
+        "site_id": "OCC-BAK-003",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Baker"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -169.41818,
+          -14.22736
+        ]
+      },
+      "properties": {
+        "region": "AMSM",
+        "regioncode": "SAMOA",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Tau",
+        "locationcode": "TAU",
+        "occ_siteid": "OCC-TAU-005",
+        "latitude": "-14.22736",
+        "longitude": "-169.41818",
+        "depth_m": "14",
+        "localdate": "2026-05-28",
+        "site_id": "OCC-TAU-005",
+        "region_name": "American Samoa",
+        "accession_region": "AMSM",
+        "island": "Tau"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160.0144,
+          -0.3764
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Jarvis",
+        "locationcode": "JAR",
+        "occ_siteid": "OCC-JAR-011",
+        "latitude": "-0.3764",
+        "longitude": "-160.0144",
+        "depth_m": "14.6",
+        "localdate": "2026-05-06",
+        "site_id": "OCC-JAR-011",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Jarvis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.91554,
+          20.73582
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "SE2406_MHI",
+        "location": "Lanai",
+        "locationcode": "LAN",
+        "occ_siteid": "OCC-LAN-003",
+        "latitude": "20.73582",
+        "longitude": "-156.91554",
+        "depth_m": "14.6",
+        "localdate": "2024-07-11",
+        "site_id": "OCC-LAN-003",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Lanai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -166.18518,
+          23.63669
+        ]
+      },
+      "properties": {
+        "region": "NWHI",
+        "regioncode": "NWHI",
+        "year": 2024,
+        "cruise_id": "SE2406_NWHI",
+        "location": "French Frigate",
+        "locationcode": "FFS",
+        "occ_siteid": "OCC-FFS-010",
+        "latitude": "23.63669",
+        "longitude": "-166.18518",
+        "depth_m": "14.3",
+        "localdate": "2024-08-10",
+        "site_id": "OCC-FFS-010",
+        "region_name": "Northwestern Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "French Frigate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.89951,
+          20.53755
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Farallon de Pajaros",
+        "locationcode": "FDP",
+        "occ_siteid": "OCC-FDP-001",
+        "latitude": "20.53755",
+        "longitude": "144.89951",
+        "depth_m": "14.9",
+        "localdate": "2025-06-21",
+        "site_id": "OCC-FDP-001",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Farallon de Pajaros"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.62399,
+          0.81492
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Howland",
+        "locationcode": "HOW",
+        "occ_siteid": "OCC-HOW-009",
+        "latitude": "0.81492",
+        "longitude": "-176.62399",
+        "depth_m": "14.6",
+        "localdate": "2026-07-21",
+        "site_id": "OCC-HOW-009",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Howland"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160.00812,
+          -0.36896
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Jarvis",
+        "locationcode": "JAR",
+        "occ_siteid": "OCC-JAR-013",
+        "latitude": "-0.36896",
+        "longitude": "-160.00812",
+        "depth_m": "14.9",
+        "localdate": "2026-05-02",
+        "site_id": "OCC-JAR-013",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Jarvis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -162.0306,
+          5.86383
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Palmyra",
+        "locationcode": "PAL",
+        "occ_siteid": "OCC-PAL-008",
+        "latitude": "5.86383",
+        "longitude": "-162.0306",
+        "depth_m": "13.4",
+        "localdate": "2026-04-23",
+        "site_id": "OCC-PAL-008",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Palmyra"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.20713,
+          14.18318
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Rota",
+        "locationcode": "ROT",
+        "occ_siteid": "OCC-ROT-001",
+        "latitude": "14.18318",
+        "longitude": "145.20713",
+        "depth_m": "14",
+        "localdate": "2025-06-18",
+        "site_id": "OCC-ROT-001",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Rota"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.62779,
+          19.28066
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2025,
+        "cruise_id": "SE2503_PRIA_WAK",
+        "location": "Wake",
+        "locationcode": "WAK",
+        "occ_siteid": "OCC-WAK-008",
+        "latitude": "19.28066",
+        "longitude": "166.62779",
+        "depth_m": "15.2",
+        "localdate": "2025-04-05",
+        "site_id": "OCC-WAK-008",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Wake"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.74338,
+          15.09788
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Saipan",
+        "locationcode": "SAI",
+        "occ_siteid": "OCC-SAI-009",
+        "latitude": "15.09788",
+        "longitude": "145.74338",
+        "depth_m": "17.4",
+        "localdate": "2025-05-15",
+        "site_id": "OCC-SAI-009",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Saipan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.14629,
+          20.86857
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "SE2406_MHI",
+        "location": "Maui",
+        "locationcode": "MAI",
+        "occ_siteid": "OCC-MAI-002",
+        "latitude": "20.86857",
+        "longitude": "-156.14629",
+        "depth_m": "15.2",
+        "localdate": "2024-07-20",
+        "site_id": "OCC-MAI-002",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Maui"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.68573,
+          22.16845
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "SE2406_MHI",
+        "location": "Kauai",
+        "locationcode": "KAU",
+        "occ_siteid": "OCC-KAU-007",
+        "latitude": "22.16845",
+        "longitude": "-159.68573",
+        "depth_m": "14.6",
+        "localdate": "2024-07-25",
+        "site_id": "OCC-KAU-007",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Kauai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -171.06474,
+          -11.05253
+        ]
+      },
+      "properties": {
+        "region": "AMSM",
+        "regioncode": "SAMOA",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Swains",
+        "locationcode": "SWA",
+        "occ_siteid": "OCC-SWA-003",
+        "latitude": "-11.05253",
+        "longitude": "-171.06474",
+        "depth_m": "15.2",
+        "localdate": "2026-07-09",
+        "site_id": "OCC-SWA-003",
+        "region_name": "American Samoa",
+        "accession_region": "AMSM",
+        "island": "Swains"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.006,
+          21.2934
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "MP2404_OAH",
+        "location": "Oahu",
+        "locationcode": "OAH",
+        "occ_siteid": "OCC-OAH-039",
+        "latitude": "21.2934",
+        "longitude": "-158.006",
+        "depth_m": "10.3",
+        "localdate": "2024-05-31",
+        "site_id": "OCC-OAH-039",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Oahu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.76314,
+          -14.36347
+        ]
+      },
+      "properties": {
+        "region": "AMSM",
+        "regioncode": "SAMOA",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Tutuila",
+        "locationcode": "TUT",
+        "occ_siteid": "OCC-TUT-017",
+        "latitude": "-14.36347",
+        "longitude": "-170.76314",
+        "depth_m": "14.3",
+        "localdate": "2026-05-22",
+        "site_id": "OCC-TUT-017",
+        "region_name": "American Samoa",
+        "accession_region": "AMSM",
+        "island": "Tutuila"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.76487,
+          18.09609
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Pagan",
+        "locationcode": "PAG",
+        "occ_siteid": "OCC-PAG-006",
+        "latitude": "18.09609",
+        "longitude": "145.76487",
+        "depth_m": "15.5",
+        "localdate": "2025-05-19",
+        "site_id": "OCC-PAG-006",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Pagan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.59826,
+          19.31621
+        ]
+      },
+      "properties": {
+        "region": "PRIA",
+        "regioncode": "PRIAs",
+        "year": 2025,
+        "cruise_id": "SE2503_PRIA_WAK",
+        "location": "Wake",
+        "locationcode": "WAK",
+        "occ_siteid": "OCC-WAK-013",
+        "latitude": "19.31621",
+        "longitude": "166.59826",
+        "depth_m": "13.4",
+        "localdate": "2025-04-04",
+        "site_id": "OCC-WAK-013",
+        "region_name": "Pacific Remote Island Areas",
+        "accession_region": "PRIA",
+        "island": "Wake"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160.07005,
+          21.9414
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "SE2406_MHI",
+        "location": "Niihau",
+        "locationcode": "NII",
+        "occ_siteid": "OCC-NII-001",
+        "latitude": "21.9414",
+        "longitude": "-160.07005",
+        "depth_m": "15.8",
+        "localdate": "2024-07-27",
+        "site_id": "OCC-NII-001",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Niihau"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.05803,
+          19.74696
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "SE2406_MHI",
+        "location": "Hawaii",
+        "locationcode": "HAW",
+        "occ_siteid": "OCC-HAW-003",
+        "latitude": "19.74696",
+        "longitude": "-155.05803",
+        "depth_m": "13.1",
+        "localdate": "2024-07-08",
+        "site_id": "OCC-HAW-003",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Hawaii"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.80035,
+          13.52896
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Guam",
+        "locationcode": "GUA",
+        "occ_siteid": "OCC-GUA-015",
+        "latitude": "13.52896",
+        "longitude": "144.80035",
+        "depth_m": "14.3",
+        "localdate": "2025-05-10",
+        "site_id": "OCC-GUA-015",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Guam"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.75458,
+          18.12019
+        ]
+      },
+      "properties": {
+        "region": "MARIAN",
+        "regioncode": "MARIAN",
+        "year": 2025,
+        "cruise_id": "SE2503_Marianas",
+        "location": "Pagan",
+        "locationcode": "PAG",
+        "occ_siteid": "OCC-PAG-013",
+        "latitude": "18.12019",
+        "longitude": "145.75458",
+        "depth_m": "17.4",
+        "localdate": "2025-05-17",
+        "site_id": "OCC-PAG-013",
+        "region_name": "Mariana Archipelago",
+        "accession_region": "MARIAN",
+        "island": "Pagan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.66011,
+          -14.24473
+        ]
+      },
+      "properties": {
+        "region": "AMSM",
+        "regioncode": "SAMOA",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Tutuila",
+        "locationcode": "TUT",
+        "occ_siteid": "OCC-TUT-002",
+        "latitude": "-14.24473",
+        "longitude": "-170.66011",
+        "depth_m": "14.6",
+        "localdate": "2026-06-02",
+        "site_id": "OCC-TUT-002",
+        "region_name": "American Samoa",
+        "accession_region": "AMSM",
+        "island": "Tutuila"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -169.65208,
+          -14.18054
+        ]
+      },
+      "properties": {
+        "region": "AMSM",
+        "regioncode": "SAMOA",
+        "year": 2026,
+        "cruise_id": "SE2602_PRIA_SAMOA",
+        "location": "Ofu & Olosega",
+        "locationcode": "OFU",
+        "occ_siteid": "OCC-OFU-009",
+        "latitude": "-14.18054",
+        "longitude": "-169.65208",
+        "depth_m": "14.6",
+        "localdate": "2026-06-08",
+        "site_id": "OCC-OFU-009",
+        "region_name": "American Samoa",
+        "accession_region": "AMSM",
+        "island": "Ofu & Olosega"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.23439,
+          21.53408
+        ]
+      },
+      "properties": {
+        "region": "MHI",
+        "regioncode": "MHI",
+        "year": 2024,
+        "cruise_id": "MP2404_OAH",
+        "location": "Oahu",
+        "locationcode": "OAH",
+        "occ_siteid": "OCC-OAH-012",
+        "latitude": "21.53408",
+        "longitude": "-158.23439",
+        "depth_m": "14.6",
+        "localdate": "2024-06-05",
+        "site_id": "OCC-OAH-012",
+        "region_name": "Main Hawaiian Islands",
+        "accession_region": "MHI/NWHI",
+        "island": "Oahu"
+      }
+    }
+  ]
+}

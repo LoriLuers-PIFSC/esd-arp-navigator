@@ -5,6 +5,7 @@ Converts OCC_LIST_OF_SITES_DATA_TABLE.csv into clean, web-ready GeoJSON.
 """
 
 import json, os
+from pathlib import Path
 import pandas as pd
 
 def normalize_region(r):
@@ -32,6 +33,13 @@ def run_etl(input_csv, output_geojson):
         region = normalize_region(row.get("REGION", ""))
         island = str(row.get("ISLAND", "")).strip()
         depth_val = row.get("SITE_DEPTH_M")
+        year_val = row.get("YEAR")
+        year = None
+        if pd.notna(year_val):
+            year_number = float(year_val)
+            if not year_number.is_integer():
+                raise ValueError(f"Invalid YEAR for site {row.get('OCC_SITEID')}: {year_val}")
+            year = int(year_number)
         
         features.append({
             "type": "Feature",
@@ -44,6 +52,7 @@ def run_etl(input_csv, output_geojson):
                 "depth_m": float(depth_val) if pd.notna(depth_val) else None,
                 "island": island,
                 "region": region,
+                "year": year,
                 "accession_region": map_accession_region(region, island),
                 "comments": str(row.get("COMMENTS", "")).strip() if pd.notna(row.get("COMMENTS")) else ""
             }
@@ -55,4 +64,5 @@ def run_etl(input_csv, output_geojson):
     print(f"Generated {output_geojson} ({len(features)} sites).")
 
 if __name__ == "__main__":
-    run_etl("OCC_LIST_OF_SITES_DATA_TABLE.csv", "data/occ_sites.geojson")
+    root = Path(__file__).resolve().parent.parent
+    run_etl(root / "source" / "OCC_LIST_OF_SITES_DATA_TABLE.csv", root / "data" / "occ_sites.geojson")

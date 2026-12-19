@@ -2799,17 +2799,6 @@
           "accession_url": "https://www.ncei.noaa.gov/archive/accession/0181483",
           "inport_url": "https://www.fisheries.noaa.gov/inport/item/24447",
           "archive_date": "07-DEC-18 00.00.00"
-        },
-        {
-          "title": "Derelict fishing nets tagged with satellite buoys in Pearl and Hermes Atoll in the Northwestern Hawaiian Islands and tracked from 2018-09-29 to 2020-09-23",
-          "package_name": "Tracked Fishing Nets Pearl and Hermes 2018-2020",
-          "project_title": "Fish SPC",
-          "region_code": "MHI/NWHI",
-          "year": 2018,
-          "s2n_id": "MX65XP",
-          "accession_url": "https://www.ncei.noaa.gov/archive/accession/0229980",
-          "inport_url": "https://www.fisheries.noaa.gov/inport/item/63206",
-          "archive_date": "07-MAY-21 00.00.00"
         }
       ],
       "Benthic - REA Benthic Cover": [
@@ -2992,6 +2981,52 @@
           "archive_date": "22-OCT-22 00.00.00"
         }
       ],
+      "Marine Debris": [
+        {
+          "title": "Derelict fishing nets tagged with satellite buoys in Pearl and Hermes Atoll in the Northwestern Hawaiian Islands and tracked from 2018-09-29 to 2020-09-23",
+          "package_name": "Tracked Fishing Nets Pearl and Hermes 2018-2020",
+          "project_title": "Marine Debris",
+          "region_code": "MHI/NWHI",
+          "year": 2018,
+          "s2n_id": "MX65XP",
+          "accession_url": "https://www.ncei.noaa.gov/archive/accession/0229980",
+          "inport_url": "https://www.fisheries.noaa.gov/inport/item/63206",
+          "archive_date": "07-MAY-21 00.00.00"
+        },
+        {
+          "title": "Marine Debris Survey and Removal Efforts in the Northwestern Hawaiian Islands from 1999 to 2015",
+          "package_name": "Marine Debris Survey NWHI 1999-2015",
+          "project_title": "Marine Debris",
+          "region_code": "MHI/NWHI",
+          "year": 1999,
+          "s2n_id": "DN26MJ",
+          "accession_url": "https://www.ncei.noaa.gov/archive/accession/0190879",
+          "inport_url": "https://www.fisheries.noaa.gov/inport/item/25089",
+          "archive_date": "03-JUL-19 00.00.00"
+        },
+        {
+          "title": "Shoreline surveys and removal of marine debris at Midway Atoll, Northwestern Hawaiian Islands from 2013 to 2016",
+          "package_name": "Shoreline Marine Debris Midway Atoll 2013-2016",
+          "project_title": "Marine Debris",
+          "region_code": "MHI/NWHI",
+          "year": 2013,
+          "s2n_id": "X6BJB6",
+          "accession_url": "https://www.ncei.noaa.gov/archive/accession/0189571",
+          "inport_url": "https://www.fisheries.noaa.gov/inport/item/32834",
+          "archive_date": "25-JUN-19 00.00.00"
+        },
+        {
+          "title": "National Coral Reef Monitoring Plan: Towed-diver Surveys of Benthic Habitat, Key Benthic Species, including Marine Debris Sightings, of the Hawaiian Archipelago in 2016",
+          "package_name": "Towed-diver Benthic Habitat & Marine Debris Hawaii 2016",
+          "project_title": "Marine Debris",
+          "region_code": "MHI/NWHI",
+          "year": 2016,
+          "s2n_id": "B3PKPJ",
+          "accession_url": "https://www.ncei.noaa.gov/archive/accession/0157565",
+          "inport_url": "https://www.fisheries.noaa.gov/inport/item/35767",
+          "archive_date": "30-JAN-17 00.00.00"
+        }
+      ],
       "Kahekili - Imagery & Data": [
         {
           "title": "Benthic Imagery from the Kahekili Herbivore Fisheries Management Area (HFMA).",
@@ -3070,41 +3105,6 @@
           "s2n_id": "GFCUJT",
           "accession_url": "https://www.ncei.noaa.gov/archive/accession/0157567",
           "inport_url": "https://www.fisheries.noaa.gov/inport/item/35760",
-          "archive_date": "30-JAN-17 00.00.00"
-        }
-      ],
-      "Marine Debris": [
-        {
-          "title": "Marine Debris Survey and Removal Efforts in the Northwestern Hawaiian Islands from 1999 to 2015",
-          "package_name": "Marine Debris Survey NWHI 1999-2015",
-          "project_title": "Marine Debris",
-          "region_code": "MHI/NWHI",
-          "year": 1999,
-          "s2n_id": "DN26MJ",
-          "accession_url": "https://www.ncei.noaa.gov/archive/accession/0190879",
-          "inport_url": "https://www.fisheries.noaa.gov/inport/item/25089",
-          "archive_date": "03-JUL-19 00.00.00"
-        },
-        {
-          "title": "Shoreline surveys and removal of marine debris at Midway Atoll, Northwestern Hawaiian Islands from 2013 to 2016",
-          "package_name": "Shoreline Marine Debris Midway Atoll 2013-2016",
-          "project_title": "Marine Debris",
-          "region_code": "MHI/NWHI",
-          "year": 2013,
-          "s2n_id": "X6BJB6",
-          "accession_url": "https://www.ncei.noaa.gov/archive/accession/0189571",
-          "inport_url": "https://www.fisheries.noaa.gov/inport/item/32834",
-          "archive_date": "25-JUN-19 00.00.00"
-        },
-        {
-          "title": "National Coral Reef Monitoring Plan: Towed-diver Surveys of Benthic Habitat, Key Benthic Species, including Marine Debris Sightings, of the Hawaiian Archipelago in 2016",
-          "package_name": "Towed-diver Benthic Habitat & Marine Debris Hawaii 2016",
-          "project_title": "Marine Debris",
-          "region_code": "MHI/NWHI",
-          "year": 2016,
-          "s2n_id": "B3PKPJ",
-          "accession_url": "https://www.ncei.noaa.gov/archive/accession/0157565",
-          "inport_url": "https://www.fisheries.noaa.gov/inport/item/35767",
           "archive_date": "30-JAN-17 00.00.00"
         }
       ],
@@ -6127,7 +6127,7 @@
     {
       "title": "Derelict fishing nets tagged with satellite buoys in Pearl and Hermes Atoll in the Northwestern Hawaiian Islands and tracked from 2018-09-29 to 2020-09-23",
       "package_name": "Tracked Fishing Nets Pearl and Hermes 2018-2020",
-      "project_title": "Fish SPC",
+      "project_title": "Marine Debris",
       "region_code": "MHI/NWHI",
       "year": 2018,
       "s2n_id": "MX65XP",

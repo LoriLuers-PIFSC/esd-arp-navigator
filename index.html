@@ -29,6 +29,7 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    [hidden] { display: none !important; }
     body { font-family: var(--font-family); color: var(--slate-800); background: var(--slate-100); height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
 
     /* Header */
@@ -251,8 +252,11 @@
     </a>
     <div class="header-controls">
       <select id="project-select" class="project-selector" disabled>
-        <option value="ncrmp_occ" selected>NCRMP Fixed Climate Stations (OCC)</option>
+        <option value="ncrmp_occ" selected>NCRMP Permanent Sites (OCC)</option>
         <option value="crcp_lbsp">LBSP: Land-Based Sources of Pollution</option>
+        <option value="fish_nspc">Fish Surveys (nSPC)</option>
+        <option value="diel_suite">Diel Suite Deployments</option>
+        <option value="carbonate_budget">Carbonate Budget Surveys</option>
         <option value="crcp_special" disabled>Special CRCP & Priority Initiatives (coming soon)</option>
       </select>
       <button id="reset-view-btn" class="pill" title="Reset Pacific View"><i data-lucide="rotate-ccw" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle;"></i> Pacific</button>
@@ -290,6 +294,14 @@
           </div>
         </div>
 
+        <div class="filter-group">
+          <label for="year-select">Site Year</label>
+          <select id="year-select" class="search-input" disabled>
+            <option value="">All Years</option>
+          </select>
+          <div id="year-help" style="font-size: 0.75rem; color: var(--slate-600); margin-top: 4px;">No site years available for this project.</div>
+        </div>
+
         <!-- Search by Island / Site ID -->
         <div class="filter-group">
           <label id="search-label">Search Island or Site ID</label>
@@ -303,6 +315,7 @@
             Stations include instrumentation for <strong>STR</strong>, <strong>CAUs/BMUs</strong>, <strong>CTD Casts</strong>, <strong>Diel suites</strong>, <strong>Carbonate Budget</strong>, and <strong>Photoquads</strong>.
           </div>
           <div id="lbsp-suite-info" hidden style="font-size: 0.75rem; color: var(--slate-600); line-height: 1.5;">LBSP site records include year, mission, and watershed.</div>
+          <div id="project-suite-info" hidden style="font-size: 0.75rem; color: var(--slate-600); line-height: 1.5;"></div>
         </div>
       </div>
     </div>
@@ -320,6 +333,10 @@
             <span id="drawer-badge-island" class="badge badge-secondary">Island</span>
             <span id="drawer-badge-depth" class="badge badge-secondary">-- m</span>
             <span id="drawer-badge-rea" class="badge badge-secondary">REA: --</span>
+          </div>
+          <div id="overlap-records" hidden style="margin-top: 10px;">
+            <label for="overlap-select" style="font-size: 0.75rem;">Overlapping records</label>
+            <select id="overlap-select" class="search-input"></select>
           </div>
         </div>
         <button id="drawer-close-btn" class="close-btn"><i data-lucide="x"></i></button>
@@ -342,7 +359,7 @@
           </div>
 
           <h4 style="font-size: 0.9rem; font-weight: 700; margin-bottom: 12px;">Regional NCEI Data Accessions</h4>
-          <p data-lbsp-only hidden style="font-size: 0.8rem; color: var(--slate-600); margin-bottom: 12px;">These LBSP archives are listed for the region and may not include the selected site.</p>
+          <p style="font-size: 0.8rem; color: var(--slate-600); margin-bottom: 12px;">Archives are listed for the region and may not include the selected site.</p>
           <div id="accession-list-container">
             <!-- Dynamically populated from accession_lookup.json -->
           </div>
@@ -370,10 +387,15 @@
             <tr data-occ-only style="border-bottom: 1px solid var(--slate-200);"><td style="padding: 8px 0; color: var(--slate-600);">Transect ID</td><td id="meta-transect" style="font-weight: 600; text-align: right;">--</td></tr>
             <tr data-occ-only style="border-bottom: 1px solid var(--slate-200);"><td style="padding: 8px 0; color: var(--slate-600);">Associated REA Site</td><td id="meta-rea" style="font-weight: 600; text-align: right;">--</td></tr>
             <tr style="border-bottom: 1px solid var(--slate-200);"><td id="meta-region-label" style="padding: 8px 0; color: var(--slate-600);">Region / Island</td><td id="meta-region-island" style="font-weight: 600; text-align: right;">--</td></tr>
-            <tr data-occ-only style="border-bottom: 1px solid var(--slate-200);"><td style="padding: 8px 0; color: var(--slate-600);">Depth (meters)</td><td id="meta-depth" style="font-weight: 600; text-align: right;">--</td></tr>
+            <tr id="meta-depth-row" style="border-bottom: 1px solid var(--slate-200);"><td style="padding: 8px 0; color: var(--slate-600);">Depth (meters)</td><td id="meta-depth" style="font-weight: 600; text-align: right;">--</td></tr>
             <tr data-lbsp-only hidden><td style="padding: 8px 0; color: var(--slate-600);">Watershed</td><td id="meta-watershed" style="font-weight: 600; text-align: right;">--</td></tr>
-            <tr data-lbsp-only hidden><td style="padding: 8px 0; color: var(--slate-600);">Year</td><td id="meta-year" style="font-weight: 600; text-align: right;">--</td></tr>
+            <tr id="meta-year-row" hidden><td style="padding: 8px 0; color: var(--slate-600);">Year</td><td id="meta-year" style="font-weight: 600; text-align: right;">--</td></tr>
             <tr data-lbsp-only hidden><td style="padding: 8px 0; color: var(--slate-600);">Mission</td><td id="meta-mission" style="font-weight: 600; text-align: right;">--</td></tr>
+            <tr id="meta-date-row" hidden><td style="padding: 8px 0; color: var(--slate-600);">Date / Valid period</td><td id="meta-date" style="font-weight: 600; text-align: right;">--</td></tr>
+            <tr id="meta-cruise-row" hidden><td style="padding: 8px 0; color: var(--slate-600);">Cruise</td><td id="meta-cruise" style="font-weight: 600; text-align: right;">--</td></tr>
+            <tr id="meta-method-row" hidden><td style="padding: 8px 0; color: var(--slate-600);">Method</td><td id="meta-method" style="font-weight: 600; text-align: right;">--</td></tr>
+            <tr id="meta-instruments-row" hidden><td style="padding: 8px 0; color: var(--slate-600);">Instrument flags</td><td id="meta-instruments" style="text-align: right;">--</td></tr>
+            <tr id="meta-notes-row" hidden><td style="padding: 8px 0; color: var(--slate-600);">Notes</td><td id="meta-notes" style="text-align: right;">--</td></tr>
             <tr style="border-bottom: 1px solid var(--slate-200);"><td style="padding: 8px 0; color: var(--slate-600);">Coordinates</td><td id="meta-coords" style="font-weight: 600; text-align: right;">--</td></tr>
             <tr data-occ-only><td style="padding: 8px 0; color: var(--slate-600);">Comments</td><td id="meta-comments" style="text-align: right;">None</td></tr>
           </table>
@@ -391,7 +413,9 @@
     let projects = [];
     let currentProject = null;
     let selectedRegion = 'ALL';
+    let selectedYear = null;
     let searchQuery = '';
+    let overlappingFeatures = [];
 
     // Region Color Palette
     const REGION_COLORS = {
@@ -412,25 +436,17 @@
       style: {
         version: 8,
         sources: {
-          'esri-ocean': {
+          'esri-imagery': {
             type: 'raster',
             tiles: [
-              'https://services.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}'
+              'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'
             ],
             tileSize: 256,
-            attribution: 'Esri, GEBCO, NOAA, National Geographic, DeLorme, HERE, Geonames.org'
-          },
-          'esri-reference': {
-            type: 'raster',
-            tiles: [
-              'https://services.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Reference/MapServer/tile/{z}/{y}/{x}'
-            ],
-            tileSize: 256
+            attribution: 'Tiles &copy; Esri | Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community'
           }
         },
         layers: [
-          { id: 'esri-ocean-base', type: 'raster', source: 'esri-ocean', minzoom: 0, maxzoom: 13 },
-          { id: 'esri-ocean-ref', type: 'raster', source: 'esri-reference', minzoom: 0, maxzoom: 13 }
+          { id: 'esri-imagery-base', type: 'raster', source: 'esri-imagery' }
         ]
       },
       center: [-170, 15],
@@ -468,6 +484,7 @@
       currentGeoJSON = sitesData;
       accessionLookup = accData;
       initMapLayers();
+      populateYears();
       applyFilters();
       document.getElementById('project-select').disabled = false;
     }).catch(err => {
@@ -491,21 +508,26 @@
         currentGeoJSON = sites;
         map.getSource('occ-sites').setData(sites);
         const isLBSP = project.id === 'crcp_lbsp';
+        const isOCC = project.id === 'ncrmp_occ';
         document.getElementById('active-project-label').textContent = project.short_name;
-        document.getElementById('occ-suite-info').hidden = isLBSP;
+        document.getElementById('occ-suite-info').hidden = !isOCC;
         document.getElementById('lbsp-suite-info').hidden = !isLBSP;
-        document.querySelectorAll('[data-occ-only]').forEach(element => element.hidden = isLBSP);
+        document.getElementById('project-suite-info').hidden = isOCC || isLBSP;
+        document.getElementById('project-suite-info').textContent = project.description;
+        document.querySelectorAll('[data-occ-only]').forEach(element => element.hidden = !isOCC);
         document.querySelectorAll('[data-lbsp-only]').forEach(element => element.hidden = !isLBSP);
         document.getElementById('search-label').textContent = isLBSP ? 'Search Watershed or Site ID' : 'Search Island or Site ID';
         document.getElementById('search-input').placeholder = isLBSP ? 'e.g. Aua, Nuuuli, TUT-6002' : 'e.g. Tutuila, Howland, OCC-GUA...';
         document.getElementById('search-input').value = '';
         searchQuery = '';
         selectedRegion = 'ALL';
+        populateYears();
         document.querySelectorAll('#region-pills .pill').forEach(button => {
           button.hidden = button.dataset.region !== 'ALL' && (isLBSP ? button.dataset.region !== 'SAMOA' : button.dataset.region === 'SAMOA');
           button.classList.toggle('active', button.dataset.region === 'ALL');
         });
         document.getElementById('detail-drawer').classList.remove('open');
+        document.getElementById('overlap-records').hidden = true;
         document.querySelector('[data-tab="tab-downloads"]').click();
         applyFilters();
         if (isLBSP && sites.features.length) {
@@ -561,9 +583,14 @@
         map.getCanvas().style.cursor = 'pointer';
         const props = e.features[0].properties;
         const coords = e.features[0].geometry.coordinates.slice();
-        const details = currentProject.id === 'crcp_lbsp'
-          ? `Watershed: ${props.watershed}<br/>Year: ${props.year}`
-          : `Island: ${props.island}<br/>Region: ${props.region}<br/>Depth: ${props.depth_m !== null ? props.depth_m + ' m' : 'N/A'}`;
+        let details;
+        if (currentProject.id === 'crcp_lbsp') {
+          details = `Watershed: ${props.watershed}<br/>Year: ${props.year}`;
+        } else if (currentProject.id === 'ncrmp_occ') {
+          details = `Island: ${props.island}<br/>Region: ${props.region}<br/>Depth: ${props.depth_m !== null ? props.depth_m + ' m' : 'N/A'}`;
+        } else {
+          details = `Island: ${props.island}<br/>Region: ${props.region}<br/>Year: ${props.year}`;
+        }
         popup.setLngLat(coords)
           .setHTML(`<strong>${props.site_id}</strong><br/>${details}`)
           .addTo(map);
@@ -576,10 +603,36 @@
 
       // Click to open Drawer
       map.on('click', 'occ-sites-circle', (e) => {
-        const props = e.features[0].properties;
-        const coords = e.features[0].geometry.coordinates;
-        openDrawer(props, coords);
+        overlappingFeatures = e.features;
+        const select = document.getElementById('overlap-select');
+        select.replaceChildren();
+        overlappingFeatures.forEach((feature, index) => {
+          const props = feature.properties;
+          const date = props.date_ || props.localdate || props.validdatastart || props.year || '';
+          select.add(new Option(`${props.site_id}${date ? ' - ' + date : ''}`, String(index)));
+        });
+        document.getElementById('overlap-records').hidden = overlappingFeatures.length < 2;
+        openDrawer(overlappingFeatures[0].properties, overlappingFeatures[0].geometry.coordinates);
       });
+    }
+
+    document.getElementById('overlap-select').addEventListener('change', (event) => {
+      const feature = overlappingFeatures[Number(event.target.value)];
+      openDrawer(feature.properties, feature.geometry.coordinates);
+    });
+
+    function populateYears() {
+      const select = document.getElementById('year-select');
+      const years = [...new Set(currentGeoJSON.features
+        .map(feature => feature.properties.year)
+        .filter(Number.isInteger))].sort((a, b) => a - b);
+      select.replaceChildren(new Option('All Years', ''));
+      years.forEach(year => select.add(new Option(String(year), String(year))));
+      selectedYear = null;
+      select.disabled = years.length === 0;
+      document.getElementById('year-help').textContent = years.length
+        ? 'Filters site records by year; archives are listed by region.'
+        : 'No site years available for this project.';
     }
 
     // Filter Logic
@@ -594,29 +647,29 @@
           filters.push(['==', ['get', 'region'], selectedRegion]);
         }
       }
+      if (selectedYear !== null) {
+        filters.push(['==', ['get', 'year'], selectedYear]);
+      }
 
-      if (searchQuery.trim() !== '') {
-        const q = searchQuery.toLowerCase();
-        const locationField = currentProject.id === 'crcp_lbsp' ? 'watershed' : 'island';
-        // Filter in GeoJSON memory for count
-        const filtered = currentGeoJSON.features.filter(f => {
-          const rMatch = selectedRegion === 'ALL' || f.properties.region === selectedRegion || (selectedRegion === 'PRIAs' && f.properties.region === 'PRIA');
-          const sMatch = f.properties.site_id.toLowerCase().includes(q) || f.properties[locationField].toLowerCase().includes(q);
-          return rMatch && sMatch;
-        });
-        document.getElementById('station-count-badge').textContent = `${filtered.length} Sites`;
-        map.setFilter('occ-sites-circle', ['all', ...filters.slice(1), [
+      const q = searchQuery.trim().toLowerCase();
+      const locationField = currentProject.id === 'crcp_lbsp' ? 'watershed' : 'island';
+      if (q) {
+        filters.push([
           'any',
           ['in', q, ['downcase', ['get', 'site_id']]],
           ['in', q, ['downcase', ['get', locationField]]]
-        ]]);
-      } else {
-        const filteredCount = currentGeoJSON.features.filter(f => {
-          return selectedRegion === 'ALL' || f.properties.region === selectedRegion || (selectedRegion === 'PRIAs' && f.properties.region === 'PRIA');
-        }).length;
-        document.getElementById('station-count-badge').textContent = `${filteredCount} Sites`;
-        map.setFilter('occ-sites-circle', filters.length > 1 ? filters : null);
+        ]);
       }
+      const filteredCount = currentGeoJSON.features.filter(f => {
+        const props = f.properties;
+        const regionMatches = selectedRegion === 'ALL' || props.region === selectedRegion || (selectedRegion === 'PRIAs' && props.region === 'PRIA');
+        const yearMatches = selectedYear === null || props.year === selectedYear;
+        const searchMatches = !q || props.site_id.toLowerCase().includes(q) || props[locationField].toLowerCase().includes(q);
+        return regionMatches && yearMatches && searchMatches;
+      }).length;
+      const countLabel = ['fish_nspc', 'diel_suite', 'carbonate_budget'].includes(currentProject.id) ? 'Records' : 'Sites';
+      document.getElementById('station-count-badge').textContent = `${filteredCount} ${countLabel}`;
+      map.setFilter('occ-sites-circle', filters.length > 1 ? filters : null);
     }
 
     // Region Pills
@@ -627,6 +680,11 @@
         selectedRegion = e.target.dataset.region;
         applyFilters();
       }
+    });
+
+    document.getElementById('year-select').addEventListener('change', (event) => {
+      selectedYear = event.target.value ? Number(event.target.value) : null;
+      applyFilters();
     });
 
     // Search Input
@@ -658,14 +716,18 @@
 
     function openDrawer(props, coords) {
       const isLBSP = currentProject.id === 'crcp_lbsp';
+      const isOCC = currentProject.id === 'ncrmp_occ';
+      const isDiel = currentProject.id === 'diel_suite';
+      const depth = isDiel ? props.site_depth_m : props.depth_m;
+      const hasDepth = depth !== null && depth !== undefined && depth !== '';
       document.getElementById('drawer-site-id').textContent = props.site_id;
       document.getElementById('drawer-badge-region').textContent = props.region;
       document.getElementById('drawer-badge-island').textContent = props.island || 'Unknown Island';
-      document.getElementById('drawer-badge-depth').textContent = props.depth_m ? `${props.depth_m} m` : 'Depth N/A';
+      document.getElementById('drawer-badge-depth').textContent = hasDepth ? `${depth} m` : 'Depth N/A';
       document.getElementById('drawer-badge-rea').textContent = props.assoc_rea_site ? `REA: ${props.assoc_rea_site}` : 'REA: None';
-      ['drawer-badge-island', 'drawer-badge-depth', 'drawer-badge-rea'].forEach(id => {
-        document.getElementById(id).hidden = isLBSP;
-      });
+      document.getElementById('drawer-badge-island').hidden = isLBSP;
+      document.getElementById('drawer-badge-depth').hidden = isLBSP || (!isOCC && !hasDepth);
+      document.getElementById('drawer-badge-rea').hidden = !isOCC;
 
       // Meta Tab
       document.getElementById('meta-site-id').textContent = props.site_id;
@@ -674,9 +736,25 @@
       document.getElementById('meta-region-label').textContent = isLBSP ? 'Region' : 'Region / Island';
       document.getElementById('meta-region-island').textContent = isLBSP ? props.region : `${props.region} / ${props.island}`;
       document.getElementById('meta-watershed').textContent = props.watershed || '';
+      document.getElementById('meta-year-row').hidden = !Number.isInteger(props.year);
       document.getElementById('meta-year').textContent = props.year || '';
       document.getElementById('meta-mission').textContent = props.mission_id || '';
-      document.getElementById('meta-depth').textContent = props.depth_m ? `${props.depth_m} meters` : 'Not recorded';
+      document.getElementById('meta-depth-row').hidden = isLBSP || (!isOCC && !hasDepth);
+      document.getElementById('meta-depth').textContent = hasDepth ? `${depth} meters` : 'Not recorded';
+      const date = isDiel ? [props.validdatastart, props.validdataend].filter(Boolean).join(' to ') : (props.date_ || props.localdate || '');
+      document.getElementById('meta-date-row').hidden = !date;
+      document.getElementById('meta-date').textContent = date;
+      document.getElementById('meta-cruise-row').hidden = !props.cruise_id;
+      document.getElementById('meta-cruise').textContent = props.cruise_id || '';
+      document.getElementById('meta-method-row').hidden = !props.method;
+      document.getElementById('meta-method').textContent = props.method || '';
+      document.getElementById('meta-instruments-row').hidden = !isDiel;
+      document.getElementById('meta-instruments').textContent = isDiel
+        ? ['adcp', 'ctd', 'oxygen', 'par', 'ph', 'watersample', 'tcm']
+          .map(name => `${name.toUpperCase()}: ${props[name + '_yn'] || 'Not recorded'}`).join(', ')
+        : '';
+      document.getElementById('meta-notes-row').hidden = !isDiel || !props.notes;
+      document.getElementById('meta-notes').textContent = isDiel ? (props.notes || '') : '';
       document.getElementById('meta-coords').textContent = `${coords[1].toFixed(4)}°, ${coords[0].toFixed(4)}°`;
       document.getElementById('meta-comments').textContent = props.comments || 'No comments';
 
@@ -696,7 +774,9 @@
       }
 
       const regData = accessionLookup.by_region_and_project[regionCode] || {};
-      const suites = Object.keys(regData).filter(k => k.startsWith(currentProject.accession_filter_prefix));
+      const suites = Object.keys(regData).filter(k => currentProject.accession_project_titles
+        ? currentProject.accession_project_titles.includes(k)
+        : k.startsWith(currentProject.accession_filter_prefix));
 
       if (suites.length === 0) {
         container.innerHTML = `<p style="font-size:0.8rem; color:var(--slate-600); padding: 12px; background:var(--slate-100); border-radius:6px;">No archived accession packages found specifically for region code: <strong>${regionCode}</strong>.</p>`;
