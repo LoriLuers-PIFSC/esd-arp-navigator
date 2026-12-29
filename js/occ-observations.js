@@ -10,6 +10,15 @@
     7: 'Data from only one plate'
   };
 
+  function observationAvailability(site) {
+    const kinds = ['cau', 'ctd', 'water'];
+    if (site == null) return { cau: false, ctd: false, water: false };
+    if (kinds.some(kind => !Array.isArray(site[kind]))) {
+      throw new Error('Invalid site observation records');
+    }
+    return Object.fromEntries(kinds.map(kind => [kind, site[kind].length > 0]));
+  }
+
   function summarizeCau(records, allowedFlags) {
     const groups = new Map();
     records.forEach(record => {
@@ -45,5 +54,5 @@
     }).sort((a, b) => a.start.localeCompare(b.start) || a.end.localeCompare(b.end));
   }
 
-  window.OccObservations = { summarizeCau, flagLabels };
+  window.OccObservations = { summarizeCau, observationAvailability, flagLabels };
 })();

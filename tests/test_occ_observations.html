@@ -28,6 +28,13 @@
       const strict = OccObservations.summarizeCau(records, [0]);
       check(Math.abs(strict[0].mean - 0.0175) < 1e-10, 'Strict QC must include flag 0 only');
       check(strict[1].mean === null, 'Strict QC must exclude flag 2');
+      const absent = OccObservations.observationAvailability(undefined);
+      check(!absent.cau && !absent.ctd && !absent.water, 'A site without records must show no availability');
+      const mixed = OccObservations.observationAvailability({ cau: [{ flag: 7 }], ctd: [], water: [{}] });
+      check(mixed.cau && !mixed.ctd && mixed.water, 'Availability must reflect source records, including excluded CAU flags');
+      let invalidRejected = false;
+      try { OccObservations.observationAvailability({ cau: [], ctd: [] }); } catch (error) { invalidRejected = true; }
+      check(invalidRejected, 'Malformed site records must not be reported as unavailable');
       document.getElementById('result').textContent = 'PASS';
     } catch (error) {
       document.getElementById('result').textContent = `FAIL: ${error.message}`;

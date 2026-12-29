@@ -215,6 +215,15 @@
     .btn-inport { background: #fef3c7; color: #92400e; }
     .btn-inport:hover { background: #fde68a; }
 
+    .observation-availability { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+    .observation-badge { display: inline-flex; align-items: center; gap: 4px; padding: 4px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: 600; background: var(--slate-100); color: var(--slate-600); }
+    .observation-badge.available { background: #e6f4ea; color: #166534; }
+    .observation-badge svg { width: 14px; height: 14px; flex: none; }
+    .explore-site-button { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 6px; background: #005ea2; color: var(--white); font-size: 0.85rem; font-weight: 700; text-decoration: none; }
+    .explore-site-button:hover { background: #004578; }
+    .explore-site-button:focus-visible { outline: 3px solid #f59e0b; outline-offset: 3px; }
+    .explore-site-button svg { width: 16px; height: 16px; }
+
     .action-banner {
       background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
       color: var(--white);
@@ -411,7 +420,10 @@
             <h4 style="font-size: 0.9rem; margin-bottom: 8px;">CAU Calcification Rates</h4>
             <p style="font-size: 0.75rem; color: var(--slate-600); margin-bottom: 8px;">Mean by deployment–recovery period; standard QC (flags 0, 2, 5).</p>
             <div id="occ-cau-summary" style="font-size: 0.85rem;" aria-live="polite"></div>
-            <p style="margin-top: 12px;"><a id="explore-site-link" href="explore-site.html">Explore Site: CAU, CTD &amp; water chemistry &rarr;</a></p>
+            <h4 style="font-size: 0.9rem; margin-top: 20px;">Explore Site Data</h4>
+            <div id="occ-observation-availability" class="observation-availability" role="status">Loading data availability...</div>
+            <p style="font-size: 0.75rem; color: var(--slate-600); margin-bottom: 12px;">Based on current site records, not a complete archive inventory. Records may not pass QC.</p>
+            <a id="explore-site-link" class="explore-site-button" href="explore-site.html"><i data-lucide="chart-no-axes-combined" aria-hidden="true"></i>Explore Site <span aria-hidden="true">&rarr;</span></a>
           </section>
         </div>
 
@@ -853,12 +865,27 @@
       document.getElementById('meta-comments').textContent = props.comments || 'No comments';
 
       const cauSummary = document.getElementById('occ-cau-summary');
+      const availability = document.getElementById('occ-observation-availability');
       if (isOCC) {
         document.getElementById('explore-site-link').href = `explore-site.html?site=${encodeURIComponent(props.site_id)}`;
         cauSummary.textContent = 'Loading CAU observations...';
+        availability.textContent = 'Loading data availability...';
         fetchSiteObservations().then(sites => {
           if (requestId !== drawerRequestId || currentProject.id !== 'ncrmp_occ') return;
-          const records = sites[props.site_id]?.cau || [];
+          const site = sites[props.site_id];
+          const available = OccObservations.observationAvailability(site);
+          availability.replaceChildren();
+          [['CAU', 'cau'], ['CTD', 'ctd'], ['Water samples', 'water']].forEach(([label, kind]) => {
+            const badge = document.createElement('span');
+            badge.className = `observation-badge${available[kind] ? ' available' : ''}`;
+            const icon = document.createElement('i');
+            icon.setAttribute('data-lucide', available[kind] ? 'circle-check' : 'circle-minus');
+            icon.setAttribute('aria-hidden', 'true');
+            badge.append(icon, document.createTextNode(`${label}: ${available[kind] ? 'Records available' : 'No records'}`));
+            availability.append(badge, document.createTextNode(' '));
+          });
+          lucide.createIcons();
+          const records = site?.cau || [];
           const summaries = OccObservations.summarizeCau(records, [0, 2, 5]);
           cauSummary.replaceChildren();
           if (!summaries.length) {
@@ -877,6 +904,7 @@
           console.error('Error loading site observations:', error);
           if (requestId === drawerRequestId && currentProject.id === 'ncrmp_occ') {
             cauSummary.textContent = `Unable to load CAU observations: ${error.message}`;
+            availability.textContent = `Unable to load data availability: ${error.message}`;
           }
         });
       }

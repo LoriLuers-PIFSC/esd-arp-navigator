@@ -86,7 +86,10 @@ This writes `data/occ_site_observations.json` for the OCC station drawer and
 Explore Site page. Records without an OCC site ID and exact duplicate linked
 water-chemistry rows are reported and omitted; no site is inferred from
 coordinates. Publish the generated JSON with the website. The current CTD
-exports contain 2013–2019 and 2022 observations.
+exports contain 2013–2019 and 2022 observations. The Station Details
+availability indicators show whether the current site data contains CAU, CTD,
+or water-sample records; they do not represent a complete archive inventory or
+guarantee that records pass quality control.
 
 CAU rates are grouped by their actual deployment–recovery dates. Within each
 period, selected measurements for a unit are averaged first, then units are
