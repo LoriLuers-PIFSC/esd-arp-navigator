@@ -256,7 +256,7 @@
         <option value="crcp_lbsp">LBSP: Land-Based Sources of Pollution</option>
         <option value="fish_nspc">Fish Surveys (nSPC)</option>
         <option value="diel_suite">Diel Suite Deployments</option>
-        <option value="subsurface_temperature">Subsurface Water Temperature</option>
+        <option value="subsurface_temperature">Subsurface Water Temperature (STR)</option>
         <option value="carbonate_budget">Carbonate Budget Surveys</option>
         <option value="crcp_special" disabled>Special CRCP & Priority Initiatives (coming soon)</option>
       </select>
@@ -402,6 +402,17 @@
             <tr style="border-bottom: 1px solid var(--slate-200);"><td style="padding: 8px 0; color: var(--slate-600);">Coordinates</td><td id="meta-coords" style="font-weight: 600; text-align: right;">--</td></tr>
             <tr data-occ-only><td style="padding: 8px 0; color: var(--slate-600);">Comments</td><td id="meta-comments" style="text-align: right;">None</td></tr>
           </table>
+          <section id="occ-deployments" data-occ-only style="margin-top: 20px;">
+            <h4 style="font-size: 0.9rem; margin-bottom: 8px;">Current Deployments</h4>
+            <p style="font-size: 0.75rem; color: var(--slate-600); margin-bottom: 8px;">Listed as current in the source export; not a live status.</p>
+            <div id="occ-deployments-list" style="font-size: 0.85rem;"></div>
+          </section>
+          <section data-occ-only style="margin-top: 20px;">
+            <h4 style="font-size: 0.9rem; margin-bottom: 8px;">CAU Calcification Rates</h4>
+            <p style="font-size: 0.75rem; color: var(--slate-600); margin-bottom: 8px;">Mean by deployment–recovery period; standard QC (flags 0, 2, 5).</p>
+            <div id="occ-cau-summary" style="font-size: 0.85rem;" aria-live="polite"></div>
+            <p style="margin-top: 12px;"><a id="explore-site-link" href="explore-site.html">Explore Site: CAU, CTD &amp; water chemistry &rarr;</a></p>
+          </section>
         </div>
 
       </div>
@@ -409,12 +420,17 @@
 
   </div>
 
+  <script src="js/occ-observations.js"></script>
   <script>
     // State
     let currentGeoJSON = null;
     let accessionLookup = null;
+    let occDeployments = null;
+    let siteObservationsPromise = null;
+    let drawerRequestId = 0;
     let projects = [];
     let currentProject = null;
+    let sitePopup = null;
     let selectedRegion = 'ALL';
     let selectedYear = null;
     let searchQuery = '';
@@ -468,10 +484,51 @@
       });
     }
 
+    function fetchSiteObservations() {
+      if (!siteObservationsPromise) {
+        siteObservationsPromise = fetchJSON('data/occ_site_observations.json')
+          .then(data => {
+            if (!data.sites || typeof data.sites !== 'object') throw new Error('Invalid site observation data');
+            return data.sites;
+          }).catch(error => {
+            siteObservationsPromise = null;
+            throw error;
+          });
+      }
+      return siteObservationsPromise;
+    }
+
     function showLoadError(message) {
       const error = document.getElementById('load-error');
       error.textContent = message;
       error.hidden = !message;
+    }
+
+    function setSiteData(sites) {
+      return new Promise((resolve, reject) => {
+        let contentLoaded = false;
+        const timer = setTimeout(() => {
+          map.off('sourcedata', onSourceData);
+          reject(new Error('Timed out loading map sites'));
+        }, 30000);
+        function onSourceData(event) {
+          if (event.sourceId !== 'occ-sites') return;
+          if (event.sourceDataType === 'content') contentLoaded = true;
+          if (contentLoaded && event.isSourceLoaded) {
+            clearTimeout(timer);
+            map.off('sourcedata', onSourceData);
+            resolve();
+          }
+        }
+        map.on('sourcedata', onSourceData);
+        try {
+          map.getSource('occ-sites').setData(sites);
+        } catch (error) {
+          clearTimeout(timer);
+          map.off('sourcedata', onSourceData);
+          reject(error);
+        }
+      });
     }
 
     // Load Data
@@ -479,16 +536,22 @@
       fetchJSON('data/projects_config.json'),
       fetchJSON('data/occ_sites.geojson'),
       fetchJSON('data/accession_lookup.json'),
+      fetchJSON('data/occ_deployments.json'),
       new Promise(resolve => map.once('load', resolve))
-    ]).then(([config, sitesData, accData]) => {
+    ]).then(([config, sitesData, accData, deploymentData]) => {
       projects = config.project_groups;
       currentProject = projects.find(project => project.id === 'ncrmp_occ');
       if (!currentProject) throw new Error('OCC project configuration is missing');
       currentGeoJSON = sitesData;
       accessionLookup = accData;
+      if (!deploymentData.by_site || typeof deploymentData.by_site !== 'object') {
+        throw new Error('OCC deployment data is invalid');
+      }
+      occDeployments = deploymentData.by_site;
       initMapLayers();
       populateYears();
       applyFilters();
+      document.getElementById('project-select').value = currentProject.id;
       document.getElementById('project-select').disabled = false;
     }).catch(err => {
       console.error('Error loading data:', err);
@@ -505,11 +568,20 @@
       }
       selector.disabled = true;
       showLoadError('');
+      const previousCount = document.getElementById('station-count-badge').textContent;
+      document.getElementById('active-project-label').textContent = `Loading ${project.short_name}...`;
+      document.getElementById('station-count-badge').textContent = 'Loading...';
+      document.getElementById('detail-drawer').classList.remove('open');
+      sitePopup.remove();
+      map.getCanvas().style.cursor = '';
+      map.setLayoutProperty('occ-sites-circle', 'visibility', 'none');
+      let sourceChanged = false;
       try {
         const sites = await fetchJSON(project.site_data_url);
+        sourceChanged = true;
+        await setSiteData(sites);
         currentProject = project;
         currentGeoJSON = sites;
-        map.getSource('occ-sites').setData(sites);
         const isLBSP = project.id === 'crcp_lbsp';
         const isOCC = project.id === 'ncrmp_occ';
         document.getElementById('active-project-label').textContent = project.short_name;
@@ -542,9 +614,13 @@
         }
       } catch (err) {
         console.error('Error loading project:', err);
+        if (sourceChanged) map.getSource('occ-sites').setData(currentGeoJSON);
         selector.value = currentProject.id;
+        document.getElementById('active-project-label').textContent = currentProject.short_name;
+        document.getElementById('station-count-badge').textContent = previousCount;
         showLoadError(`Unable to load project data: ${err.message}`);
       } finally {
+        map.setLayoutProperty('occ-sites-circle', 'visibility', 'visible');
         selector.disabled = false;
       }
     });
@@ -581,7 +657,7 @@
       });
 
       // Hover Popup
-      const popup = new maplibregl.Popup({ closeButton: false, closeOnClick: false });
+      sitePopup = new maplibregl.Popup({ closeButton: false, closeOnClick: false });
       map.on('mouseenter', 'occ-sites-circle', (e) => {
         map.getCanvas().style.cursor = 'pointer';
         const props = e.features[0].properties;
@@ -596,14 +672,14 @@
         } else {
           details = `Island: ${props.island}<br/>Region: ${props.region}<br/>Year: ${props.year}`;
         }
-        popup.setLngLat(coords)
+        sitePopup.setLngLat(coords)
           .setHTML(`<strong>${props.site_id}</strong><br/>${details}`)
           .addTo(map);
       });
 
       map.on('mouseleave', 'occ-sites-circle', () => {
         map.getCanvas().style.cursor = '';
-        popup.remove();
+        sitePopup.remove();
       });
 
       // Click to open Drawer
@@ -730,6 +806,7 @@
       const isOCC = currentProject.id === 'ncrmp_occ';
       const isDiel = currentProject.id === 'diel_suite';
       const isTemperature = currentProject.id === 'subsurface_temperature';
+      const requestId = ++drawerRequestId;
       const depth = isDiel ? props.site_depth_m : props.depth_m;
       const hasDepth = depth !== null && depth !== undefined && depth !== '';
       document.getElementById('drawer-site-id').textContent = props.site_id;
@@ -774,6 +851,54 @@
       document.getElementById('meta-notes').textContent = isDiel ? (props.notes || '') : '';
       document.getElementById('meta-coords').textContent = `${coords[1].toFixed(4)}°, ${coords[0].toFixed(4)}°`;
       document.getElementById('meta-comments').textContent = props.comments || 'No comments';
+
+      const cauSummary = document.getElementById('occ-cau-summary');
+      if (isOCC) {
+        document.getElementById('explore-site-link').href = `explore-site.html?site=${encodeURIComponent(props.site_id)}`;
+        cauSummary.textContent = 'Loading CAU observations...';
+        fetchSiteObservations().then(sites => {
+          if (requestId !== drawerRequestId || currentProject.id !== 'ncrmp_occ') return;
+          const records = sites[props.site_id]?.cau || [];
+          const summaries = OccObservations.summarizeCau(records, [0, 2, 5]);
+          cauSummary.replaceChildren();
+          if (!summaries.length) {
+            cauSummary.textContent = 'No CAU observations for this site.';
+            return;
+          }
+          const list = document.createElement('ul');
+          list.style.paddingLeft = '20px';
+          summaries.forEach(summary => {
+            const item = document.createElement('li');
+            item.textContent = `${summary.start} to ${summary.end}: ${summary.mean === null ? 'No records passing QC' : summary.mean.toFixed(4) + ' g cm⁻² yr⁻¹ (n=' + summary.unitCount + ' units)'}`;
+            list.appendChild(item);
+          });
+          cauSummary.appendChild(list);
+        }).catch(error => {
+          console.error('Error loading site observations:', error);
+          if (requestId === drawerRequestId && currentProject.id === 'ncrmp_occ') {
+            cauSummary.textContent = `Unable to load CAU observations: ${error.message}`;
+          }
+        });
+      }
+
+      const deploymentList = document.getElementById('occ-deployments-list');
+      deploymentList.replaceChildren();
+      if (isOCC) {
+        const deployments = occDeployments[props.site_id] || [];
+        if (!deployments.length) {
+          deploymentList.textContent = 'No current deployments listed for this site in the source.';
+        } else {
+          const list = document.createElement('ul');
+          list.style.paddingLeft = '20px';
+          deployments.forEach(deployment => {
+            const item = document.createElement('li');
+            item.style.marginBottom = '6px';
+            item.textContent = `${deployment.type} (${deployment.instrument_id}) — ${deployment.deployed_utc ? deployment.deployed_utc + ' UTC' : 'Date not recorded'}`;
+            list.appendChild(item);
+          });
+          deploymentList.appendChild(list);
+        }
+      }
 
       // Accessions Tab
       populateAccessions(isLBSP ? 'AMSM' : (props.accession_region || props.region));

@@ -59,9 +59,9 @@
     },
     {
       "id": "subsurface_temperature",
-      "title": "Subsurface Water Temperature",
-      "short_name": "Subsurface Temperature",
-      "description": "Subsurface temperature instrument deployments and valid-data periods, including all instrument types in the source.",
+      "title": "Subsurface Water Temperature (STR)",
+      "short_name": "Subsurface Temperature (STR)",
+      "description": "Subsurface temperature recorder (STR) deployments and valid-data periods; excludes SST-STR and other instrument types.",
       "site_data_url": "data/str_sites.geojson",
       "accession_project_titles": ["OCC - STR"]
     },

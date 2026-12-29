@@ -1,29 +1,7 @@
 {
   "type": "FeatureCollection",
-  "totalFeatures": 2304,
+  "totalFeatures": 2099,
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.72265836,
-          -14.28457978
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-046",
-        "record_id": "1301",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -48,28 +26,6 @@
         "deployment_date": "2010-02-23",
         "valid_data_start": "2010-02-25",
         "valid_data_end": "2012-04-02"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.56226998,
-          -14.28365995
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-043",
-        "record_id": "1303",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -121,28 +77,6 @@
         "deployment_date": "2010-04-03",
         "valid_data_start": "2010-04-03",
         "valid_data_end": "2011-03-20"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -159.978453,
-          -0.37947114
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JAR-020",
-        "record_id": "1385",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Jarvis",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -477,28 +411,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.83348934,
-          -14.32832602
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-040",
-        "record_id": "1311",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -170.56226998,
           -14.28365995
         ]
@@ -669,30 +581,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -159.97911156,
-          -0.36781568
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JAR-018",
-        "record_id": "1389",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Jarvis",
-        "years": [
-          2010
-        ],
-        "deployment_date": "2010-04-04",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -159.99090574,
           -0.36337277
         ]
@@ -791,28 +679,6 @@
         "deployment_date": "2010-09-10",
         "valid_data_start": "2010-09-12",
         "valid_data_end": "2013-09-02"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -166.27518601,
-          23.85626083
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-020",
-        "record_id": "1548",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -1403,30 +1269,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -175.8159111,
-          27.85395389
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PHR-025",
-        "record_id": "1181",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Pearl & Hermes",
-        "years": [
-          2009
-        ],
-        "deployment_date": "2009-09-25",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -158.23435815,
           21.5319699
         ]
@@ -1935,31 +1777,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -156.67068,
-          20.77162
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-AUA-012",
-        "record_id": "1133",
-        "instrument_type": "STPR",
-        "region": "MHI",
-        "accession_region": "MHI/NWHI",
-        "island": "'Au'au Channel",
-        "years": [
-          2008,
-          2009
-        ],
-        "deployment_date": "2008-08-08",
-        "valid_data_start": "2008-08-08",
-        "valid_data_end": "2009-07-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           145.09860956,
           20.14002697
         ]
@@ -2235,28 +2052,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          144.80048966,
-          13.52898692
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-GUA-018",
-        "record_id": "1120",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Guam",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -156.67068,
           20.77162
         ]
@@ -2273,31 +2068,6 @@
           2009
         ],
         "deployment_date": "2008-08-08",
-        "valid_data_start": "2008-08-08",
-        "valid_data_end": "2009-07-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -156.67362,
-          20.77813
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-AUA-013",
-        "record_id": "1140",
-        "instrument_type": "STPR",
-        "region": "MHI",
-        "accession_region": "MHI/NWHI",
-        "island": "'Au'au Channel",
-        "years": [
-          2008,
-          2009
-        ],
-        "deployment_date": "2008-08-06",
         "valid_data_start": "2008-08-08",
         "valid_data_end": "2009-07-25"
       }
@@ -2411,31 +2181,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -162.03291957,
-          5.88292147
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-043",
-        "record_id": "1436",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2010,
-          2011
-        ],
-        "deployment_date": "2010-04-09",
-        "valid_data_start": "2010-04-16",
-        "valid_data_end": "2011-05-16"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -162.03419974,
           5.882811
         ]
@@ -2449,30 +2194,6 @@
         "island": "Palmyra",
         "years": [],
         "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -162.04045021,
-          5.87452674
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-033",
-        "record_id": "1438",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2010
-        ],
-        "deployment_date": "2010-04-09",
         "valid_data_start": "",
         "valid_data_end": ""
       }
@@ -2501,31 +2222,6 @@
         "deployment_date": "2010-04-09",
         "valid_data_start": "2010-04-09",
         "valid_data_end": "2012-05-15"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -156.68153,
-          20.80937
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-AUA-008",
-        "record_id": "1146",
-        "instrument_type": "STPR",
-        "region": "MHI",
-        "accession_region": "MHI/NWHI",
-        "island": "'Au'au Channel",
-        "years": [
-          2009,
-          2010
-        ],
-        "deployment_date": "2009-07-30",
-        "valid_data_start": "2009-07-30",
-        "valid_data_end": "2010-07-08"
       }
     },
     {
@@ -2683,30 +2379,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -160.00819148,
-          -0.36901672
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JAR-012",
-        "record_id": "1364",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Jarvis",
-        "years": [
-          2010
-        ],
-        "deployment_date": "2010-04-01",
-        "valid_data_start": "2010-04-01",
-        "valid_data_end": "2010-04-05"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -160.00807716,
           -0.36889108
         ]
@@ -2770,31 +2442,6 @@
         "deployment_date": "",
         "valid_data_start": "",
         "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -156.6497,
-          20.80608
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-AUA-004",
-        "record_id": "1152",
-        "instrument_type": "STPR",
-        "region": "MHI",
-        "accession_region": "MHI/NWHI",
-        "island": "'Au'au Channel",
-        "years": [
-          2009,
-          2010
-        ],
-        "deployment_date": "2009-09-17",
-        "valid_data_start": "2009-09-17",
-        "valid_data_end": "2010-04-06"
       }
     },
     {
@@ -3178,53 +2825,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          150.29904186,
-          -5.15686551
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KIM-010",
-        "record_id": "1160",
-        "instrument_type": "SST-STR",
-        "region": "CT",
-        "accession_region": "PACIFIC",
-        "island": "New Britain",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -173.91587773,
-          25.96764422
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-LIS-016",
-        "record_id": "1166",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Lisianski",
-        "years": [
-          2009,
-          2010
-        ],
-        "deployment_date": "2009-09-10",
-        "valid_data_start": "2009-09-10",
-        "valid_data_end": "2010-09-22"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -169.52671995,
           16.74806572
         ]
@@ -3295,32 +2895,6 @@
         "deployment_date": "2010-01-27",
         "valid_data_start": "2010-01-27",
         "valid_data_end": "2011-04-23"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -169.49968672,
-          16.75957222
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JOH-016",
-        "record_id": "1279",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Johnston",
-        "years": [
-          2010,
-          2011,
-          2012
-        ],
-        "deployment_date": "2010-01-25",
-        "valid_data_start": "2010-01-25",
-        "valid_data_end": "2012-03-03"
       }
     },
     {
@@ -3458,31 +3032,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -162.16857011,
-          5.88382009
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-036",
-        "record_id": "1450",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2010,
-          2011
-        ],
-        "deployment_date": "2010-04-11",
-        "valid_data_start": "2010-04-16",
-        "valid_data_end": "2011-05-16"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -175.88099733,
           27.78206181
         ]
@@ -3503,30 +3052,6 @@
         "deployment_date": "2010-09-13",
         "valid_data_start": "2010-09-13",
         "valid_data_end": "2013-07-15"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -175.81587581,
-          27.8539269
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PHR-025",
-        "record_id": "1558",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Pearl & Hermes",
-        "years": [
-          2010
-        ],
-        "deployment_date": "2010-09-14",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -3631,31 +3156,6 @@
         "deployment_date": "2009-09-02",
         "valid_data_start": "2009-09-02",
         "valid_data_end": "2010-07-15"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -178.34321885,
-          28.41812982
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KUR-019",
-        "record_id": "1167",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Kure",
-        "years": [
-          2009,
-          2010
-        ],
-        "deployment_date": "2009-09-16",
-        "valid_data_start": "2009-09-16",
-        "valid_data_end": "2010-09-18"
       }
     },
     {
@@ -5005,30 +4505,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -166.27520629,
-          23.85631179
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-020",
-        "record_id": "1539",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [
-          2010
-        ],
-        "deployment_date": "2010-09-07",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -159.9745,
           -0.37545
         ]
@@ -5124,31 +4600,6 @@
         "deployment_date": "2004-09-21",
         "valid_data_start": "2004-09-21",
         "valid_data_end": "2006-07-05"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -177.344017,
-          28.217883
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MID-010",
-        "record_id": "70",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Midway",
-        "years": [
-          2003,
-          2004
-        ],
-        "deployment_date": "2003-07-28",
-        "valid_data_start": "2003-07-29",
-        "valid_data_end": "2004-10-01"
       }
     },
     {
@@ -5363,32 +4814,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.23195575,
-          20.02909239
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MAU-025",
-        "record_id": "1100",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Maug",
-        "years": [
-          2009,
-          2010,
-          2011
-        ],
-        "deployment_date": "2009-04-28",
-        "valid_data_start": "2009-04-28",
-        "valid_data_end": "2011-04-18"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           145.20771881,
           20.01772041
         ]
@@ -5567,31 +4992,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.72285,
-          15.2375
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-SAI-022",
-        "record_id": "1128",
-        "instrument_type": "SBE37",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Saipan",
-        "years": [
-          2004,
-          2005
-        ],
-        "deployment_date": "2004-06-22",
-        "valid_data_start": "2004-06-22",
-        "valid_data_end": "2005-02-27"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -169.651832,
           -14.18076
         ]
@@ -5733,31 +5133,6 @@
         "deployment_date": "",
         "valid_data_start": "",
         "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.833393,
-          -14.328383
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-040",
-        "record_id": "289",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2005,
-          2006
-        ],
-        "deployment_date": "2005-08-05",
-        "valid_data_start": "2005-08-06",
-        "valid_data_end": "2006-02-21"
       }
     },
     {
@@ -5923,32 +5298,6 @@
       },
       "properties": {
         "site_id": "OCC-ROS-017",
-        "record_id": "383",
-        "instrument_type": "SBE37",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Rose",
-        "years": [
-          2006,
-          2007,
-          2008
-        ],
-        "deployment_date": "2006-03-07",
-        "valid_data_start": "2006-03-07",
-        "valid_data_end": "2008-03-12"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -168.160183,
-          -14.5514
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-ROS-017",
         "record_id": "694",
         "instrument_type": "STR",
         "region": "AMSM",
@@ -5961,58 +5310,6 @@
         "deployment_date": "2006-03-07",
         "valid_data_start": "2006-03-07",
         "valid_data_end": "2007-09-02"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.694782,
-          15.170213
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-SAI-021",
-        "record_id": "410",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Saipan",
-        "years": [
-          2007,
-          2008,
-          2009
-        ],
-        "deployment_date": "2007-05-21",
-        "valid_data_start": "2007-05-21",
-        "valid_data_end": "2009-04-13"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.757425,
-          18.127275
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAG-018",
-        "record_id": "299",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Pagan",
-        "years": [
-          2005,
-          2006,
-          2007
-        ],
-        "deployment_date": "2005-09-06",
-        "valid_data_start": "2005-09-06",
-        "valid_data_end": "2007-06-04"
       }
     },
     {
@@ -6063,32 +5360,6 @@
         "deployment_date": "2006-03-03",
         "valid_data_start": "2006-03-03",
         "valid_data_end": "2008-03-02"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -169.508902,
-          -14.244088
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TAU-016",
-        "record_id": "377",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tau",
-        "years": [
-          2006,
-          2007,
-          2008
-        ],
-        "deployment_date": "2006-03-04",
-        "valid_data_start": "2006-03-04",
-        "valid_data_end": "2008-02-14"
       }
     },
     {
@@ -6432,28 +5703,6 @@
         ]
       },
       "properties": {
-        "site_id": "OCC-TAU-016",
-        "record_id": "295",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tau",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -169.50881,
-          -14.243952
-        ]
-      },
-      "properties": {
         "site_id": "OCC-TAU-015",
         "record_id": "296",
         "instrument_type": "STR",
@@ -6618,28 +5867,6 @@
         "deployment_date": "2005-08-01",
         "valid_data_start": "2005-08-01",
         "valid_data_end": "2006-07-30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          166.622117,
-          19.307397
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-WAK-017",
-        "record_id": "323",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Wake",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -6973,53 +6200,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.163237,
-          14.127482
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-ROT-011",
-        "record_id": "329",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Rota",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.76332,
-          -14.366748
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-037",
-        "record_id": "367",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2006,
-          2007
-        ],
-        "deployment_date": "2006-02-26",
-        "valid_data_start": "2006-02-26",
-        "valid_data_end": "2007-04-06"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -169.626617,
           -14.181683
         ]
@@ -7205,28 +6385,6 @@
         ]
       },
       "properties": {
-        "site_id": "OCC-TUT-043",
-        "record_id": "286",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.56222,
-          -14.283675
-        ]
-      },
-      "properties": {
         "site_id": "OCC-TUT-044",
         "record_id": "287",
         "instrument_type": "STR",
@@ -7321,28 +6479,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -169.499632,
-          16.759557
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JOH-016",
-        "record_id": "332",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Johnston",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -162.03069862,
           5.86425531
         ]
@@ -7421,28 +6557,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          150.29904186,
-          -5.15686551
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KIM-010",
-        "record_id": "1254",
-        "instrument_type": "SST-STR",
-        "region": "CT",
-        "accession_region": "PACIFIC",
-        "island": "New Britain",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           145.76787653,
           16.71059266
         ]
@@ -7462,28 +6576,6 @@
         "deployment_date": "2009-04-21",
         "valid_data_start": "2009-04-21",
         "valid_data_end": "2011-04-10"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.757517,
-          18.12726455
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAG-018",
-        "record_id": "1080",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Pagan",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -7850,28 +6942,6 @@
         ]
       },
       "properties": {
-        "site_id": "OCC-ROT-008",
-        "record_id": "401",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Rota",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.163817,
-          14.12835
-        ]
-      },
-      "properties": {
         "site_id": "OCC-ROT-009",
         "record_id": "402",
         "instrument_type": "STR",
@@ -7908,32 +6978,6 @@
         "deployment_date": "2005-07-22",
         "valid_data_start": "2005-07-23",
         "valid_data_end": "2007-03-05"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -177.429717,
-          28.231933
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MID-002",
-        "record_id": "249",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Midway",
-        "years": [
-          2004,
-          2005,
-          2006
-        ],
-        "deployment_date": "2004-10-04",
-        "valid_data_start": "2004-10-04",
-        "valid_data_end": "2006-09-16"
       }
     },
     {
@@ -8167,54 +7211,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -178.344567,
-          28.418583
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KUR-026",
-        "record_id": "821",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Kure",
-        "years": [
-          2004,
-          2005,
-          2006
-        ],
-        "deployment_date": "2004-10-05",
-        "valid_data_start": "2004-10-06",
-        "valid_data_end": "2006-09-16"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -177.344367,
-          28.218233
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MID-010",
-        "record_id": "273",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Midway",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -160.061788,
           21.951278
         ]
@@ -8418,31 +7414,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -166.271833,
-          23.856783
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-026",
-        "record_id": "723",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [
-          2005,
-          2006
-        ],
-        "deployment_date": "2005-04-11",
-        "valid_data_start": "2005-04-13",
-        "valid_data_end": "2006-09-04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -171.7425,
           25.7724
         ]
@@ -8461,31 +7432,6 @@
         "deployment_date": "2005-06-13",
         "valid_data_start": "2005-06-13",
         "valid_data_end": "2006-09-10"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -173.916,
-          25.9677
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-LIS-016",
-        "record_id": "272",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Lisianski",
-        "years": [
-          2005,
-          2006
-        ],
-        "deployment_date": "2005-06-14",
-        "valid_data_start": "2005-06-14",
-        "valid_data_end": "2006-09-25"
       }
     },
     {
@@ -8518,28 +7464,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.7632577,
-          -14.36669913
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-037",
-        "record_id": "1330",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -159.99117723,
           -0.3629116
         ]
@@ -8559,30 +7483,6 @@
         "deployment_date": "2010-04-04",
         "valid_data_start": "2010-04-04",
         "valid_data_end": "2012-05-04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -160.0082033,
-          -0.36900985
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JAR-015",
-        "record_id": "1396",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Jarvis",
-        "years": [
-          2010
-        ],
-        "deployment_date": "2010-04-05",
-        "valid_data_start": "2010-04-05",
-        "valid_data_end": "2010-07-08"
       }
     },
     {
@@ -8849,55 +7749,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -168.15343271,
-          -14.52931476
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-ROS-021",
-        "record_id": "1327",
-        "instrument_type": "SBE37",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Rose",
-        "years": [
-          2010
-        ],
-        "deployment_date": "2010-03-02",
-        "valid_data_start": "2010-03-03",
-        "valid_data_end": "2010-03-05"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -162.12817,
-          5.8971
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-053",
-        "record_id": "1401",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2010,
-          2011
-        ],
-        "deployment_date": "2010-04-07",
-        "valid_data_start": "2010-04-14",
-        "valid_data_end": "2011-05-16"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -162.12811318,
           5.89639035
         ]
@@ -8938,55 +7789,6 @@
           2010
         ],
         "deployment_date": "2010-04-07",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -162.00237,
-          5.87611
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-034",
-        "record_id": "1455",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2010,
-          2011
-        ],
-        "deployment_date": "2010-04-13",
-        "valid_data_start": "2010-04-14",
-        "valid_data_end": "2011-05-16"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -162.34220635,
-          6.39242275
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KIN-021",
-        "record_id": "1456",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Kingman",
-        "years": [
-          2010
-        ],
-        "deployment_date": "2010-04-14",
         "valid_data_start": "",
         "valid_data_end": ""
       }
@@ -9211,28 +8013,6 @@
         "deployment_date": "2010-04-07",
         "valid_data_start": "2010-04-07",
         "valid_data_end": "2011-05-03"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -175.881429,
-          27.78211948
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PHR-028",
-        "record_id": "1552",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Pearl & Hermes",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -9495,31 +8275,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -162.03058588,
-          5.86366254
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-046",
-        "record_id": "1420",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2010,
-          2011
-        ],
-        "deployment_date": "2010-04-08",
-        "valid_data_start": "2010-04-16",
-        "valid_data_end": "2011-05-16"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -175.78083803,
           27.95767928
         ]
@@ -9763,28 +8518,6 @@
         ]
       },
       "properties": {
-        "site_id": "OCC-ROS-017",
-        "record_id": "1340",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Rose",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -168.15994595,
-          -14.55157475
-        ]
-      },
-      "properties": {
         "site_id": "OCC-ROS-018",
         "record_id": "1341",
         "instrument_type": "STR",
@@ -9799,30 +8532,6 @@
         "deployment_date": "2010-03-05",
         "valid_data_start": "2010-03-05",
         "valid_data_end": "2012-04-18"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -169.65199747,
-          -14.18065307
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-OFU-022",
-        "record_id": "1343",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Ofu & Olosega",
-        "years": [
-          2010
-        ],
-        "deployment_date": "2010-03-10",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -10726,28 +9435,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.69474485,
-          15.17189115
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-SAI-018",
-        "record_id": "1703",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Saipan",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -168.15999775,
           -14.55158589
         ]
@@ -11003,30 +9690,6 @@
         "deployment_date": "2007-05-21",
         "valid_data_start": "2007-05-21",
         "valid_data_end": "2009-04-13"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.231948,
-          20.029088
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MAU-025",
-        "record_id": "412",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Maug",
-        "years": [
-          2007
-        ],
-        "deployment_date": "2007-05-30",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -11896,32 +10559,6 @@
         ]
       },
       "properties": {
-        "site_id": "OCC-ROT-008",
-        "record_id": "1704",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Rota",
-        "years": [
-          2011,
-          2012,
-          2013
-        ],
-        "deployment_date": "2011-04-30",
-        "valid_data_start": "2011-05-01",
-        "valid_data_end": "2013-05-06"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.16363142,
-          14.12827296
-        ]
-      },
-      "properties": {
         "site_id": "OCC-ROT-009",
         "record_id": "1705",
         "instrument_type": "STR",
@@ -12025,28 +10662,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.163352,
-          14.12772
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-ROT-011",
-        "record_id": "312",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Rota",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -171.090845,
           -11.058583
         ]
@@ -12090,32 +10705,6 @@
         "deployment_date": "2006-02-11",
         "valid_data_start": "",
         "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.562283,
-          -14.283717
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-043",
-        "record_id": "352",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2006,
-          2007,
-          2008
-        ],
-        "deployment_date": "2006-02-18",
-        "valid_data_start": "2006-02-18",
-        "valid_data_end": "2008-02-08"
       }
     },
     {
@@ -12411,28 +11000,6 @@
         "deployment_date": "2016-09-24",
         "valid_data_start": "2016-09-24",
         "valid_data_end": "2019-08-28"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.69470269,
-          15.17183851
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-SAI-018",
-        "record_id": "1659",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Saipan",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -12944,58 +11511,6 @@
         "deployment_date": "2006-10-01",
         "valid_data_start": "2006-10-01",
         "valid_data_end": "2007-10-01"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.800483,
-          13.529
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-GUA-018",
-        "record_id": "394",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Guam",
-        "years": [
-          2007,
-          2008,
-          2009
-        ],
-        "deployment_date": "2007-05-13",
-        "valid_data_start": "2007-05-13",
-        "valid_data_end": "2009-04-05"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -160.01545,
-          -0.379117
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JAR-010",
-        "record_id": "682",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Jarvis",
-        "years": [
-          2006,
-          2007,
-          2008
-        ],
-        "deployment_date": "2006-03-20",
-        "valid_data_start": "2006-03-20",
-        "valid_data_end": "2008-03-26"
       }
     },
     {
@@ -13876,28 +12391,6 @@
         ]
       },
       "properties": {
-        "site_id": "OCC-JAR-027",
-        "record_id": "431",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Jarvis",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -159.97435,
-          -0.375583
-        ]
-      },
-      "properties": {
         "site_id": "OCC-JAR-028",
         "record_id": "432",
         "instrument_type": "STR",
@@ -14347,28 +12840,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.87194254,
-          13.71660383
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PHI-007",
-        "record_id": "2130",
-        "instrument_type": "SST-STR",
-        "region": "CT",
-        "accession_region": "PACIFIC",
-        "island": "Philippines",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           120.89512663,
           13.65884665
         ]
@@ -14625,28 +13096,6 @@
         "deployment_date": "2011-04-10",
         "valid_data_start": "2011-04-10",
         "valid_data_end": "2014-04-19"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.75750569,
-          18.12725575
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAG-018",
-        "record_id": "1666",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Pagan",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -14956,32 +13405,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          144.800467,
-          13.529
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-GUA-018",
-        "record_id": "316",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Guam",
-        "years": [
-          2005,
-          2006,
-          2007
-        ],
-        "deployment_date": "2005-10-04",
-        "valid_data_start": "2005-10-05",
-        "valid_data_end": "2007-05-13"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -170.623733,
           -14.2519
         ]
@@ -15132,28 +13555,6 @@
         "deployment_date": "2010-09-23",
         "valid_data_start": "2010-09-25",
         "valid_data_end": "2013-09-10"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -173.91583608,
-          25.96761161
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-LIS-016",
-        "record_id": "1604",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Lisianski",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -15372,32 +13773,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.76379004,
-          -14.36334528
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-036",
-        "record_id": "1767",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2012,
-          2013,
-          2014
-        ],
-        "deployment_date": "2012-04-03",
-        "valid_data_start": "2012-04-03",
-        "valid_data_end": "2014-11-08"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -162.38202475,
           6.42956422
         ]
@@ -15471,33 +13846,6 @@
         "deployment_date": "2012-05-11",
         "valid_data_start": "2012-05-12",
         "valid_data_end": "2015-04-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.80046937,
-          13.52902045
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-GUA-018",
-        "record_id": "1716",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Guam",
-        "years": [
-          2011,
-          2012,
-          2013,
-          2014
-        ],
-        "deployment_date": "2011-05-08",
-        "valid_data_start": "2011-05-08",
-        "valid_data_end": "2014-04-03"
       }
     },
     {
@@ -15602,30 +13950,6 @@
         "deployment_date": "2012-04-18",
         "valid_data_start": "2012-04-19",
         "valid_data_end": "2015-03-18"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -168.16030947,
-          -14.55125389
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-ROS-017",
-        "record_id": "1807",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Rose",
-        "years": [
-          2012
-        ],
-        "deployment_date": "2012-04-22",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -15943,28 +14267,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -162.040417,
-          5.874472
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-033",
-        "record_id": "1641",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           166.59834056,
           19.31627096
         ]
@@ -16231,33 +14533,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.69474485,
-          15.17189115
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-SAI-018",
-        "record_id": "1719",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Saipan",
-        "years": [
-          2011,
-          2012,
-          2013,
-          2014
-        ],
-        "deployment_date": "2011-05-26",
-        "valid_data_start": "2011-05-26",
-        "valid_data_end": "2014-05-07"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -157.86534947,
           21.28873469
         ]
@@ -16403,58 +14678,6 @@
         "deployment_date": "2012-04-23",
         "valid_data_start": "2012-04-23",
         "valid_data_end": "2015-03-15"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.417778,
-          12.83819
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-SRR-001",
-        "record_id": "318",
-        "instrument_type": "SBE37",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Santa Rosa",
-        "years": [
-          2005,
-          2006,
-          2007
-        ],
-        "deployment_date": "2005-10-06",
-        "valid_data_start": "2005-10-07",
-        "valid_data_end": "2007-05-08"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.83355,
-          -14.328383
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-040",
-        "record_id": "359",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2006,
-          2007,
-          2008
-        ],
-        "deployment_date": "2006-02-21",
-        "valid_data_start": "2006-02-21",
-        "valid_data_end": "2008-02-05"
       }
     },
     {
@@ -17313,30 +15536,6 @@
       },
       "properties": {
         "site_id": "OCC-WAK-017",
-        "record_id": "1649",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Wake",
-        "years": [
-          2011
-        ],
-        "deployment_date": "2011-03-24",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          166.62214357,
-          19.30735923
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-WAK-017",
         "record_id": "1650",
         "instrument_type": "STR",
         "region": "PRIA",
@@ -17539,28 +15738,6 @@
         "deployment_date": "2012-04-04",
         "valid_data_start": "2012-04-05",
         "valid_data_end": "2015-02-27"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.72461084,
-          -14.28149616
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-035",
-        "record_id": "1773",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -18063,31 +16240,6 @@
         ],
         "deployment_date": "2005-10-20",
         "valid_data_start": "2005-10-20",
-        "valid_data_end": "2006-09-07"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.633817,
-          25.446433
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MAR-007",
-        "record_id": "744",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Maro",
-        "years": [
-          2005,
-          2006
-        ],
-        "deployment_date": "2005-10-16",
-        "valid_data_start": "2005-10-16",
         "valid_data_end": "2006-09-07"
       }
     },
@@ -19088,30 +17240,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -177.344367,
-          28.218233
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MID-010",
-        "record_id": "244",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Midway",
-        "years": [
-          2004
-        ],
-        "deployment_date": "2004-10-01",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -177.367867,
           28.277667
         ]
@@ -19548,28 +17676,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.68251341,
-          -14.29131841
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-034",
-        "record_id": "1775",
-        "instrument_type": "SBE37",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -162.12135108,
           5.88244848
         ]
@@ -19819,30 +17925,6 @@
         "deployment_date": "2004-10-09",
         "valid_data_start": "2004-10-10",
         "valid_data_end": "2006-09-01"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -173.916,
-          25.9677
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-LIS-016",
-        "record_id": "259",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Lisianski",
-        "years": [
-          2004
-        ],
-        "deployment_date": "2004-10-10",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -20469,30 +18551,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.23207,
-          20.029255
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MAU-025",
-        "record_id": "302",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Maug",
-        "years": [
-          2005
-        ],
-        "deployment_date": "2005-09-11",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           145.20775,
           20.017762
         ]
@@ -20538,31 +18596,6 @@
         "deployment_date": "2005-09-11",
         "valid_data_start": "2005-09-11",
         "valid_data_end": "2007-05-30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -164.71215,
-          23.567917
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-NEC-003",
-        "record_id": "265",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Necker",
-        "years": [
-          2005,
-          2006
-        ],
-        "deployment_date": "2005-04-10",
-        "valid_data_start": "2005-04-16",
-        "valid_data_end": "2006-09-03"
       }
     },
     {
@@ -21144,57 +19177,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.23197335,
-          20.02908133
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MAU-025",
-        "record_id": "1689",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Maug",
-        "years": [
-          2011,
-          2012,
-          2013
-        ],
-        "deployment_date": "2011-04-18",
-        "valid_data_start": "2011-04-18",
-        "valid_data_end": "2013-08-03"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.67895227,
-          -14.28976852
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-032",
-        "record_id": "1783",
-        "instrument_type": "SBE37",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2012,
-          2013
-        ],
-        "deployment_date": "2012-04-08",
-        "valid_data_start": "2012-04-14",
-        "valid_data_end": "2013-04-03"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -162.07818151,
           5.89667936
         ]
@@ -21342,30 +19324,6 @@
         "deployment_date": "2013-07-15",
         "valid_data_start": "2013-07-16",
         "valid_data_end": "2016-07-02"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -176.460118,
-          0.189935
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-BAK-019",
-        "record_id": "760",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Baker",
-        "years": [
-          2006
-        ],
-        "deployment_date": "2006-01-30",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -22130,31 +20088,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -162.061833,
-          5.882783
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-060",
-        "record_id": "440",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2006,
-          2007
-        ],
-        "deployment_date": "2006-03-24",
-        "valid_data_start": "2006-03-24",
-        "valid_data_end": "2007-05-14"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -162.062167,
           5.88235
         ]
@@ -22878,28 +20811,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.68072144,
-          -14.29142838
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-031",
-        "record_id": "1789",
-        "instrument_type": "SBE37",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -162.07525388,
           5.86935385
         ]
@@ -23094,28 +21005,6 @@
         "deployment_date": "2005-09-23",
         "valid_data_start": "2005-09-23",
         "valid_data_end": "2007-05-27"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -176.46015,
-          0.18995
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-BAK-020",
-        "record_id": "347",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Baker",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -24550,28 +22439,6 @@
         ]
       },
       "properties": {
-        "site_id": "OCC-ROT-008",
-        "record_id": "1026",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Rota",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.16364383,
-          14.12826081
-        ]
-      },
-      "properties": {
         "site_id": "OCC-ROT-009",
         "record_id": "1028",
         "instrument_type": "STR",
@@ -24608,30 +22475,6 @@
         "deployment_date": "2009-04-09",
         "valid_data_start": "2009-04-10",
         "valid_data_end": "2011-04-30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          166.65724103,
-          19.27671994
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-WAK-023",
-        "record_id": "1032",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Wake",
-        "years": [
-          2009
-        ],
-        "deployment_date": "2009-03-22",
-        "valid_data_start": "2009-03-26",
-        "valid_data_end": "2009-10-02"
       }
     },
     {
@@ -24968,55 +22811,6 @@
         "deployment_date": "2008-05-14",
         "valid_data_start": "2008-05-14",
         "valid_data_end": "2009-02-06"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -166.271833,
-          23.856783
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-026",
-        "record_id": "813",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [
-          2003,
-          2004
-        ],
-        "deployment_date": "2003-08-26",
-        "valid_data_start": "2003-08-26",
-        "valid_data_end": "2004-06-20"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -166.271833,
-          23.856783
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-026",
-        "record_id": "725",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [
-          2004
-        ],
-        "deployment_date": "2004-06-22",
-        "valid_data_start": "2004-06-22",
-        "valid_data_end": "2004-08-08"
       }
     },
     {
@@ -25957,31 +23751,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.633817,
-          25.446517
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MAR-007",
-        "record_id": "740",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Maro",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-10-01",
-        "valid_data_start": "2002-10-01",
-        "valid_data_end": "2003-03-21"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -177.344293,
           28.217948
         ]
@@ -26760,55 +24529,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.633817,
-          25.446433
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MAR-007",
-        "record_id": "742",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Maro",
-        "years": [
-          2004,
-          2005
-        ],
-        "deployment_date": "2004-09-24",
-        "valid_data_start": "2004-09-24",
-        "valid_data_end": "2005-10-14"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -177.344017,
-          28.217883
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MID-010",
-        "record_id": "746",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Midway",
-        "years": [
-          2002
-        ],
-        "deployment_date": "2002-07-23",
-        "valid_data_start": "2002-07-24",
-        "valid_data_end": "2002-09-20"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -173.916083,
           25.967667
         ]
@@ -26858,30 +24578,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -177.344293,
-          28.217948
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MID-010",
-        "record_id": "872",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Midway",
-        "years": [
-          2008
-        ],
-        "deployment_date": "2008-09-25",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           144.70391924,
           13.24216951
         ]
@@ -26901,30 +24597,6 @@
         "deployment_date": "2009-04-07",
         "valid_data_start": "2009-04-10",
         "valid_data_end": "2011-05-07"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          144.80048966,
-          13.52898692
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-GUA-018",
-        "record_id": "1016",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Guam",
-        "years": [
-          2009
-        ],
-        "deployment_date": "2009-04-05",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -27520,31 +25192,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.633817,
-          25.446517
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MAR-007",
-        "record_id": "741",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Maro",
-        "years": [
-          2003,
-          2004
-        ],
-        "deployment_date": "2003-08-24",
-        "valid_data_start": "2003-08-24",
-        "valid_data_end": "2004-04-21"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -155.68430996,
           18.92253868
         ]
@@ -27866,30 +25513,6 @@
           2014
         ],
         "deployment_date": "2014-04-12",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -169.50890095,
-          -14.24403325
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TAU-016",
-        "record_id": "1352",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tau",
-        "years": [
-          2010
-        ],
-        "deployment_date": "2010-03-12",
         "valid_data_start": "",
         "valid_data_end": ""
       }
@@ -28320,28 +25943,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -169.499638,
-          16.759557
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JOH-016",
-        "record_id": "578",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Johnston",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           145.6215135,
           15.08079185
         ]
@@ -28361,30 +25962,6 @@
         "deployment_date": "2009-04-12",
         "valid_data_start": "2009-04-12",
         "valid_data_end": "2011-05-02"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.69478449,
-          15.17020069
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-SAI-021",
-        "record_id": "1056",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Saipan",
-        "years": [
-          2009
-        ],
-        "deployment_date": "2009-04-13",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -29272,32 +26849,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -162.102893,
-          5.884628
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-058",
-        "record_id": "935",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2008,
-          2009,
-          2010
-        ],
-        "deployment_date": "2008-04-01",
-        "valid_data_start": "2008-04-01",
-        "valid_data_end": "2010-04-10"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -162.002058,
           5.876365
         ]
@@ -29708,56 +27259,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -177.42974631,
-          28.23182048
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MID-002",
-        "record_id": "881",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Midway",
-        "years": [
-          2008,
-          2009
-        ],
-        "deployment_date": "2008-09-28",
-        "valid_data_start": "2008-09-29",
-        "valid_data_end": "2009-10-07"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -178.34326998,
-          28.41816997
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KUR-019",
-        "record_id": "883",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Kure",
-        "years": [
-          2008,
-          2009
-        ],
-        "deployment_date": "2008-09-29",
-        "valid_data_start": "2008-09-29",
-        "valid_data_end": "2009-09-16"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -178.34326998,
           28.41816997
         ]
@@ -29840,30 +27341,6 @@
         ]
       },
       "properties": {
-        "site_id": "OCC-KIN-021",
-        "record_id": "669",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Kingman",
-        "years": [
-          2008
-        ],
-        "deployment_date": "2008-04-05",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -162.342165,
-          6.392402
-        ]
-      },
-      "properties": {
         "site_id": "OCC-KIN-005",
         "record_id": "670",
         "instrument_type": "STR",
@@ -29930,56 +27407,6 @@
         "deployment_date": "2008-04-06",
         "valid_data_start": "2008-04-06",
         "valid_data_end": "2010-04-16"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -162.102833,
-          5.884683
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-058",
-        "record_id": "712",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2002
-        ],
-        "deployment_date": "2002-03-15",
-        "valid_data_start": "2002-03-15",
-        "valid_data_end": "2002-10-23"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -162.10282,
-          5.88467
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-058",
-        "record_id": "713",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2004,
-          2005,
-          2006
-        ],
-        "deployment_date": "2004-03-30",
-        "valid_data_start": "2004-03-30",
-        "valid_data_end": "2006-03-25"
       }
     },
     {
@@ -30606,31 +28033,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          166.60978965,
-          19.32582909
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-WAK-015",
-        "record_id": "1022",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Wake",
-        "years": [
-          2009,
-          2010
-        ],
-        "deployment_date": "2009-03-22",
-        "valid_data_start": "2009-03-26",
-        "valid_data_end": "2010-03-08"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           166.60962696,
           19.32545811
         ]
@@ -30723,56 +28125,6 @@
         "deployment_date": "2004-03-30",
         "valid_data_start": "2004-03-30",
         "valid_data_end": "2006-03-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -162.1028,
-          5.884683
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-058",
-        "record_id": "715",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2006,
-          2007,
-          2008
-        ],
-        "deployment_date": "2006-03-25",
-        "valid_data_start": "2006-03-26",
-        "valid_data_end": "2008-04-01"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -168.160183,
-          -14.5514
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-ROS-017",
-        "record_id": "699",
-        "instrument_type": "SBE37",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Rose",
-        "years": [
-          2004
-        ],
-        "deployment_date": "2004-02-08",
-        "valid_data_start": "2004-02-09",
-        "valid_data_end": "2004-10-02"
       }
     },
     {
@@ -32455,28 +29807,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -166.27509775,
-          23.85623225
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-020",
-        "record_id": "835",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -166.26133684,
           23.76895216
         ]
@@ -33435,30 +30765,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          166.65103549,
-          19.30614755
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-WAK-024",
-        "record_id": "1036",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Wake",
-        "years": [
-          2009
-        ],
-        "deployment_date": "2009-03-23",
-        "valid_data_start": "2009-03-26",
-        "valid_data_end": "2009-10-18"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -166.21969898,
           23.86606632
         ]
@@ -34288,30 +31594,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -166.271833,
-          23.856783
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-026",
-        "record_id": "724",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [
-          2002
-        ],
-        "deployment_date": "2002-04-23",
-        "valid_data_start": "2002-04-23",
-        "valid_data_end": "2002-09-10"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -168.1572,
           -14.53294
         ]
@@ -34338,31 +31620,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -175.81593951,
-          27.85393042
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PHR-025",
-        "record_id": "851",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Pearl & Hermes",
-        "years": [
-          2008,
-          2009
-        ],
-        "deployment_date": "2008-09-22",
-        "valid_data_start": "2008-09-23",
-        "valid_data_end": "2009-09-23"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -175.88092516,
           27.78168471
         ]
@@ -34371,32 +31628,6 @@
         "site_id": "OCC-PHR-010",
         "record_id": "853",
         "instrument_type": "STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Pearl & Hermes",
-        "years": [
-          2008,
-          2009,
-          2010
-        ],
-        "deployment_date": "2008-09-23",
-        "valid_data_start": "2008-09-23",
-        "valid_data_end": "2010-09-13"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -175.8810778,
-          27.78202015
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PHR-011",
-        "record_id": "854",
-        "instrument_type": "SBE37",
         "region": "NWHI",
         "accession_region": "MHI/NWHI",
         "island": "Pearl & Hermes",
@@ -34535,31 +31766,6 @@
         "deployment_date": "2010-04-09",
         "valid_data_start": "2010-04-09",
         "valid_data_end": "2011-08-16"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -162.12670611,
-          5.86087463
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-056",
-        "record_id": "1415",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2010,
-          2011
-        ],
-        "deployment_date": "2010-04-07",
-        "valid_data_start": "2010-04-14",
-        "valid_data_end": "2011-05-16"
       }
     },
     {
@@ -34821,28 +32027,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -178.34325724,
-          28.41812789
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KUR-019",
-        "record_id": "1590",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Kure",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -178.28587666,
           28.42664827
         ]
@@ -34966,30 +32150,6 @@
         "deployment_date": "2009-03-23",
         "valid_data_start": "2009-03-23",
         "valid_data_end": "2010-10-03"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          166.62730347,
-          19.31587634
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-WAK-019",
-        "record_id": "1039",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Wake",
-        "years": [
-          2009
-        ],
-        "deployment_date": "2009-03-23",
-        "valid_data_start": "2009-03-26",
-        "valid_data_end": "2009-10-13"
       }
     },
     {
@@ -35142,54 +32302,6 @@
         "deployment_date": "2009-03-23",
         "valid_data_start": "2009-03-23",
         "valid_data_end": "2011-03-22"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          166.59431641,
-          19.30296829
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-WAK-020",
-        "record_id": "1043",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Wake",
-        "years": [
-          2009
-        ],
-        "deployment_date": "2009-03-23",
-        "valid_data_start": "2009-03-26",
-        "valid_data_end": "2009-11-14"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          166.62846797,
-          19.28010724
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-WAK-022",
-        "record_id": "1044",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Wake",
-        "years": [
-          2009
-        ],
-        "deployment_date": "2009-03-24",
-        "valid_data_start": "2009-03-26",
-        "valid_data_end": "2009-11-10"
       }
     },
     {
@@ -35717,28 +32829,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.63416776,
-          25.4462393
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MAR-005",
-        "record_id": "843",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Maro",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -170.51373901,
           25.36693451
         ]
@@ -35832,30 +32922,6 @@
         "deployment_date": "2009-04-11",
         "valid_data_start": "2009-04-11",
         "valid_data_end": "2011-05-03"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          166.62210829,
-          19.30736217
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-WAK-017",
-        "record_id": "1047",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Wake",
-        "years": [
-          2009
-        ],
-        "deployment_date": "2009-03-24",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -36496,31 +33562,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -173.91583473,
-          25.96761622
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-LIS-016",
-        "record_id": "899",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Lisianski",
-        "years": [
-          2008,
-          2009
-        ],
-        "deployment_date": "2008-10-04",
-        "valid_data_start": "2008-10-04",
-        "valid_data_end": "2009-09-10"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -158.23438,
           21.531998
         ]
@@ -36781,31 +33822,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -166.271833,
-          23.856783
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-026",
-        "record_id": "810",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [
-          2001,
-          2002
-        ],
-        "deployment_date": "2001-10-16",
-        "valid_data_start": "2001-10-17",
-        "valid_data_end": "2002-01-20"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -178.344533,
           28.418517
         ]
@@ -36979,31 +33995,6 @@
         "deployment_date": "2018-08-05",
         "valid_data_start": "",
         "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -162.04044,
-          5.874498
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-033",
-        "record_id": "658",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2008,
-          2009
-        ],
-        "deployment_date": "2008-04-02",
-        "valid_data_start": "2008-04-02",
-        "valid_data_end": "2009-11-24"
       }
     },
     {
@@ -37191,30 +34182,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -178.343267,
-          28.418167
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KUR-019",
-        "record_id": "524",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Kure",
-        "years": [
-          2006
-        ],
-        "deployment_date": "2006-09-17",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -169.446573,
           -14.250773
         ]
@@ -37384,30 +34351,6 @@
         "deployment_date": "2003-07-17",
         "valid_data_start": "2003-07-17",
         "valid_data_end": "2004-09-16"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -166.271833,
-          23.856783
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-026",
-        "record_id": "812",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [
-          2003
-        ],
-        "deployment_date": "2003-07-18",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -37868,32 +34811,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -175.815933,
-          27.853968
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PHR-025",
-        "record_id": "770",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Pearl & Hermes",
-        "years": [
-          2006,
-          2007,
-          2008
-        ],
-        "deployment_date": "2006-09-12",
-        "valid_data_start": "2006-09-15",
-        "valid_data_end": "2008-09-22"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           145.7649,
           18.09665
         ]
@@ -37937,30 +34854,6 @@
         "deployment_date": "2007-06-06",
         "valid_data_start": "2007-06-06",
         "valid_data_end": "2008-11-03"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.75748,
-          18.127275
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAG-018",
-        "record_id": "543",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Pagan",
-        "years": [
-          2007
-        ],
-        "deployment_date": "2007-06-05",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -38565,30 +35458,6 @@
         ]
       },
       "properties": {
-        "site_id": "OCC-TUT-040",
-        "record_id": "594",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2008
-        ],
-        "deployment_date": "2008-02-21",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.833517,
-          -14.328333
-        ]
-      },
-      "properties": {
         "site_id": "OCC-TUT-041",
         "record_id": "595",
         "instrument_type": "STR",
@@ -38973,32 +35842,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.633783,
-          25.446417
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MAR-007",
-        "record_id": "802",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Maro",
-        "years": [
-          2006,
-          2007,
-          2008
-        ],
-        "deployment_date": "2006-09-07",
-        "valid_data_start": "2006-09-15",
-        "valid_data_end": "2008-09-18"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -170.642908,
           25.471302
         ]
@@ -39231,31 +36074,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -177.344017,
-          28.217883
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MID-010",
-        "record_id": "972",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Midway",
-        "years": [
-          2001,
-          2002
-        ],
-        "deployment_date": "2001-10-22",
-        "valid_data_start": "2001-10-22",
-        "valid_data_end": "2002-03-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -178.34455,
           28.418633
         ]
@@ -39317,31 +36135,6 @@
         ],
         "deployment_date": "2003-07-23",
         "valid_data_start": "2003-07-23",
-        "valid_data_end": "2004-09-23"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -171.742517,
-          25.7729
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-LAY-004",
-        "record_id": "65",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Laysan",
-        "years": [
-          2003,
-          2004
-        ],
-        "deployment_date": "2003-07-23",
-        "valid_data_start": "2003-07-24",
         "valid_data_end": "2004-09-23"
       }
     },
@@ -39632,31 +36425,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -159.974263,
-          -0.375552
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JAR-027",
-        "record_id": "640",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Jarvis",
-        "years": [
-          2008,
-          2009
-        ],
-        "deployment_date": "2008-03-27",
-        "valid_data_start": "2008-03-27",
-        "valid_data_end": "2009-02-23"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -175.88112,
           27.782035
         ]
@@ -39699,31 +36467,6 @@
         "deployment_date": "2006-09-13",
         "valid_data_start": "2006-09-13",
         "valid_data_end": "2006-09-22"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.7631,
-          -14.36667
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-037",
-        "record_id": "546",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2007,
-          2008
-        ],
-        "deployment_date": "2007-06-16",
-        "valid_data_start": "2007-06-16",
-        "valid_data_end": "2008-01-15"
       }
     },
     {
@@ -40162,31 +36905,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -171.742418,
-          25.772477
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-LAY-003",
-        "record_id": "493",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Laysan",
-        "years": [
-          2006,
-          2007
-        ],
-        "deployment_date": "2006-09-10",
-        "valid_data_start": "2006-09-10",
-        "valid_data_end": "2007-12-05"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -171.729288,
           25.75915
         ]
@@ -40293,28 +37011,6 @@
         ]
       },
       "properties": {
-        "site_id": "OCC-TUT-037",
-        "record_id": "600",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.763388,
-          -14.366702
-        ]
-      },
-      "properties": {
         "site_id": "OCC-TUT-038",
         "record_id": "601",
         "instrument_type": "STR",
@@ -40325,81 +37021,6 @@
         "deployment_date": "",
         "valid_data_start": "",
         "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -168.159937,
-          -14.551555
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-ROS-018",
-        "record_id": "622",
-        "instrument_type": "STPR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Rose",
-        "years": [
-          2008
-        ],
-        "deployment_date": "2008-03-12",
-        "valid_data_start": "2008-03-11",
-        "valid_data_end": "2008-03-14"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -173.9161,
-          25.967667
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-LIS-016",
-        "record_id": "67",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Lisianski",
-        "years": [
-          2003,
-          2004
-        ],
-        "deployment_date": "2003-07-24",
-        "valid_data_start": "2003-07-24",
-        "valid_data_end": "2004-10-09"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.72285,
-          15.2375
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-SAI-022",
-        "record_id": "794",
-        "instrument_type": "SBE37",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Saipan",
-        "years": [
-          2005,
-          2006,
-          2007
-        ],
-        "deployment_date": "2005-09-21",
-        "valid_data_start": "2005-09-21",
-        "valid_data_end": "2007-05-21"
       }
     },
     {
@@ -40580,31 +37201,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -175.881117,
-          27.782043
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PHR-011",
-        "record_id": "768",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Pearl & Hermes",
-        "years": [
-          2007,
-          2008
-        ],
-        "deployment_date": "2007-08-05",
-        "valid_data_start": "2007-08-05",
-        "valid_data_end": "2008-09-22"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -175.882168,
           27.782452
         ]
@@ -40727,32 +37323,6 @@
         "deployment_date": "2008-02-10",
         "valid_data_start": "2008-02-10",
         "valid_data_end": "2010-02-07"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -176.460118,
-          0.189935
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-BAK-019",
-        "record_id": "761",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Baker",
-        "years": [
-          2008,
-          2009,
-          2010
-        ],
-        "deployment_date": "2008-02-09",
-        "valid_data_start": "2008-02-09",
-        "valid_data_end": "2010-02-06"
       }
     },
     {
@@ -40911,31 +37481,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.72285,
-          15.2375
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-SAI-022",
-        "record_id": "793",
-        "instrument_type": "SBE37",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Saipan",
-        "years": [
-          2003,
-          2004
-        ],
-        "deployment_date": "2003-08-19",
-        "valid_data_start": "2003-08-19",
-        "valid_data_end": "2004-03-22"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           145.768917,
           16.710567
         ]
@@ -40955,56 +37500,6 @@
         "deployment_date": "2003-08-23",
         "valid_data_start": "2003-08-24",
         "valid_data_end": "2005-09-18"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -164.69775,
-          23.571517
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-NEC-002",
-        "record_id": "120",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Necker",
-        "years": [
-          2003
-        ],
-        "deployment_date": "2003-08-26",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -178.343192,
-          28.418162
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KUR-019",
-        "record_id": "220",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Kure",
-        "years": [
-          2004,
-          2005,
-          2006
-        ],
-        "deployment_date": "2004-07-06",
-        "valid_data_start": "2004-07-06",
-        "valid_data_end": "2006-09-17"
       }
     },
     {
@@ -41219,30 +37714,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -168.16025,
-          -14.551343
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-ROS-017",
-        "record_id": "620",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Rose",
-        "years": [
-          2008
-        ],
-        "deployment_date": "2008-03-12",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -168.159937,
           -14.551555
         ]
@@ -41312,30 +37783,6 @@
         "deployment_date": "2006-03-30",
         "valid_data_start": "2006-03-30",
         "valid_data_end": "2008-04-04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -162.342183,
-          6.3924
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KIN-021",
-        "record_id": "453",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Kingman",
-        "years": [
-          2006
-        ],
-        "deployment_date": "2006-03-29",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -41521,31 +37968,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -160.015533,
-          -0.379167
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JAR-010",
-        "record_id": "17",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Jarvis",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-03-10",
-        "valid_data_start": "2002-03-10",
-        "valid_data_end": "2003-12-09"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -175.9787,
           27.774817
         ]
@@ -41662,32 +38084,6 @@
         "deployment_date": "",
         "valid_data_start": "",
         "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.722467,
-          -14.284367
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-046",
-        "record_id": "356",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2006,
-          2007,
-          2008
-        ],
-        "deployment_date": "2006-02-20",
-        "valid_data_start": "2006-02-20",
-        "valid_data_end": "2008-02-03"
       }
     },
     {
@@ -41866,31 +38262,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          144.797783,
-          13.519017
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-GUA-020",
-        "record_id": "103",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Guam",
-        "years": [
-          2003,
-          2004
-        ],
-        "deployment_date": "2003-09-24",
-        "valid_data_start": "2003-09-24",
-        "valid_data_end": "2004-05-31"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -173.915875,
           25.967712
         ]
@@ -41917,32 +38288,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -169.4189,
-          -14.235667
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TAU-019",
-        "record_id": "23",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tau",
-        "years": [
-          2002,
-          2003,
-          2004
-        ],
-        "deployment_date": "2002-07-29",
-        "valid_data_start": "2002-07-30",
-        "valid_data_end": "2004-02-04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -175.779333,
           27.8027
         ]
@@ -41962,101 +38307,6 @@
         "deployment_date": "2004-09-28",
         "valid_data_start": "2004-10-02",
         "valid_data_end": "2006-07-29"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -176.46025,
-          0.19005
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-BAK-019",
-        "record_id": "758",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Baker",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-02-01",
-        "valid_data_start": "2002-02-01",
-        "valid_data_end": "2003-12-15"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -176.6243,
-          0.823267
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-HOW-015",
-        "record_id": "8",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Howland",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.562283,
-          -14.283717
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-043",
-        "record_id": "9",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2002
-        ],
-        "deployment_date": "2002-02-12",
-        "valid_data_start": "2002-02-12",
-        "valid_data_end": "2002-05-22"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -169.4189,
-          -14.235667
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TAU-019",
-        "record_id": "10",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tau",
-        "years": [
-          2002
-        ],
-        "deployment_date": "2002-02-12",
-        "valid_data_start": "2002-02-14",
-        "valid_data_end": "2002-03-17"
       }
     },
     {
@@ -42370,32 +38620,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.72266,
-          -14.284572
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-046",
-        "record_id": "592",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2008,
-          2009,
-          2010
-        ],
-        "deployment_date": "2008-02-19",
-        "valid_data_start": "2008-02-20",
-        "valid_data_end": "2010-02-22"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -170.762595,
           -14.36451
         ]
@@ -42422,28 +38646,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.83335,
-          -14.328233
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-040",
-        "record_id": "174",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -170.761995,
           -14.364022
         ]
@@ -42452,28 +38654,6 @@
         "site_id": "OCC-TUT-055",
         "record_id": "175",
         "instrument_type": "STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.562262,
-          -14.283715
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-043",
-        "record_id": "176",
-        "instrument_type": "SST-STR",
         "region": "AMSM",
         "accession_region": "AMSM",
         "island": "Tutuila",
@@ -42531,56 +38711,6 @@
         "deployment_date": "2006-09-23",
         "valid_data_start": "2006-09-23",
         "valid_data_end": "2007-08-06"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.83335,
-          -14.328233
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-040",
-        "record_id": "13",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2002
-        ],
-        "deployment_date": "2002-02-28",
-        "valid_data_start": "2002-02-28",
-        "valid_data_end": "2002-05-31"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -171.090917,
-          -11.058483
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-SWA-007",
-        "record_id": "14",
-        "instrument_type": "SBE37",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Swains",
-        "years": [
-          2002,
-          2003,
-          2004
-        ],
-        "deployment_date": "2002-02-27",
-        "valid_data_start": "2002-02-27",
-        "valid_data_end": "2004-01-18"
       }
     },
     {
@@ -42992,30 +39122,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -173.916,
-          25.9677
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-LIS-016",
-        "record_id": "184",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Lisianski",
-        "years": [
-          2006
-        ],
-        "deployment_date": "2006-09-25",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -170.660105,
           -14.244812
         ]
@@ -43378,31 +39484,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -159.5135,
-          22.215933
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KAU-015",
-        "record_id": "691",
-        "instrument_type": "SBE37",
-        "region": "MHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Kauai",
-        "years": [
-          2006,
-          2007
-        ],
-        "deployment_date": "2006-09-14",
-        "valid_data_start": "2006-09-14",
-        "valid_data_end": "2007-04-21"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -175.978678,
           27.774733
         ]
@@ -43621,32 +39702,6 @@
         "deployment_date": "",
         "valid_data_start": "",
         "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -160.015468,
-          -0.379145
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JAR-010",
-        "record_id": "202",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Jarvis",
-        "years": [
-          2004,
-          2005,
-          2006
-        ],
-        "deployment_date": "2004-03-26",
-        "valid_data_start": "2004-03-26",
-        "valid_data_end": "2006-01-23"
       }
     },
     {
@@ -44007,32 +40062,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -160.01545,
-          -0.379117
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JAR-010",
-        "record_id": "637",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Jarvis",
-        "years": [
-          2008,
-          2009,
-          2010
-        ],
-        "deployment_date": "2008-03-26",
-        "valid_data_start": "2008-03-26",
-        "valid_data_end": "2010-04-01"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -168.168712,
           -14.548702
         ]
@@ -44103,32 +40132,6 @@
         "deployment_date": "2006-08-16",
         "valid_data_start": "2006-08-16",
         "valid_data_end": "2008-10-31"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -177.429767,
-          28.2318
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MID-002",
-        "record_id": "749",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Midway",
-        "years": [
-          2006,
-          2007,
-          2008
-        ],
-        "deployment_date": "2006-09-16",
-        "valid_data_start": "2006-09-17",
-        "valid_data_end": "2008-09-28"
       }
     },
     {
@@ -44520,30 +40523,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -177.344293,
-          28.217948
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MID-010",
-        "record_id": "516",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Midway",
-        "years": [
-          2006
-        ],
-        "deployment_date": "2006-09-15",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -177.374917,
           28.196367
         ]
@@ -44692,30 +40671,6 @@
         "deployment_date": "2007-05-01",
         "valid_data_start": "2007-05-05",
         "valid_data_end": "2009-03-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -164.69775,
-          23.571517
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-NEC-002",
-        "record_id": "52",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Necker",
-        "years": [
-          2003
-        ],
-        "deployment_date": "2003-07-14",
-        "valid_data_start": "2003-07-14",
-        "valid_data_end": "2003-08-25"
       }
     },
     {
@@ -45131,28 +41086,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -166.275052,
-          23.856248
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-020",
-        "record_id": "561",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -166.271633,
           23.85675
         ]
@@ -45329,32 +41262,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -178.344533,
-          28.418517
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KUR-026",
-        "record_id": "797",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Kure",
-        "years": [
-          2006,
-          2007,
-          2008
-        ],
-        "deployment_date": "2006-09-17",
-        "valid_data_start": "2006-09-17",
-        "valid_data_end": "2008-09-29"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -160.121652,
           21.875507
         ]
@@ -45414,28 +41321,6 @@
         "region": "AMSM",
         "accession_region": "AMSM",
         "island": "Ofu & Olosega",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -169.509437,
-          -14.243715
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TAU-018",
-        "record_id": "157",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tau",
         "years": [],
         "deployment_date": "",
         "valid_data_start": "",
@@ -45982,32 +41867,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -169.508907,
-          -14.244022
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TAU-016",
-        "record_id": "613",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tau",
-        "years": [
-          2008,
-          2009,
-          2010
-        ],
-        "deployment_date": "2008-03-01",
-        "valid_data_start": "2008-03-01",
-        "valid_data_end": "2010-03-12"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -169.62662,
           -14.181753
         ]
@@ -46078,28 +41937,6 @@
         "deployment_date": "2004-03-27",
         "valid_data_start": "2004-03-28",
         "valid_data_end": "2006-03-21"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -159.974535,
-          -0.375608
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JAR-027",
-        "record_id": "207",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Jarvis",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {
@@ -47160,32 +42997,6 @@
           2005
         ],
         "deployment_date": "2003-09-03",
-        "valid_data_start": "2003-09-03",
-        "valid_data_end": "2005-09-11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.232167,
-          20.0292
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MAU-025",
-        "record_id": "93",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Maug",
-        "years": [
-          2003,
-          2004,
-          2005
-        ],
-        "deployment_date": "2003-09-02",
         "valid_data_start": "2003-09-03",
         "valid_data_end": "2005-09-11"
       }
@@ -48499,56 +44310,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -164.7123,
-          23.568
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-NEC-003",
-        "record_id": "40",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Necker",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-09-11",
-        "valid_data_start": "2002-09-11",
-        "valid_data_end": "2003-07-14"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -164.69775,
-          23.571517
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-NEC-002",
-        "record_id": "41",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Necker",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-09-11",
-        "valid_data_start": "2002-09-11",
-        "valid_data_end": "2003-07-13"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           145.389717,
           19.693417
         ]
@@ -48590,32 +44351,6 @@
         "deployment_date": "",
         "valid_data_start": "",
         "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.757283,
-          18.12745
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAG-018",
-        "record_id": "96",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Pagan",
-        "years": [
-          2003,
-          2004,
-          2005
-        ],
-        "deployment_date": "2003-09-07",
-        "valid_data_start": "2003-09-07",
-        "valid_data_end": "2005-09-06"
       }
     },
     {
@@ -49249,28 +44984,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -169.499707,
-          16.759523
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JOH-016",
-        "record_id": "143",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Johnston",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -176.621367,
           0.806587
         ]
@@ -49795,31 +45508,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -166.271833,
-          23.856783
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-026",
-        "record_id": "814",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [
-          2004,
-          2005
-        ],
-        "deployment_date": "2004-09-19",
-        "valid_data_start": "2004-09-19",
-        "valid_data_end": "2005-04-11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -166.27185,
           23.85682
         ]
@@ -49838,56 +45526,6 @@
         "deployment_date": "2004-09-18",
         "valid_data_start": "2004-09-18",
         "valid_data_end": "2005-10-09"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -166.271833,
-          23.856783
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-026",
-        "record_id": "811",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-09-10",
-        "valid_data_start": "2002-09-11",
-        "valid_data_end": "2003-03-05"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -171.742517,
-          25.7729
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-LAY-004",
-        "record_id": "43",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Laysan",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-09-15",
-        "valid_data_start": "2002-09-15",
-        "valid_data_end": "2003-07-22"
       }
     },
     {
@@ -50421,31 +46059,6 @@
         "deployment_date": "2024-07-21",
         "valid_data_start": "",
         "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -173.916083,
-          25.967683
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-LIS-016",
-        "record_id": "44",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Lisianski",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-09-17",
-        "valid_data_start": "2002-09-17",
-        "valid_data_end": "2003-07-23"
       }
     },
     {
@@ -51104,28 +46717,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -176.611215,
-          0.794848
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-HOW-014",
-        "record_id": "147",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Howland",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -176.611518,
           0.8109
         ]
@@ -51193,57 +46784,6 @@
         "deployment_date": "2004-09-24",
         "valid_data_start": "2004-09-24",
         "valid_data_end": "2006-07-30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -175.815933,
-          27.853968
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PHR-025",
-        "record_id": "829",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Pearl & Hermes",
-        "years": [
-          2004,
-          2005,
-          2006
-        ],
-        "deployment_date": "2004-09-27",
-        "valid_data_start": "2004-09-27",
-        "valid_data_end": "2006-09-12"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -175.816117,
-          27.85325
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PHR-035",
-        "record_id": "827",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Pearl & Hermes",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-09-18",
-        "valid_data_start": "2002-09-18",
-        "valid_data_end": "2003-03-14"
       }
     },
     {
@@ -51587,56 +47127,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -177.344017,
-          28.217883
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MID-010",
-        "record_id": "46",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Midway",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-09-20",
-        "valid_data_start": "2002-09-20",
-        "valid_data_end": "2003-07-27"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -178.34455,
-          28.418633
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KUR-026",
-        "record_id": "819",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Kure",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-09-22",
-        "valid_data_start": "2002-09-22",
-        "valid_data_end": "2003-03-16"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -177.344367,
           28.218233
         ]
@@ -51680,31 +47170,6 @@
         "deployment_date": "2005-07-15",
         "valid_data_start": "2005-07-15",
         "valid_data_end": "2006-08-08"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -176.46025,
-          0.19005
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-BAK-019",
-        "record_id": "759",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Baker",
-        "years": [
-          2004,
-          2005
-        ],
-        "deployment_date": "2004-01-23",
-        "valid_data_start": "2004-01-23",
-        "valid_data_end": "2005-01-23"
       }
     },
     {
@@ -52185,32 +47650,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -162.342125,
-          6.392413
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KIN-021",
-        "record_id": "215",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Kingman",
-        "years": [
-          2004,
-          2005,
-          2006
-        ],
-        "deployment_date": "2004-04-02",
-        "valid_data_start": "2004-04-02",
-        "valid_data_end": "2006-03-29"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -162.37647,
           6.38621
         ]
@@ -52640,57 +48079,6 @@
         "deployment_date": "2004-04-05",
         "valid_data_start": "2004-04-08",
         "valid_data_end": "2006-03-30"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -178.3778,
-          28.4297
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KUR-029",
-        "record_id": "48",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Kure",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-09-23",
-        "valid_data_start": "2002-09-23",
-        "valid_data_end": "2003-08-04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -164.7123,
-          23.568
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-NEC-003",
-        "record_id": "51",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Necker",
-        "years": [
-          2003,
-          2004,
-          2005
-        ],
-        "deployment_date": "2003-07-14",
-        "valid_data_start": "2003-07-14",
-        "valid_data_end": "2005-04-10"
       }
     },
     {
@@ -53168,32 +48556,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -170.722452,
-          -14.284358
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-046",
-        "record_id": "170",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2004,
-          2005,
-          2006
-        ],
-        "deployment_date": "2004-02-21",
-        "valid_data_start": "2004-02-23",
-        "valid_data_end": "2006-02-19"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -170.702573,
           -14.330502
         ]
@@ -53235,31 +48597,6 @@
         "deployment_date": "",
         "valid_data_start": "",
         "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -175.881117,
-          27.782043
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PHR-011",
-        "record_id": "769",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Pearl & Hermes",
-        "years": [
-          2006,
-          2007
-        ],
-        "deployment_date": "2006-09-22",
-        "valid_data_start": "2006-09-22",
-        "valid_data_end": "2007-08-05"
       }
     },
     {
@@ -53878,129 +49215,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          144.41784,
-          12.838193
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-SRR-001",
-        "record_id": "104",
-        "instrument_type": "SBE37",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Santa Rosa",
-        "years": [
-          2003,
-          2004,
-          2005
-        ],
-        "deployment_date": "2003-09-28",
-        "valid_data_start": "2003-09-28",
-        "valid_data_end": "2005-07-23"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -159.9737,
-          -0.3754
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-JAR-029",
-        "record_id": "18",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Jarvis",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -162.045083,
-          5.870325
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PAL-010",
-        "record_id": "20",
-        "instrument_type": "STPR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Palmyra",
-        "years": [
-          2002,
-          2003
-        ],
-        "deployment_date": "2002-03-15",
-        "valid_data_start": "2002-03-16",
-        "valid_data_end": "2003-06-02"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -178.34455,
-          28.418633
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KUR-026",
-        "record_id": "820",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Kure",
-        "years": [
-          2003,
-          2004
-        ],
-        "deployment_date": "2003-08-06",
-        "valid_data_start": "2003-08-07",
-        "valid_data_end": "2004-04-15"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -177.426117,
-          28.23015
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-MID-012",
-        "record_id": "87",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Midway",
-        "years": [
-          2003,
-          2004
-        ],
-        "deployment_date": "2003-08-07",
-        "valid_data_start": "2003-08-08",
-        "valid_data_end": "2004-10-05"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -175.863442,
           27.942385
         ]
@@ -54045,32 +49259,6 @@
         "deployment_date": "2006-09-26",
         "valid_data_start": "2006-09-26",
         "valid_data_end": "2008-10-04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          166.622117,
-          19.307397
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-WAK-017",
-        "record_id": "195",
-        "instrument_type": "SST-STR",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Wake",
-        "years": [
-          2007,
-          2008,
-          2009
-        ],
-        "deployment_date": "2007-04-30",
-        "valid_data_start": "2007-05-01",
-        "valid_data_end": "2009-01-18"
       }
     },
     {
@@ -56308,76 +51496,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -162.342183,
-          6.3924
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-KIN-021",
-        "record_id": "1255",
-        "instrument_type": "SBE37",
-        "region": "PRIA",
-        "accession_region": "PRIA",
-        "island": "Kingman",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.562283,
-          -14.283717
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-043",
-        "record_id": "24",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [
-          2002,
-          2003,
-          2004
-        ],
-        "deployment_date": "2002-07-29",
-        "valid_data_start": "2002-07-29",
-        "valid_data_end": "2004-02-17"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -170.83335,
-          -14.328233
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-TUT-040",
-        "record_id": "26",
-        "instrument_type": "SST-STR",
-        "region": "AMSM",
-        "accession_region": "AMSM",
-        "island": "Tutuila",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -166.261398,
           23.768905
         ]
@@ -56403,31 +51521,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -175.816117,
-          27.85325
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-PHR-035",
-        "record_id": "828",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Pearl & Hermes",
-        "years": [
-          2003,
-          2004
-        ],
-        "deployment_date": "2003-08-12",
-        "valid_data_start": "2003-08-12",
-        "valid_data_end": "2004-04-28"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           144.897667,
           20.537117
         ]
@@ -56441,30 +51534,6 @@
         "island": "Farallon de Pajaros",
         "years": [],
         "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -166.271633,
-          23.85675
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-FFS-026",
-        "record_id": "807",
-        "instrument_type": "SBE37",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "French Frigate",
-        "years": [
-          2006
-        ],
-        "deployment_date": "2006-09-04",
         "valid_data_start": "",
         "valid_data_end": ""
       }
@@ -57703,32 +52772,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -171.7425,
-          25.7724
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-LAY-003",
-        "record_id": "233",
-        "instrument_type": "SST-STR",
-        "region": "NWHI",
-        "accession_region": "MHI/NWHI",
-        "island": "Laysan",
-        "years": [
-          2004,
-          2005,
-          2006
-        ],
-        "deployment_date": "2004-09-24",
-        "valid_data_start": "2004-09-24",
-        "valid_data_end": "2006-09-10"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -155.900306,
           19.244309
         ]
@@ -58773,28 +53816,6 @@
         "deployment_date": "2002-12-04",
         "valid_data_start": "2002-12-04",
         "valid_data_end": "2003-07-27"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.1667,
-          14.112983
-        ]
-      },
-      "properties": {
-        "site_id": "OCC-ROT-012",
-        "record_id": "90",
-        "instrument_type": "SST-STR",
-        "region": "MARIAN",
-        "accession_region": "MARIAN",
-        "island": "Rota",
-        "years": [],
-        "deployment_date": "",
-        "valid_data_start": "",
-        "valid_data_end": ""
       }
     },
     {

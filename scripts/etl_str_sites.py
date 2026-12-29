@@ -37,6 +37,7 @@ def run_etl(input_csv, output_geojson):
     features = []
     seen = {}
     duplicates = 0
+    excluded = 0
     with open(input_csv, encoding="cp1252", newline="") as source:
         header = next(csv.reader([source.readline()]))
         if header[:len(PREFIX_COLUMNS)] != PREFIX_COLUMNS:
@@ -57,6 +58,9 @@ def run_etl(input_csv, output_geojson):
                 duplicates += 1
                 continue
             seen[record_id] = fields
+            if row["INSTRUMENT_TYPE"].strip() != "STR":
+                excluded += 1
+                continue
 
             site_id = row["ASSOC_OCC_SITEID"].strip()
             island = row["LOCATION"].strip()
@@ -110,8 +114,8 @@ def run_etl(input_csv, output_geojson):
         json.dump({"type": "FeatureCollection", "totalFeatures": len(features),
                    "features": features}, destination, ensure_ascii=False, indent=2)
         destination.write("\n")
-    print(f"Generated {output_geojson} ({len(features)} records; {duplicates} duplicate rows omitted).",
-          file=sys.stderr)
+    print(f"Generated {output_geojson} ({len(features)} STR records; "
+          f"{duplicates} duplicate rows and {excluded} non-STR records omitted).", file=sys.stderr)
 
 
 if __name__ == "__main__":

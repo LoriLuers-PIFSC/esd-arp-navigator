@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore OCC Site | ESD ARP Navigator</title>
+  <link rel="stylesheet" href="styles/explore-site.css">
+</head>
+<body>
+  <header>
+    <a href="index.html">&larr; Back to map</a>
+    <strong>ESD ARP Navigator</strong>
+  </header>
+  <main>
+    <h1 id="site-title">Explore Site</h1>
+    <p id="site-location"></p>
+    <p id="load-status" role="status">Loading site observations...</p>
+    <div id="site-content" hidden>
+      <p class="notice">Observations are shown at their recorded depths and UTC dates. Points are individual observations, not a continuous record.</p>
+
+      <section>
+        <h2>CAU calcification rates</h2>
+        <p>Mean per deployment–recovery period in g cm⁻² yr⁻¹. Rates for the same unit are averaged first; units then receive equal weight.</p>
+        <label for="cau-qc">Quality control</label>
+        <select id="cau-qc">
+          <option value="standard">Standard QC (flags 0, 2, 5)</option>
+          <option value="strict">Strict QC (flag 0 only)</option>
+        </select>
+        <p class="notice">Flags 1, 3, 4, 6 and 7 are excluded from both averages. Expand a period to inspect every source record and flag.</p>
+        <div id="cau-results" aria-live="polite"></div>
+      </section>
+
+      <section>
+        <h2>CTD observations over time</h2>
+        <p>Measurements are individual observations within CTD casts. Select a depth range to compare like depths.</p>
+        <div class="controls">
+          <label>Measurement
+            <select id="ctd-metric">
+              <option value="temperature">Temperature (°C)</option>
+              <option value="salinity">Salinity (PSU)</option>
+            </select>
+          </label>
+          <label>Minimum depth (m) <input id="ctd-depth-min" type="number" step="any" placeholder="Any"></label>
+          <label>Maximum depth (m) <input id="ctd-depth-max" type="number" step="any" placeholder="Any"></label>
+        </div>
+        <div id="ctd-results" aria-live="polite"></div>
+      </section>
+
+      <section>
+        <h2>Water chemistry over time</h2>
+        <p>Points are individual samples. Source quality flags are shown when provided; values have not been filtered by those flags.</p>
+        <div class="controls">
+          <label>Measurement
+            <select id="water-metric">
+              <option value="ph">pH, total scale (calculated)</option>
+              <option value="dic">Dissolved inorganic carbon (µmol/kg)</option>
+              <option value="alkalinity">Total alkalinity (µmol/kg)</option>
+              <option value="pco2">pCO₂ (µatm; calculated)</option>
+              <option value="aragonite">Aragonite saturation (calculated)</option>
+              <option value="temperature">Best temperature (°C)</option>
+              <option value="salinity">Best salinity (PSS-78)</option>
+            </select>
+          </label>
+          <label>Minimum depth (m) <input id="water-depth-min" type="number" step="any" placeholder="Any"></label>
+          <label>Maximum depth (m) <input id="water-depth-max" type="number" step="any" placeholder="Any"></label>
+        </div>
+        <div id="water-results" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+  <script src="js/occ-observations.js"></script>
+  <script src="js/explore-site.js"></script>
+</body>
+</html>

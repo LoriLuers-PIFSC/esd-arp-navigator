@@ -1,0 +1,5478 @@
+{
+  "by_site": {
+    "OCC-NII-003": [
+      {
+        "type": "CAU",
+        "instrument_id": "1751",
+        "deployed_utc": "2016-07-28 21:20:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2749",
+        "deployed_utc": "2019-07-26 21:34:19"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3017",
+        "deployed_utc": "2024-07-26 21:36:38"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3020",
+        "deployed_utc": "2024-07-26 21:36:38"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3023",
+        "deployed_utc": "2024-07-26 21:36:38"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3025",
+        "deployed_utc": "2024-07-26 21:36:38"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3029",
+        "deployed_utc": "2024-07-26 21:36:38"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "214763",
+        "deployed_utc": "2024-07-26 23:35:19"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5604695",
+        "deployed_utc": "2024-07-26 23:35:19"
+      }
+    ],
+    "OCC-FFS-001": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902530",
+        "deployed_utc": "2024-08-08 21:22:02"
+      }
+    ],
+    "OCC-FFS-002": [
+      {
+        "type": "BMU",
+        "instrument_id": "7376",
+        "deployed_utc": "2024-08-11 21:39:22"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7377",
+        "deployed_utc": "2024-08-11 21:39:22"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7378",
+        "deployed_utc": "2024-08-11 21:39:22"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7379",
+        "deployed_utc": "2024-08-11 21:39:22"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7380",
+        "deployed_utc": "2024-08-11 21:39:22"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "1925",
+        "deployed_utc": "2016-09-25 20:38:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "1928",
+        "deployed_utc": "2016-09-25 20:38:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "1929",
+        "deployed_utc": "2016-09-25 20:38:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "1948",
+        "deployed_utc": "2016-09-25 20:38:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3208",
+        "deployed_utc": "2024-08-11 21:39:22"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3209",
+        "deployed_utc": "2024-08-11 21:39:22"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3210",
+        "deployed_utc": "2024-08-11 21:39:22"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3211",
+        "deployed_utc": "2024-08-11 21:39:22"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3212",
+        "deployed_utc": "2024-08-11 21:39:22"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13826",
+        "deployed_utc": "2024-08-09 02:21:53"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608375",
+        "deployed_utc": "2024-08-09 02:21:53"
+      }
+    ],
+    "OCC-FFS-003": [
+      {
+        "type": "STR",
+        "instrument_id": "5609020",
+        "deployed_utc": "2019-08-28 22:44:44"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065901358",
+        "deployed_utc": "2024-08-09 01:08:42"
+      }
+    ],
+    "OCC-FFS-008": [
+      {
+        "type": "STR",
+        "instrument_id": "5608406",
+        "deployed_utc": "2024-08-09 20:55:00"
+      }
+    ],
+    "OCC-FFS-007": [
+      {
+        "type": "BMU",
+        "instrument_id": "7171",
+        "deployed_utc": "2024-08-09 23:57:09"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7172",
+        "deployed_utc": "2024-08-09 23:57:09"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7173",
+        "deployed_utc": "2024-08-09 23:57:09"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7174",
+        "deployed_utc": "2024-08-09 23:57:09"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7175",
+        "deployed_utc": "2024-08-09 23:57:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "1936",
+        "deployed_utc": "2016-09-24 21:32:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "1942",
+        "deployed_utc": "2016-09-24 21:32:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2292",
+        "deployed_utc": "2016-09-24 21:32:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3201",
+        "deployed_utc": "2024-08-09 23:57:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3202",
+        "deployed_utc": "2024-08-09 23:57:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3203",
+        "deployed_utc": "2024-08-09 23:57:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3215",
+        "deployed_utc": "2024-08-09 23:57:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3217",
+        "deployed_utc": "2024-08-09 23:57:09"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608379",
+        "deployed_utc": "2024-08-09 23:57:09"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR102751",
+        "deployed_utc": "2024-08-09 23:57:09"
+      }
+    ],
+    "OCC-FFS-011": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR200678",
+        "deployed_utc": "2019-08-28 01:20:32"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608388",
+        "deployed_utc": "2024-08-10 20:52:55"
+      }
+    ],
+    "OCC-FFS-010": [
+      {
+        "type": "BMU",
+        "instrument_id": "1635",
+        "deployed_utc": "2016-09-01 21:39:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "1637",
+        "deployed_utc": "2016-09-01 21:39:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "1638",
+        "deployed_utc": "2016-09-01 21:39:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "1639",
+        "deployed_utc": "2016-09-01 21:39:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "1640",
+        "deployed_utc": "2016-09-01 21:39:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7391",
+        "deployed_utc": "2024-08-11 00:52:15"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7392",
+        "deployed_utc": "2024-08-11 00:52:15"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7393",
+        "deployed_utc": "2024-08-11 00:52:15"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7394",
+        "deployed_utc": "2024-08-11 00:52:15"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7395",
+        "deployed_utc": "2024-08-11 00:52:15"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2222",
+        "deployed_utc": "2016-09-01 21:39:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2224",
+        "deployed_utc": "2016-09-01 21:39:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2327",
+        "deployed_utc": "2016-09-01 21:39:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2329",
+        "deployed_utc": "2016-09-01 21:39:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2331",
+        "deployed_utc": "2016-09-01 21:39:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3204",
+        "deployed_utc": "2024-08-11 00:52:15"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3205",
+        "deployed_utc": "2024-08-11 00:52:15"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3206",
+        "deployed_utc": "2024-08-11 00:52:15"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3207",
+        "deployed_utc": "2024-08-11 00:52:15"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3214",
+        "deployed_utc": "2024-08-11 00:52:15"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13784",
+        "deployed_utc": "2024-08-11 00:52:15"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5604625",
+        "deployed_utc": "2024-08-11 00:52:15"
+      }
+    ],
+    "OCC-FFS-009": [
+      {
+        "type": "STR",
+        "instrument_id": "5604757",
+        "deployed_utc": "2024-08-11 02:06:31"
+      }
+    ],
+    "OCC-FFS-034": [
+      {
+        "type": "STR",
+        "instrument_id": "5608412",
+        "deployed_utc": "2024-08-10 02:21:08"
+      }
+    ],
+    "OCC-LIS-012": [
+      {
+        "type": "STR",
+        "instrument_id": "56-13819",
+        "deployed_utc": "2024-08-14 21:31:14"
+      }
+    ],
+    "OCC-LIS-013": [
+      {
+        "type": "CAU",
+        "instrument_id": "3213",
+        "deployed_utc": "2024-08-15 00:13:40"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3229",
+        "deployed_utc": "2024-08-15 00:13:40"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3230",
+        "deployed_utc": "2024-08-15 00:13:40"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3231",
+        "deployed_utc": "2024-08-15 00:13:40"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3232",
+        "deployed_utc": "2024-08-15 00:13:40"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13850",
+        "deployed_utc": "2024-08-15 00:13:40"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608428",
+        "deployed_utc": "2024-08-15 00:13:40"
+      }
+    ],
+    "OCC-LIS-014": [
+      {
+        "type": "STR",
+        "instrument_id": "56-13783",
+        "deployed_utc": "2024-08-15 01:58:39"
+      }
+    ],
+    "OCC-LIS-007": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901350",
+        "deployed_utc": "2024-08-15 20:55:13"
+      }
+    ],
+    "OCC-LIS-009": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102766",
+        "deployed_utc": "2019-08-30 23:52:17"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13898",
+        "deployed_utc": "2024-08-15 22:26:14"
+      }
+    ],
+    "OCC-LIS-010": [
+      {
+        "type": "STR",
+        "instrument_id": "56-13897",
+        "deployed_utc": "2024-08-15 23:25:58"
+      }
+    ],
+    "OCC-LIS-008": [
+      {
+        "type": "CAU",
+        "instrument_id": "2714",
+        "deployed_utc": "2019-08-30 21:14:32"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2739",
+        "deployed_utc": "2019-08-30 21:14:32"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "-714",
+        "deployed_utc": "2024-08-16 02:10:05"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3222",
+        "deployed_utc": "2024-08-16 02:10:05"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3223",
+        "deployed_utc": "2024-08-16 02:10:05"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3228",
+        "deployed_utc": "2024-08-16 02:10:05"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3233",
+        "deployed_utc": "2024-08-16 02:10:05"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5604723",
+        "deployed_utc": "2019-08-30 21:14:32"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR200691",
+        "deployed_utc": "2019-08-30 21:14:32"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13845",
+        "deployed_utc": "2024-08-16 02:10:05"
+      }
+    ],
+    "OCC-LIS-001": [
+      {
+        "type": "STR",
+        "instrument_id": "56-13796",
+        "deployed_utc": "2024-08-16 19:53:38"
+      }
+    ],
+    "OCC-LIS-002": [
+      {
+        "type": "CAU",
+        "instrument_id": "3224",
+        "deployed_utc": "2024-08-16 23:00:53"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3225",
+        "deployed_utc": "2024-08-16 23:00:53"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3226",
+        "deployed_utc": "2024-08-16 23:00:53"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3227",
+        "deployed_utc": "2024-08-16 23:00:53"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3239",
+        "deployed_utc": "2024-08-16 23:00:53"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13824",
+        "deployed_utc": "2024-08-16 23:00:53"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065901233",
+        "deployed_utc": "2024-08-16 23:00:53"
+      }
+    ],
+    "OCC-LIS-003": [
+      {
+        "type": "STR",
+        "instrument_id": "5607735",
+        "deployed_utc": "2024-08-17 00:38:17"
+      }
+    ],
+    "OCC-KUR-008": [
+      {
+        "type": "STR",
+        "instrument_id": "56-13820",
+        "deployed_utc": "2024-08-20 20:49:31"
+      }
+    ],
+    "OCC-KUR-001": [
+      {
+        "type": "STR",
+        "instrument_id": "56-13719",
+        "deployed_utc": "2024-08-19 20:17:01"
+      }
+    ],
+    "OCC-KUR-002": [
+      {
+        "type": "CAU",
+        "instrument_id": "3234",
+        "deployed_utc": "2024-08-19 22:50:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3235",
+        "deployed_utc": "2024-08-19 22:50:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3236",
+        "deployed_utc": "2024-08-19 22:50:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3237",
+        "deployed_utc": "2024-08-19 22:50:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3238",
+        "deployed_utc": "2024-08-19 22:50:30"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13865",
+        "deployed_utc": "2024-08-19 22:50:30"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR102754",
+        "deployed_utc": "2024-08-19 22:50:30"
+      }
+    ],
+    "OCC-KUR-012": [
+      {
+        "type": "STR",
+        "instrument_id": "56-13785",
+        "deployed_utc": "2024-08-21 21:08:46"
+      }
+    ],
+    "OCC-KUR-013": [
+      {
+        "type": "CAU",
+        "instrument_id": "2736",
+        "deployed_utc": "2019-09-03 20:52:43"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2737",
+        "deployed_utc": "2019-09-03 20:52:43"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3187",
+        "deployed_utc": "2024-08-22 00:31:10"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3188",
+        "deployed_utc": "2024-08-22 00:31:10"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3189",
+        "deployed_utc": "2024-08-22 00:31:10"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3190",
+        "deployed_utc": "2024-08-22 00:31:10"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3240",
+        "deployed_utc": "2024-08-22 00:31:10"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13780",
+        "deployed_utc": "2024-08-22 00:31:10"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065901216",
+        "deployed_utc": "2024-08-22 00:31:10"
+      }
+    ],
+    "OCC-KUR-014": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102747",
+        "deployed_utc": "2019-09-03 23:19:03"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13895",
+        "deployed_utc": "2024-08-22 20:08:03"
+      }
+    ],
+    "OCC-KUR-015": [
+      {
+        "type": "STR",
+        "instrument_id": "5608395",
+        "deployed_utc": "2024-08-22 23:05:44"
+      }
+    ],
+    "OCC-PHR-016": [
+      {
+        "type": "BMU",
+        "instrument_id": "7366",
+        "deployed_utc": "2024-08-23 23:44:30"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7367",
+        "deployed_utc": "2024-08-23 23:44:30"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7368",
+        "deployed_utc": "2024-08-23 23:44:30"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7369",
+        "deployed_utc": "2024-08-23 23:44:30"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7370",
+        "deployed_utc": "2024-08-23 23:44:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2700",
+        "deployed_utc": "2019-09-04 20:51:34"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2710",
+        "deployed_utc": "2019-09-04 20:51:34"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3196",
+        "deployed_utc": "2024-08-23 23:44:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3197",
+        "deployed_utc": "2024-08-23 23:44:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3198",
+        "deployed_utc": "2024-08-23 23:44:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3199",
+        "deployed_utc": "2024-08-23 23:44:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3200",
+        "deployed_utc": "2024-08-23 23:44:30"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "214756",
+        "deployed_utc": "2024-08-23 23:44:30"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13791",
+        "deployed_utc": "2024-08-23 23:44:30"
+      }
+    ],
+    "OCC-PHR-017": [
+      {
+        "type": "STR",
+        "instrument_id": "5605784",
+        "deployed_utc": "2024-08-24 00:57:40"
+      }
+    ],
+    "OCC-PHR-015": [
+      {
+        "type": "STR",
+        "instrument_id": "56-13802",
+        "deployed_utc": "2024-08-23 22:05:24"
+      }
+    ],
+    "OCC-PHR-013": [
+      {
+        "type": "STR",
+        "instrument_id": "5604699",
+        "deployed_utc": "2019-09-04 23:24:59"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13787",
+        "deployed_utc": "2024-08-25 02:43:18"
+      }
+    ],
+    "OCC-PHR-012": [
+      {
+        "type": "BMU",
+        "instrument_id": "7361",
+        "deployed_utc": "2024-08-24 23:58:11"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7362",
+        "deployed_utc": "2024-08-24 23:58:11"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7363",
+        "deployed_utc": "2024-08-24 23:58:11"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7364",
+        "deployed_utc": "2024-08-24 23:58:11"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7365",
+        "deployed_utc": "2024-08-24 23:58:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3034",
+        "deployed_utc": "2024-08-24 23:58:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3038",
+        "deployed_utc": "2024-08-24 23:58:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3050",
+        "deployed_utc": "2024-08-24 23:58:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3194",
+        "deployed_utc": "2024-08-24 23:58:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3195",
+        "deployed_utc": "2024-08-24 23:58:11"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "214771",
+        "deployed_utc": "2024-08-24 23:58:11"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13818",
+        "deployed_utc": "2024-08-24 23:58:11"
+      }
+    ],
+    "OCC-PHR-011": [
+      {
+        "type": "STR",
+        "instrument_id": "56-13782",
+        "deployed_utc": "2024-08-24 21:06:08"
+      }
+    ],
+    "OCC-PHR-010": [
+      {
+        "type": "STR",
+        "instrument_id": "56-13892",
+        "deployed_utc": "2024-08-24 20:55:09"
+      }
+    ],
+    "OCC-PHR-001": [
+      {
+        "type": "STR",
+        "instrument_id": "56-13831",
+        "deployed_utc": "2024-08-25 20:06:13"
+      }
+    ],
+    "OCC-PHR-002": [
+      {
+        "type": "BMU",
+        "instrument_id": "7386",
+        "deployed_utc": "2024-08-25 23:03:01"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7387",
+        "deployed_utc": "2024-08-25 23:03:01"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7388",
+        "deployed_utc": "2024-08-25 23:03:01"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7389",
+        "deployed_utc": "2024-08-25 23:03:01"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7390",
+        "deployed_utc": "2024-08-25 23:03:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3184",
+        "deployed_utc": "2024-08-25 23:03:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3185",
+        "deployed_utc": "2024-08-25 23:03:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3186",
+        "deployed_utc": "2024-08-25 23:03:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3192",
+        "deployed_utc": "2024-08-25 23:03:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3193",
+        "deployed_utc": "2024-08-25 23:03:01"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "56-13801",
+        "deployed_utc": "2024-08-25 23:03:01"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608407",
+        "deployed_utc": "2024-08-25 23:03:01"
+      }
+    ],
+    "OCC-PHR-003": [
+      {
+        "type": "STR",
+        "instrument_id": "5604755",
+        "deployed_utc": "2019-09-05 02:15:14"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608402",
+        "deployed_utc": "2024-08-26 01:44:10"
+      }
+    ],
+    "OCC-PHR-014": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902466",
+        "deployed_utc": "2024-08-28 01:10:56"
+      }
+    ],
+    "OCC-NII-001": [
+      {
+        "type": "CAU",
+        "instrument_id": "3216",
+        "deployed_utc": "2024-07-27 21:43:36"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3218",
+        "deployed_utc": "2024-07-27 21:43:36"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3219",
+        "deployed_utc": "2024-07-27 21:43:36"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3220",
+        "deployed_utc": "2024-07-27 21:43:36"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3221",
+        "deployed_utc": "2024-07-27 21:43:36"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5604633",
+        "deployed_utc": "2024-07-27 20:20:17"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR209523",
+        "deployed_utc": "2024-07-27 20:20:17"
+      }
+    ],
+    "OCC-TUT-028": [
+      {
+        "type": "STR",
+        "instrument_id": "214734",
+        "deployed_utc": "2023-08-05 23:27:47"
+      }
+    ],
+    "OCC-TUT-003": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR209522",
+        "deployed_utc": "2023-07-09 00:07:53"
+      }
+    ],
+    "OCC-OAH-009": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102764",
+        "deployed_utc": "2024-05-29 20:05:17"
+      }
+    ],
+    "OCC-OAH-010": [
+      {
+        "type": "BMU",
+        "instrument_id": "7156",
+        "deployed_utc": "2024-05-29 21:51:26"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7157",
+        "deployed_utc": "2024-05-29 21:51:26"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7158",
+        "deployed_utc": "2024-05-29 21:51:26"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7159",
+        "deployed_utc": "2024-05-29 21:51:26"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7160",
+        "deployed_utc": "2024-05-29 21:51:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2862",
+        "deployed_utc": "2024-05-29 21:51:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2863",
+        "deployed_utc": "2024-05-29 21:51:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2866",
+        "deployed_utc": "2024-05-29 21:51:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2877",
+        "deployed_utc": "2024-05-29 21:51:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2878",
+        "deployed_utc": "2024-05-29 21:51:26"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5607719",
+        "deployed_utc": "2024-05-29 21:51:26"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR102740",
+        "deployed_utc": "2024-05-29 21:51:26"
+      }
+    ],
+    "OCC-OAH-011": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901352",
+        "deployed_utc": "2019-05-07 19:00:07"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR102755",
+        "deployed_utc": "2024-05-30 00:54:00"
+      }
+    ],
+    "OCC-OAH-038": [
+      {
+        "type": "STR",
+        "instrument_id": "214770",
+        "deployed_utc": "2024-05-30 21:05:20"
+      }
+    ],
+    "OCC-OAH-039": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102739",
+        "deployed_utc": "2024-05-31 21:58:55"
+      }
+    ],
+    "OCC-OAH-040": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102756",
+        "deployed_utc": "2024-06-04 20:57:53"
+      }
+    ],
+    "OCC-OAH-012": [
+      {
+        "type": "BMU",
+        "instrument_id": "7396",
+        "deployed_utc": "2024-06-05 22:33:55"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7397",
+        "deployed_utc": "2024-06-05 22:33:55"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7398",
+        "deployed_utc": "2024-06-05 22:33:55"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7399",
+        "deployed_utc": "2024-06-05 22:33:55"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7400",
+        "deployed_utc": "2024-06-05 22:33:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "-1227",
+        "deployed_utc": "2024-06-05 22:33:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2471",
+        "deployed_utc": "2024-06-05 22:33:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2783",
+        "deployed_utc": "2024-06-05 22:33:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2784",
+        "deployed_utc": "2024-06-05 22:33:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2786",
+        "deployed_utc": "2024-06-05 22:33:55"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5604694",
+        "deployed_utc": "2024-06-05 22:33:55"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR102758",
+        "deployed_utc": "2024-06-05 22:33:55"
+      }
+    ],
+    "OCC-OAH-004": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102720",
+        "deployed_utc": "2024-06-06 20:08:42"
+      }
+    ],
+    "OCC-OAH-006": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102736",
+        "deployed_utc": "2024-06-07 00:16:19"
+      }
+    ],
+    "OCC-OAH-005": [
+      {
+        "type": "BMU",
+        "instrument_id": "7371",
+        "deployed_utc": "2024-06-06 22:10:05"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7372",
+        "deployed_utc": "2024-06-06 22:10:05"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7373",
+        "deployed_utc": "2024-06-06 22:10:05"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7374",
+        "deployed_utc": "2024-06-06 22:10:05"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7375",
+        "deployed_utc": "2024-06-06 22:10:05"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2744",
+        "deployed_utc": "2019-08-04 21:20:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2747",
+        "deployed_utc": "2019-08-04 21:20:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3123",
+        "deployed_utc": "2024-06-06 22:10:05"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3136",
+        "deployed_utc": "2024-06-06 22:10:05"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3150",
+        "deployed_utc": "2024-06-06 22:10:05"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3155",
+        "deployed_utc": "2024-06-06 22:10:05"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3157",
+        "deployed_utc": "2024-06-06 22:10:05"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5607729",
+        "deployed_utc": "2024-06-06 22:10:05"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR102741",
+        "deployed_utc": "2024-06-06 22:10:05"
+      }
+    ],
+    "OCC-OAH-001": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102726",
+        "deployed_utc": "2024-06-07 20:52:49"
+      }
+    ],
+    "OCC-OAH-002": [
+      {
+        "type": "STR",
+        "instrument_id": "214765",
+        "deployed_utc": "2024-06-07 23:58:52"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5604706",
+        "deployed_utc": "2024-06-07 23:58:52"
+      }
+    ],
+    "OCC-OAH-007": [
+      {
+        "type": "BMU",
+        "instrument_id": "7406",
+        "deployed_utc": "2024-06-11 21:42:29"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7407",
+        "deployed_utc": "2024-06-11 21:42:29"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7408",
+        "deployed_utc": "2024-06-11 21:42:29"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7409",
+        "deployed_utc": "2024-06-11 21:42:29"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7410",
+        "deployed_utc": "2024-06-11 21:42:29"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2718",
+        "deployed_utc": "2019-08-05 00:39:41"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2719",
+        "deployed_utc": "2019-08-05 00:39:41"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2746",
+        "deployed_utc": "2019-08-05 00:39:41"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2831",
+        "deployed_utc": "2024-06-11 21:42:29"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3138",
+        "deployed_utc": "2024-06-11 21:42:29"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3144",
+        "deployed_utc": "2024-06-11 21:42:29"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3158",
+        "deployed_utc": "2024-06-11 21:42:29"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3160",
+        "deployed_utc": "2024-06-11 21:42:29"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR102743",
+        "deployed_utc": "2024-06-11 21:42:29"
+      }
+    ],
+    "OCC-MAI-016": [
+      {
+        "type": "STR",
+        "instrument_id": "5608413",
+        "deployed_utc": "2024-07-03 21:41:18"
+      }
+    ],
+    "OCC-MAI-017": [
+      {
+        "type": "CAU",
+        "instrument_id": "3035",
+        "deployed_utc": "2024-07-03 20:36:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3039",
+        "deployed_utc": "2024-07-03 20:36:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3041",
+        "deployed_utc": "2024-07-03 20:36:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3042",
+        "deployed_utc": "2024-07-03 20:36:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3162",
+        "deployed_utc": "2024-07-03 20:36:23"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5606792",
+        "deployed_utc": "2024-07-03 20:36:23"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608415",
+        "deployed_utc": "2024-07-03 20:36:23"
+      }
+    ],
+    "OCC-MAI-018": [
+      {
+        "type": "STR",
+        "instrument_id": "5608344",
+        "deployed_utc": "2024-07-04 00:45:30"
+      }
+    ],
+    "OCC-MAI-006": [
+      {
+        "type": "STR",
+        "instrument_id": "5607748",
+        "deployed_utc": "2024-07-04 23:17:45"
+      }
+    ],
+    "OCC-MAI-005": [
+      {
+        "type": "CAU",
+        "instrument_id": "3044",
+        "deployed_utc": "2024-07-05 00:59:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3130",
+        "deployed_utc": "2024-07-05 00:59:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3133",
+        "deployed_utc": "2024-07-05 00:59:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3149",
+        "deployed_utc": "2024-07-05 00:59:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3164",
+        "deployed_utc": "2024-07-05 00:59:39"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608498",
+        "deployed_utc": "2024-07-05 00:59:39"
+      }
+    ],
+    "OCC-HAW-009": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102728",
+        "deployed_utc": "2024-07-05 19:58:22"
+      }
+    ],
+    "OCC-HAW-011": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR200669",
+        "deployed_utc": "2019-07-11 23:53:20"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5604693",
+        "deployed_utc": "2024-07-05 23:48:27"
+      }
+    ],
+    "OCC-HAW-010": [
+      {
+        "type": "BMU",
+        "instrument_id": "7016",
+        "deployed_utc": "2024-07-05 23:26:39"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7017",
+        "deployed_utc": "2024-07-05 23:26:39"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7018",
+        "deployed_utc": "2024-07-05 23:26:39"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7019",
+        "deployed_utc": "2024-07-05 23:26:39"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7020",
+        "deployed_utc": "2024-07-05 23:26:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2757",
+        "deployed_utc": "2019-07-11 23:45:35"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2868",
+        "deployed_utc": "2024-07-05 23:26:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3047",
+        "deployed_utc": "2024-07-05 23:26:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3052",
+        "deployed_utc": "2024-07-05 23:26:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3127",
+        "deployed_utc": "2024-07-05 23:26:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3142",
+        "deployed_utc": "2024-07-05 23:26:39"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5605759",
+        "deployed_utc": "2024-07-05 23:26:39"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5605794",
+        "deployed_utc": "2024-07-05 23:26:39"
+      }
+    ],
+    "OCC-HAW-001": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102750",
+        "deployed_utc": "2024-07-06 20:52:32"
+      }
+    ],
+    "OCC-HAW-002": [
+      {
+        "type": "BMU",
+        "instrument_id": "7176",
+        "deployed_utc": "2024-07-06 23:43:01"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7177",
+        "deployed_utc": "2024-07-06 23:43:01"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7178",
+        "deployed_utc": "2024-07-06 23:43:01"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7179",
+        "deployed_utc": "2024-07-06 23:43:01"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7180",
+        "deployed_utc": "2024-07-06 23:43:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2765",
+        "deployed_utc": "2019-07-15 20:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2771",
+        "deployed_utc": "2019-07-15 20:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2772",
+        "deployed_utc": "2019-07-15 20:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2873",
+        "deployed_utc": "2024-07-06 23:43:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3037",
+        "deployed_utc": "2024-07-06 23:43:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3043",
+        "deployed_utc": "2024-07-06 23:43:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3046",
+        "deployed_utc": "2024-07-06 23:43:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3049",
+        "deployed_utc": "2024-07-06 23:43:01"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "214742",
+        "deployed_utc": "2024-07-06 23:43:01"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5605766",
+        "deployed_utc": "2024-07-06 23:43:01"
+      }
+    ],
+    "OCC-HAW-021": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901098",
+        "deployed_utc": "2024-07-08 20:15:25"
+      }
+    ],
+    "OCC-HAW-003": [
+      {
+        "type": "BMU",
+        "instrument_id": "7011",
+        "deployed_utc": "2024-07-08 22:44:54"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7012",
+        "deployed_utc": "2024-07-08 22:44:54"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7013",
+        "deployed_utc": "2024-07-08 22:44:54"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7014",
+        "deployed_utc": "2024-07-08 22:44:54"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7015",
+        "deployed_utc": "2024-07-08 22:44:54"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2864",
+        "deployed_utc": "2024-07-08 22:44:54"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2867",
+        "deployed_utc": "2024-07-08 22:44:54"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2889",
+        "deployed_utc": "2024-07-08 22:44:54"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3004",
+        "deployed_utc": "2024-07-08 22:44:54"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3008",
+        "deployed_utc": "2024-07-08 22:44:54"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5607721",
+        "deployed_utc": "2024-07-08 22:44:54"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065901219",
+        "deployed_utc": "2024-07-08 22:44:54"
+      }
+    ],
+    "OCC-HAW-022": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102731",
+        "deployed_utc": "2024-07-09 00:28:43"
+      }
+    ],
+    "OCC-LAN-004": [
+      {
+        "type": "STR",
+        "instrument_id": "5609013",
+        "deployed_utc": "2019-04-27 01:18:19"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR102753",
+        "deployed_utc": "2024-07-12 00:55:07"
+      }
+    ],
+    "OCC-LAN-003": [
+      {
+        "type": "CAU",
+        "instrument_id": "2869",
+        "deployed_utc": "2024-07-11 22:01:52"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2874",
+        "deployed_utc": "2024-07-11 22:01:52"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2897",
+        "deployed_utc": "2024-07-11 22:01:52"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3007",
+        "deployed_utc": "2024-07-11 22:01:52"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3009",
+        "deployed_utc": "2024-07-11 22:01:52"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608380",
+        "deployed_utc": "2024-07-11 22:01:52"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608419",
+        "deployed_utc": "2024-07-11 22:01:52"
+      }
+    ],
+    "OCC-MOL-007": [
+      {
+        "type": "STR",
+        "instrument_id": "5601221",
+        "deployed_utc": "2024-07-18 19:05:35"
+      }
+    ],
+    "OCC-MOL-008": [
+      {
+        "type": "CAU",
+        "instrument_id": "3097",
+        "deployed_utc": "2024-07-18 23:04:54"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3108",
+        "deployed_utc": "2024-07-18 23:04:54"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3117",
+        "deployed_utc": "2024-07-18 23:04:54"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3137",
+        "deployed_utc": "2024-07-18 23:04:54"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3143",
+        "deployed_utc": "2024-07-18 23:04:54"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608417",
+        "deployed_utc": "2024-07-18 23:04:54"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065902497",
+        "deployed_utc": "2024-07-18 23:04:54"
+      }
+    ],
+    "OCC-MOL-003": [
+      {
+        "type": "CAU",
+        "instrument_id": "1940",
+        "deployed_utc": "2016-07-19 20:31:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "1941",
+        "deployed_utc": "2016-07-19 20:31:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2513",
+        "deployed_utc": "2019-04-28 19:57:10"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2514",
+        "deployed_utc": "2019-04-28 19:57:10"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2871",
+        "deployed_utc": "2024-07-19 21:01:31"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2882",
+        "deployed_utc": "2024-07-19 21:01:31"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2888",
+        "deployed_utc": "2024-07-19 21:01:31"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2898",
+        "deployed_utc": "2024-07-19 21:01:31"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3002",
+        "deployed_utc": "2024-07-19 21:01:31"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608499",
+        "deployed_utc": "2024-07-19 21:01:31"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR102733",
+        "deployed_utc": "2024-07-19 21:01:31"
+      }
+    ],
+    "OCC-MOL-002": [
+      {
+        "type": "STR",
+        "instrument_id": "214738",
+        "deployed_utc": "2024-07-19 19:32:03"
+      }
+    ],
+    "OCC-MOL-004": [
+      {
+        "type": "STR",
+        "instrument_id": "5604756",
+        "deployed_utc": "2019-04-28 21:16:10"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608399",
+        "deployed_utc": "2024-07-19 23:24:50"
+      }
+    ],
+    "OCC-MAI-001": [
+      {
+        "type": "STR",
+        "instrument_id": "214743",
+        "deployed_utc": "2024-07-20 19:37:24"
+      }
+    ],
+    "OCC-MAI-019": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102729",
+        "deployed_utc": "2024-07-21 00:08:39"
+      }
+    ],
+    "OCC-MAI-002": [
+      {
+        "type": "CAU",
+        "instrument_id": "2865",
+        "deployed_utc": "2024-07-20 22:53:02"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2883",
+        "deployed_utc": "2024-07-20 22:53:02"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2887",
+        "deployed_utc": "2024-07-20 22:53:02"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2896",
+        "deployed_utc": "2024-07-20 22:53:02"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3001",
+        "deployed_utc": "2024-07-20 22:53:02"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5607736",
+        "deployed_utc": "2024-07-20 22:53:02"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608408",
+        "deployed_utc": "2024-07-20 22:53:02"
+      }
+    ],
+    "OCC-MOL-005": [
+      {
+        "type": "CAU",
+        "instrument_id": "2890",
+        "deployed_utc": "2024-07-21 20:17:07"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2894",
+        "deployed_utc": "2024-07-21 20:17:07"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3015",
+        "deployed_utc": "2024-07-21 20:17:07"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3024",
+        "deployed_utc": "2024-07-21 20:17:07"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3030",
+        "deployed_utc": "2024-07-21 20:17:07"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR102730",
+        "deployed_utc": "2024-07-21 20:17:07"
+      }
+    ],
+    "OCC-MOL-006": [
+      {
+        "type": "CAU",
+        "instrument_id": "3000",
+        "deployed_utc": "2024-07-21 23:50:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3005",
+        "deployed_utc": "2024-07-21 23:50:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3022",
+        "deployed_utc": "2024-07-21 23:50:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3026",
+        "deployed_utc": "2024-07-21 23:50:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3031",
+        "deployed_utc": "2024-07-21 23:50:55"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608371",
+        "deployed_utc": "2024-07-21 23:50:55"
+      }
+    ],
+    "OCC-KAU-003": [
+      {
+        "type": "STR",
+        "instrument_id": "5608420",
+        "deployed_utc": "2024-07-24 21:23:00"
+      }
+    ],
+    "OCC-KAU-004": [
+      {
+        "type": "CAU",
+        "instrument_id": "2762",
+        "deployed_utc": "2019-07-24 21:32:04"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3012",
+        "deployed_utc": "2024-07-24 23:26:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3019",
+        "deployed_utc": "2024-07-24 23:26:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3027",
+        "deployed_utc": "2024-07-24 23:26:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3032",
+        "deployed_utc": "2024-07-24 23:26:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3033",
+        "deployed_utc": "2024-07-24 23:26:30"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5608370",
+        "deployed_utc": "2024-07-24 23:26:30"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065901093",
+        "deployed_utc": "2024-07-24 23:26:30"
+      }
+    ],
+    "OCC-KAU-005": [
+      {
+        "type": "STR",
+        "instrument_id": "5608392",
+        "deployed_utc": "2024-07-25 00:22:48"
+      }
+    ],
+    "OCC-KAU-006": [
+      {
+        "type": "STR",
+        "instrument_id": "5608410",
+        "deployed_utc": "2024-07-25 19:37:04"
+      }
+    ],
+    "OCC-KAU-007": [
+      {
+        "type": "CAU",
+        "instrument_id": "2899",
+        "deployed_utc": "2024-07-25 21:45:34"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3003",
+        "deployed_utc": "2024-07-25 21:45:34"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3014",
+        "deployed_utc": "2024-07-25 21:45:34"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3021",
+        "deployed_utc": "2024-07-25 21:45:34"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3028",
+        "deployed_utc": "2024-07-25 21:45:34"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065902401",
+        "deployed_utc": "2024-07-25 21:45:34"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR209530",
+        "deployed_utc": "2024-07-25 21:45:34"
+      }
+    ],
+    "OCC-KAU-008": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902526",
+        "deployed_utc": "2024-07-26 00:30:19"
+      }
+    ],
+    "OCC-NII-002": [
+      {
+        "type": "STR",
+        "instrument_id": "5608393",
+        "deployed_utc": "2024-07-26 21:21:57"
+      }
+    ],
+    "OCC-NII-004": [
+      {
+        "type": "STR",
+        "instrument_id": "5608378",
+        "deployed_utc": "2024-07-26 23:35:50"
+      }
+    ],
+    "OCC-PAG-013": [
+      {
+        "type": "CAU",
+        "instrument_id": "3246",
+        "deployed_utc": "2025-05-17 00:32:40"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3250",
+        "deployed_utc": "2025-05-17 00:32:40"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3264",
+        "deployed_utc": "2025-05-17 00:32:40"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3274",
+        "deployed_utc": "2025-05-17 00:32:40"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3292",
+        "deployed_utc": "2025-05-17 00:32:40"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5604653",
+        "deployed_utc": "2017-06-15 23:40:00"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065902394",
+        "deployed_utc": "2017-06-15 23:40:00"
+      }
+    ],
+    "OCC-PAG-014": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902516",
+        "deployed_utc": "2017-06-16 03:37:00"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR202566",
+        "deployed_utc": "2022-08-06 04:28:39"
+      }
+    ],
+    "OCC-PAG-015": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901367",
+        "deployed_utc": "2017-06-16 05:12:00"
+      }
+    ],
+    "OCC-SAI-007": [
+      {
+        "type": "STR",
+        "instrument_id": "5607749",
+        "deployed_utc": "2017-06-19 23:36:00"
+      }
+    ],
+    "OCC-HOW-008": [
+      {
+        "type": "STR",
+        "instrument_id": "5608397",
+        "deployed_utc": "2018-06-09 02:00:00"
+      }
+    ],
+    "OCC-HOW-004": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901375",
+        "deployed_utc": "2018-06-11 20:56:00"
+      }
+    ],
+    "OCC-BAK-002": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102762",
+        "deployed_utc": "2018-06-14 23:25:00"
+      }
+    ],
+    "OCC-TAU-003": [
+      {
+        "type": "STR",
+        "instrument_id": "5608376",
+        "deployed_utc": "2018-07-12 21:05:00"
+      }
+    ],
+    "OCC-ROS-011": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901224",
+        "deployed_utc": "2018-07-14 20:01:00"
+      }
+    ],
+    "OCC-JAR-010": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102742",
+        "deployed_utc": "2018-07-30 01:04:00"
+      }
+    ],
+    "OCC-JAR-006": [
+      {
+        "type": "STR",
+        "instrument_id": "5608382",
+        "deployed_utc": "2018-07-30 01:50:00"
+      }
+    ],
+    "OCC-JAR-004": [
+      {
+        "type": "STR",
+        "instrument_id": "5608425",
+        "deployed_utc": "2018-07-29 20:12:00"
+      }
+    ],
+    "OCC-JAR-003": [
+      {
+        "type": "BMU",
+        "instrument_id": "4551",
+        "deployed_utc": "2018-07-30 20:03:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4552",
+        "deployed_utc": "2018-07-30 20:03:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4553",
+        "deployed_utc": "2018-07-30 20:03:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4554",
+        "deployed_utc": "2018-07-30 20:03:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4555",
+        "deployed_utc": "2018-07-30 20:03:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "-2464",
+        "deployed_utc": "2018-07-30 20:03:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "-2466",
+        "deployed_utc": "2018-07-30 20:03:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2431",
+        "deployed_utc": "2018-07-30 20:03:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2432",
+        "deployed_utc": "2018-07-30 20:03:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2433",
+        "deployed_utc": "2018-07-30 20:03:00"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065901372",
+        "deployed_utc": "2018-07-30 20:03:00"
+      }
+    ],
+    "OCC-JAR-002": [
+      {
+        "type": "STR",
+        "instrument_id": "5608421",
+        "deployed_utc": "2018-07-30 22:28:00"
+      }
+    ],
+    "OCC-JAR-007": [
+      {
+        "type": "STR",
+        "instrument_id": "5608404",
+        "deployed_utc": "2018-07-31 22:10:00"
+      }
+    ],
+    "OCC-JAR-009": [
+      {
+        "type": "STR",
+        "instrument_id": "5608368",
+        "deployed_utc": "2018-08-01 00:07:00"
+      }
+    ],
+    "OCC-PAL-016": [
+      {
+        "type": "STR",
+        "instrument_id": "5604717",
+        "deployed_utc": "2018-08-03 00:05:00"
+      }
+    ],
+    "OCC-PAL-015": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102767",
+        "deployed_utc": "2018-08-03 22:23:00"
+      }
+    ],
+    "OCC-PAL-010": [
+      {
+        "type": "STR",
+        "instrument_id": "5608414",
+        "deployed_utc": "2018-08-05 02:27:00"
+      }
+    ],
+    "OCC-PAL-009": [
+      {
+        "type": "STR",
+        "instrument_id": "5608369",
+        "deployed_utc": "2018-08-05 01:44:00"
+      }
+    ],
+    "OCC-PAL-005": [
+      {
+        "type": "STR",
+        "instrument_id": "5608398",
+        "deployed_utc": "2018-08-04 22:16:00"
+      }
+    ],
+    "OCC-PAL-006": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR102735",
+        "deployed_utc": "2018-08-04 23:12:00"
+      }
+    ],
+    "OCC-PAL-002": [
+      {
+        "type": "STR",
+        "instrument_id": "5608427",
+        "deployed_utc": "2018-08-05 22:10:00"
+      }
+    ],
+    "OCC-KIN-008": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901238",
+        "deployed_utc": "2018-08-10 20:29:00"
+      }
+    ],
+    "OCC-KIN-012": [
+      {
+        "type": "STR",
+        "instrument_id": "5608405",
+        "deployed_utc": "2018-08-11 01:23:00"
+      }
+    ],
+    "OCC-KIN-013": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901371",
+        "deployed_utc": "2018-08-11 02:02:00"
+      }
+    ],
+    "OCC-KIN-009": [
+      {
+        "type": "CAU",
+        "instrument_id": "2508",
+        "deployed_utc": "2018-08-10 20:29:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2510",
+        "deployed_utc": "2018-08-10 20:29:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2511",
+        "deployed_utc": "2018-08-10 20:29:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2512",
+        "deployed_utc": "2018-08-10 20:29:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2516",
+        "deployed_utc": "2018-08-10 20:29:00"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR102744",
+        "deployed_utc": "2018-08-10 20:29:00"
+      }
+    ],
+    "OCC-KIN-010": [
+      {
+        "type": "STR",
+        "instrument_id": "5608400",
+        "deployed_utc": "2018-08-10 21:19:00"
+      }
+    ],
+    "OCC-PAL-004": [
+      {
+        "type": "STR",
+        "instrument_id": "5608422",
+        "deployed_utc": "2018-08-05 23:15:00"
+      }
+    ],
+    "OCC-KAU-001": [
+      {
+        "type": "STR",
+        "instrument_id": "5609025",
+        "deployed_utc": "2019-07-28 21:09:22"
+      }
+    ],
+    "OCC-KAU-002": [
+      {
+        "type": "STR",
+        "instrument_id": "5609009",
+        "deployed_utc": "2019-07-28 22:18:49"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR200685",
+        "deployed_utc": "2019-07-28 22:18:49"
+      }
+    ],
+    "OCC-KUR-003": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR200672",
+        "deployed_utc": "2019-09-03 23:32:59"
+      }
+    ],
+    "OCC-MAI-015": [
+      {
+        "type": "STR",
+        "instrument_id": "5609027",
+        "deployed_utc": ""
+      }
+    ],
+    "OCC-MAI-014": [
+      {
+        "type": "STR",
+        "instrument_id": "5609014",
+        "deployed_utc": ""
+      }
+    ],
+    "OCC-SAI-010": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR202577",
+        "deployed_utc": "2022-04-21 01:00:30"
+      }
+    ],
+    "OCC-SAI-017A": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR202555",
+        "deployed_utc": "2022-04-24 03:24:32"
+      }
+    ],
+    "OCC-SAI-001": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901095",
+        "deployed_utc": "2022-04-25 00:14:37"
+      }
+    ],
+    "OCC-SAI-002": [
+      {
+        "type": "CAU",
+        "instrument_id": "2100",
+        "deployed_utc": "2017-05-16 02:44:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2101",
+        "deployed_utc": "2017-05-16 02:44:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2120",
+        "deployed_utc": "2017-05-16 02:44:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2124",
+        "deployed_utc": "2017-05-16 02:44:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2398",
+        "deployed_utc": "2017-05-16 02:44:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3244",
+        "deployed_utc": "2025-05-30 04:56:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3263",
+        "deployed_utc": "2025-05-30 04:56:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3287",
+        "deployed_utc": "2025-05-30 04:56:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3319",
+        "deployed_utc": "2025-05-30 04:56:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3395",
+        "deployed_utc": "2025-05-30 04:56:23"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5605783",
+        "deployed_utc": "2022-04-25 01:34:11"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR202567",
+        "deployed_utc": "2022-04-25 01:34:11"
+      }
+    ],
+    "OCC-PAG-007": [
+      {
+        "type": "STR",
+        "instrument_id": "5607737",
+        "deployed_utc": "2017-05-31 04:09:00"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5605795",
+        "deployed_utc": "2022-06-19 03:07:16"
+      }
+    ],
+    "OCC-MAU-019": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902409",
+        "deployed_utc": "2022-06-21 02:37:00"
+      }
+    ],
+    "OCC-PAG-002": [
+      {
+        "type": "CAU",
+        "instrument_id": "3260",
+        "deployed_utc": "2025-05-20 00:40:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3266",
+        "deployed_utc": "2025-05-20 00:40:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3268",
+        "deployed_utc": "2025-05-20 00:40:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3300",
+        "deployed_utc": "2025-05-20 00:40:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3301",
+        "deployed_utc": "2025-05-20 00:40:00"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5607718",
+        "deployed_utc": "2017-06-01 04:28:00"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5607724",
+        "deployed_utc": "2017-06-01 04:28:00"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5604784",
+        "deployed_utc": "2022-07-22 01:40:58"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR202574",
+        "deployed_utc": "2022-07-22 01:40:58"
+      }
+    ],
+    "OCC-ASC-005": [
+      {
+        "type": "CAU",
+        "instrument_id": "2132",
+        "deployed_utc": "2017-06-06 00:45:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2069",
+        "deployed_utc": "2022-07-22 23:35:43"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2470",
+        "deployed_utc": "2022-07-22 23:35:43"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2475",
+        "deployed_utc": "2022-07-22 23:35:43"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2703",
+        "deployed_utc": "2022-07-22 23:35:43"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2706",
+        "deployed_utc": "2022-07-22 23:35:43"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "RBR210202",
+        "deployed_utc": "2022-07-22 23:35:43"
+      }
+    ],
+    "OCC-ASC-001": [
+      {
+        "type": "CAU",
+        "instrument_id": "2119",
+        "deployed_utc": "2017-06-06 02:56:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2467",
+        "deployed_utc": "2022-07-23 02:41:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2472",
+        "deployed_utc": "2022-07-23 02:41:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2481",
+        "deployed_utc": "2022-07-23 02:41:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2697",
+        "deployed_utc": "2022-07-23 02:41:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2702",
+        "deployed_utc": "2022-07-23 02:41:08"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5605772",
+        "deployed_utc": "2022-07-23 02:41:08"
+      }
+    ],
+    "OCC-ASC-003": [
+      {
+        "type": "CAU",
+        "instrument_id": "2133",
+        "deployed_utc": "2017-06-06 23:34:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2141",
+        "deployed_utc": "2017-06-06 23:34:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2070",
+        "deployed_utc": "2022-07-23 23:28:46"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2496",
+        "deployed_utc": "2022-07-23 23:28:46"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2788",
+        "deployed_utc": "2022-07-23 23:28:46"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2794",
+        "deployed_utc": "2022-07-23 23:28:46"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2796",
+        "deployed_utc": "2022-07-23 23:28:46"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5604641",
+        "deployed_utc": "2022-07-23 23:28:46"
+      }
+    ],
+    "OCC-BAK-006": [
+      {
+        "type": "STR",
+        "instrument_id": "RBR202558",
+        "deployed_utc": "2023-03-18 23:23:15"
+      }
+    ],
+    "OCC-TUT-022": [
+      {
+        "type": "BMU",
+        "instrument_id": "7571",
+        "deployed_utc": "2026-05-24 00:37:11"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7572",
+        "deployed_utc": "2026-05-24 00:37:11"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7573",
+        "deployed_utc": "2026-05-24 00:37:11"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7574",
+        "deployed_utc": "2026-05-24 00:37:11"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7575",
+        "deployed_utc": "2026-05-24 00:37:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3428",
+        "deployed_utc": "2026-05-24 00:37:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3429",
+        "deployed_utc": "2026-05-24 00:37:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3439",
+        "deployed_utc": "2026-05-24 00:37:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3440",
+        "deployed_utc": "2026-05-24 00:37:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3477",
+        "deployed_utc": "2026-05-24 00:37:11"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "214744",
+        "deployed_utc": "2023-07-04 20:35:33"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065901232",
+        "deployed_utc": "2023-07-04 20:35:33"
+      }
+    ],
+    "OCC-OFU-003": [
+      {
+        "type": "STR",
+        "instrument_id": "214750",
+        "deployed_utc": "2023-08-03 02:27:20"
+      }
+    ],
+    "OCC-GAR-001": [
+      {
+        "type": "STR",
+        "instrument_id": "39252850503",
+        "deployed_utc": "2006-09-06 19:34:00"
+      }
+    ],
+    "OCC-KIM-008": [
+      {
+        "type": "STR",
+        "instrument_id": "39510234486",
+        "deployed_utc": "2012-09-11 00:42:00"
+      }
+    ],
+    "OCC-KIM-009": [
+      {
+        "type": "STR",
+        "instrument_id": "39510234482",
+        "deployed_utc": "2012-09-11 00:42:00"
+      }
+    ],
+    "OCC-KIM-001": [
+      {
+        "type": "STR",
+        "instrument_id": "39390383054",
+        "deployed_utc": "2012-09-14 03:10:00"
+      }
+    ],
+    "OCC-KIM-003": [
+      {
+        "type": "STR",
+        "instrument_id": "39368591651",
+        "deployed_utc": "2012-09-14 03:10:00"
+      }
+    ],
+    "OCC-KIM-002": [
+      {
+        "type": "STR",
+        "instrument_id": "39510234493",
+        "deployed_utc": "2012-09-14 03:10:00"
+      }
+    ],
+    "OCC-KIM-004": [
+      {
+        "type": "STR",
+        "instrument_id": "39368591659",
+        "deployed_utc": "2012-09-14 00:53:00"
+      }
+    ],
+    "OCC-KIM-007": [
+      {
+        "type": "STR",
+        "instrument_id": "39390383028",
+        "deployed_utc": "2012-09-13 01:14:00"
+      }
+    ],
+    "OCC-KIM-006": [
+      {
+        "type": "STR",
+        "instrument_id": "39390383018",
+        "deployed_utc": "2012-09-13 01:31:00"
+      }
+    ],
+    "OCC-KIM-005": [
+      {
+        "type": "STR",
+        "instrument_id": "39390383002",
+        "deployed_utc": "2012-09-13 01:31:00"
+      }
+    ],
+    "OCC-TIM-016": [
+      {
+        "type": "STR",
+        "instrument_id": "39292520904",
+        "deployed_utc": "2012-10-15 03:54:00"
+      }
+    ],
+    "OCC-TIM-015": [
+      {
+        "type": "STR",
+        "instrument_id": "39541654698",
+        "deployed_utc": "2012-10-21 08:24:00"
+      }
+    ],
+    "OCC-TIM-014": [
+      {
+        "type": "STR",
+        "instrument_id": "39432363068",
+        "deployed_utc": "2012-10-22 03:55:00"
+      }
+    ],
+    "OCC-WAK-016": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902536",
+        "deployed_utc": "2014-03-19 03:26:00"
+      }
+    ],
+    "OCC-ROT-001": [
+      {
+        "type": "CAU",
+        "instrument_id": "3249",
+        "deployed_utc": "2025-06-17 23:43:04"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3323",
+        "deployed_utc": "2025-06-17 23:43:04"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3325",
+        "deployed_utc": "2025-06-17 23:43:04"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3354",
+        "deployed_utc": "2025-06-17 23:43:04"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3358",
+        "deployed_utc": "2025-06-17 23:43:04"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065901377",
+        "deployed_utc": "2014-04-05 05:37:00"
+      }
+    ],
+    "OCC-JOH-008": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902302",
+        "deployed_utc": "2015-01-26 21:27:00"
+      }
+    ],
+    "OCC-JOH-009": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902310",
+        "deployed_utc": "2015-01-26 21:44:00"
+      }
+    ],
+    "OCC-JOH-007": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902517",
+        "deployed_utc": "2015-01-27 00:25:00"
+      }
+    ],
+    "OCC-JOH-010": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902539",
+        "deployed_utc": "2015-01-27 01:48:00"
+      }
+    ],
+    "OCC-JOH-005": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902484",
+        "deployed_utc": "2015-01-27 21:11:00"
+      }
+    ],
+    "OCC-JOH-006": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902399",
+        "deployed_utc": "2015-01-27 22:55:00"
+      }
+    ],
+    "OCC-TUT-030": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902196",
+        "deployed_utc": "2015-03-03 03:30:00"
+      }
+    ],
+    "OCC-TUT-013": [
+      {
+        "type": "STR",
+        "instrument_id": "5604598",
+        "deployed_utc": "2015-03-02 21:19:00"
+      }
+    ],
+    "OCC-ROS-017": [
+      {
+        "type": "STR",
+        "instrument_id": "5604753",
+        "deployed_utc": "2015-03-19 00:39:00"
+      }
+    ],
+    "OCC-ROS-016": [
+      {
+        "type": "STR",
+        "instrument_id": "5604709",
+        "deployed_utc": "2015-03-19 02:35:00"
+      }
+    ],
+    "OCC-TIM-008": [
+      {
+        "type": "STR",
+        "instrument_id": "39327181047",
+        "deployed_utc": "2014-09-16 02:47:00"
+      }
+    ],
+    "OCC-TIM-007": [
+      {
+        "type": "STR",
+        "instrument_id": "39331791370",
+        "deployed_utc": "2014-09-18 01:54:00"
+      }
+    ],
+    "OCC-TIM-006": [
+      {
+        "type": "STR",
+        "instrument_id": "39541654699",
+        "deployed_utc": "2014-09-22 01:43:00"
+      }
+    ],
+    "OCC-TIM-005": [
+      {
+        "type": "STR",
+        "instrument_id": "39510234392",
+        "deployed_utc": "2014-09-24 02:53:00"
+      }
+    ],
+    "OCC-TIM-004": [
+      {
+        "type": "STR",
+        "instrument_id": "39331791142",
+        "deployed_utc": "2014-09-28 01:56:00"
+      }
+    ],
+    "OCC-TIM-003": [
+      {
+        "type": "STR",
+        "instrument_id": "39292520898",
+        "deployed_utc": "2014-10-03 00:11:00"
+      }
+    ],
+    "OCC-TIM-002": [
+      {
+        "type": "STR",
+        "instrument_id": "39331791368",
+        "deployed_utc": "2014-10-06 01:50:00"
+      }
+    ],
+    "OCC-TIM-001": [
+      {
+        "type": "STR",
+        "instrument_id": "39331791369",
+        "deployed_utc": "2014-10-09 06:39:00"
+      }
+    ],
+    "OCC-PAL-013": [
+      {
+        "type": "STR",
+        "instrument_id": "5604658",
+        "deployed_utc": "2016-05-18 20:40:00"
+      }
+    ],
+    "OCC-HAW-007": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901236",
+        "deployed_utc": "2016-08-07 18:56:00"
+      }
+    ],
+    "OCC-HAW-008": [
+      {
+        "type": "BMU",
+        "instrument_id": "1681",
+        "deployed_utc": "2016-08-07 22:14:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "1682",
+        "deployed_utc": "2016-08-07 22:14:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "1683",
+        "deployed_utc": "2016-08-07 22:14:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "1684",
+        "deployed_utc": "2016-08-07 22:14:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "1685",
+        "deployed_utc": "2016-08-07 22:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2176",
+        "deployed_utc": "2016-08-07 22:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2183",
+        "deployed_utc": "2016-08-07 22:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2279",
+        "deployed_utc": "2016-08-07 22:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2322",
+        "deployed_utc": "2016-08-07 22:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2323",
+        "deployed_utc": "2016-08-07 22:14:00"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5606574",
+        "deployed_utc": "2016-08-07 22:14:00"
+      }
+    ],
+    "OCC-PHR-009": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901239",
+        "deployed_utc": "2016-09-09 23:27:00"
+      }
+    ],
+    "OCC-WAK-013": [
+      {
+        "type": "BMU",
+        "instrument_id": "6631",
+        "deployed_utc": "2025-04-04 00:55:51"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "6632",
+        "deployed_utc": "2025-04-04 00:55:51"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "6633",
+        "deployed_utc": "2025-04-04 00:55:51"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "6634",
+        "deployed_utc": "2025-04-04 00:55:51"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "6635",
+        "deployed_utc": "2025-04-04 00:55:51"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3317",
+        "deployed_utc": "2025-04-04 00:55:51"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3332",
+        "deployed_utc": "2025-04-04 00:55:51"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3341",
+        "deployed_utc": "2025-04-04 00:55:51"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3346",
+        "deployed_utc": "2025-04-04 00:55:51"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3390",
+        "deployed_utc": "2025-04-04 00:55:51"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065902493",
+        "deployed_utc": "2017-04-19 02:53:00"
+      }
+    ],
+    "OCC-WAK-014": [
+      {
+        "type": "STR",
+        "instrument_id": "5605793",
+        "deployed_utc": "2017-04-19 03:18:00"
+      }
+    ],
+    "OCC-WAK-002": [
+      {
+        "type": "BMU",
+        "instrument_id": "7026",
+        "deployed_utc": "2025-04-06 23:04:09"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7027",
+        "deployed_utc": "2025-04-06 23:04:09"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7028",
+        "deployed_utc": "2025-04-06 23:04:09"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7029",
+        "deployed_utc": "2025-04-06 23:04:09"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7030",
+        "deployed_utc": "2025-04-06 23:04:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3318",
+        "deployed_utc": "2025-04-06 23:04:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3326",
+        "deployed_utc": "2025-04-06 23:04:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3330",
+        "deployed_utc": "2025-04-06 23:04:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3347",
+        "deployed_utc": "2025-04-06 23:04:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3389",
+        "deployed_utc": "2025-04-06 23:04:09"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5605774",
+        "deployed_utc": "2017-04-20 01:20:00"
+      }
+    ],
+    "OCC-WAK-003": [
+      {
+        "type": "STR",
+        "instrument_id": "5605763",
+        "deployed_utc": "2017-04-20 03:30:00"
+      }
+    ],
+    "OCC-WAK-004": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902617",
+        "deployed_utc": "2017-04-22 21:32:00"
+      }
+    ],
+    "OCC-WAK-006": [
+      {
+        "type": "STR",
+        "instrument_id": "5605771",
+        "deployed_utc": "2017-04-23 02:51:00"
+      }
+    ],
+    "OCC-GUA-015": [
+      {
+        "type": "BMU",
+        "instrument_id": "7001",
+        "deployed_utc": "2025-05-10 00:21:28"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7002",
+        "deployed_utc": "2025-05-10 00:21:28"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7003",
+        "deployed_utc": "2025-05-10 00:21:28"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7004",
+        "deployed_utc": "2025-05-10 00:21:28"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7005",
+        "deployed_utc": "2025-05-10 00:21:28"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3255",
+        "deployed_utc": "2025-05-10 00:21:28"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3256",
+        "deployed_utc": "2025-05-10 00:21:28"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3257",
+        "deployed_utc": "2025-05-10 00:21:28"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3271",
+        "deployed_utc": "2025-05-10 00:21:28"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3272",
+        "deployed_utc": "2025-05-10 00:21:28"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065902489",
+        "deployed_utc": "2017-05-04 01:57:00"
+      }
+    ],
+    "OCC-SAI-013": [
+      {
+        "type": "STR",
+        "instrument_id": "5607750",
+        "deployed_utc": "2017-05-18 04:14:00"
+      }
+    ],
+    "OCC-SAI-004": [
+      {
+        "type": "STR",
+        "instrument_id": "569065902538",
+        "deployed_utc": "2017-05-20 02:11:00"
+      }
+    ],
+    "OCC-GUG-003": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901361",
+        "deployed_utc": "2017-05-27 23:41:00"
+      }
+    ],
+    "OCC-GUG-001": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901363",
+        "deployed_utc": "2017-05-28 02:31:00"
+      }
+    ],
+    "OCC-AGR-004": [
+      {
+        "type": "CAU",
+        "instrument_id": "2813",
+        "deployed_utc": "2025-06-23 23:47:47"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2844",
+        "deployed_utc": "2025-06-23 23:47:47"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2876",
+        "deployed_utc": "2025-06-23 23:47:47"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3308",
+        "deployed_utc": "2025-06-23 23:47:47"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3309",
+        "deployed_utc": "2025-06-23 23:47:47"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5607722",
+        "deployed_utc": "2017-05-29 00:09:00"
+      }
+    ],
+    "OCC-PAG-009": [
+      {
+        "type": "CAU",
+        "instrument_id": "3247",
+        "deployed_utc": "2025-05-27 00:15:50"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3285",
+        "deployed_utc": "2025-05-27 00:15:50"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3378",
+        "deployed_utc": "2025-05-27 00:15:50"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3391",
+        "deployed_utc": "2025-05-27 00:15:50"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3398",
+        "deployed_utc": "2025-05-27 00:15:50"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5607738",
+        "deployed_utc": "2017-06-03 00:57:00"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "5607747",
+        "deployed_utc": "2017-06-03 00:57:00"
+      }
+    ],
+    "OCC-PAG-010": [
+      {
+        "type": "STR",
+        "instrument_id": "5607725",
+        "deployed_utc": "2017-06-03 02:36:00"
+      }
+    ],
+    "OCC-SAR-001": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901378",
+        "deployed_utc": "2017-06-18 01:44:00"
+      }
+    ],
+    "OCC-SAR-002": [
+      {
+        "type": "STR",
+        "instrument_id": "5604649",
+        "deployed_utc": "2017-06-18 05:09:00"
+      }
+    ],
+    "OCC-MAU-005": [
+      {
+        "type": "CAU",
+        "instrument_id": "3248",
+        "deployed_utc": "2025-05-23 04:32:24"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3324",
+        "deployed_utc": "2025-05-23 04:32:24"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3379",
+        "deployed_utc": "2025-05-23 04:32:24"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3383",
+        "deployed_utc": "2025-05-23 04:32:24"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3397",
+        "deployed_utc": "2025-05-23 04:32:24"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065902442",
+        "deployed_utc": "2017-06-12 01:04:00"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065902566",
+        "deployed_utc": "2017-06-12 01:04:00"
+      }
+    ],
+    "OCC-MAU-006": [
+      {
+        "type": "STR",
+        "instrument_id": "5604626",
+        "deployed_utc": "2017-06-12 01:04:00"
+      }
+    ],
+    "OCC-MAU-010": [
+      {
+        "type": "STR",
+        "instrument_id": "5604637",
+        "deployed_utc": "2017-06-13 04:41:00"
+      }
+    ],
+    "OCC-MAU-008": [
+      {
+        "type": "CAU",
+        "instrument_id": "3243",
+        "deployed_utc": "2025-05-22 00:15:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3252",
+        "deployed_utc": "2025-05-22 00:15:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3269",
+        "deployed_utc": "2025-05-22 00:15:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3270",
+        "deployed_utc": "2025-05-22 00:15:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3277",
+        "deployed_utc": "2025-05-22 00:15:55"
+      },
+      {
+        "type": "STR",
+        "instrument_id": "569065902621",
+        "deployed_utc": "2017-06-14 01:04:00"
+      }
+    ],
+    "OCC-SUP-001": [
+      {
+        "type": "STR",
+        "instrument_id": "569065901357",
+        "deployed_utc": "2017-06-15 02:34:00"
+      }
+    ],
+    "OCC-HAW-004": [
+      {
+        "type": "CAU",
+        "instrument_id": "2175",
+        "deployed_utc": "2016-08-08 22:08:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2187",
+        "deployed_utc": "2016-08-08 22:08:00"
+      }
+    ],
+    "OCC-PHR-004": [
+      {
+        "type": "CAU",
+        "instrument_id": "2209",
+        "deployed_utc": "2016-09-07 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2210",
+        "deployed_utc": "2016-09-07 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2361",
+        "deployed_utc": "2016-09-07 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2362",
+        "deployed_utc": "2016-09-07 00:00:00"
+      }
+    ],
+    "OCC-PHR-007": [
+      {
+        "type": "BMU",
+        "instrument_id": "1601",
+        "deployed_utc": "2016-09-10 21:42:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "1604",
+        "deployed_utc": "2016-09-10 21:42:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "1605",
+        "deployed_utc": "2016-09-10 21:42:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "1607",
+        "deployed_utc": "2016-09-10 21:42:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "1609",
+        "deployed_utc": "2016-09-10 21:42:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2211",
+        "deployed_utc": "2016-09-10 21:42:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2221",
+        "deployed_utc": "2016-09-10 21:42:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2325",
+        "deployed_utc": "2016-09-10 21:42:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2326",
+        "deployed_utc": "2016-09-10 21:42:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2374",
+        "deployed_utc": "2016-09-10 21:42:00"
+      }
+    ],
+    "OCC-FFS-004": [
+      {
+        "type": "CAU",
+        "instrument_id": "1930",
+        "deployed_utc": "2016-09-25 23:57:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "1935",
+        "deployed_utc": "2016-09-25 23:57:00"
+      }
+    ],
+    "OCC-ASC-004": [
+      {
+        "type": "CAU",
+        "instrument_id": "1900",
+        "deployed_utc": "2017-06-05 22:56:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "1903",
+        "deployed_utc": "2017-06-05 22:56:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "1904",
+        "deployed_utc": "2017-06-05 22:56:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2104",
+        "deployed_utc": "2017-06-05 22:56:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2150",
+        "deployed_utc": "2017-06-05 22:56:00"
+      }
+    ],
+    "OCC-HOW-009": [
+      {
+        "type": "CAU",
+        "instrument_id": "2632",
+        "deployed_utc": "2018-06-10 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2634",
+        "deployed_utc": "2018-06-10 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2636",
+        "deployed_utc": "2018-06-10 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2637",
+        "deployed_utc": "2018-06-10 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2638",
+        "deployed_utc": "2018-06-10 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2850",
+        "deployed_utc": "2026-07-21 23:23:24"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3045",
+        "deployed_utc": "2026-07-21 23:23:24"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3166",
+        "deployed_utc": "2026-07-21 23:23:24"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3167",
+        "deployed_utc": "2026-07-21 23:23:24"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3168",
+        "deployed_utc": "2026-07-21 23:23:24"
+      }
+    ],
+    "OCC-SWA-005": [
+      {
+        "type": "CAU",
+        "instrument_id": "2571",
+        "deployed_utc": "2018-06-19 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2600",
+        "deployed_utc": "2018-06-19 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2602",
+        "deployed_utc": "2018-06-19 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2618",
+        "deployed_utc": "2018-06-19 00:00:00"
+      }
+    ],
+    "OCC-SWA-001": [
+      {
+        "type": "CAU",
+        "instrument_id": "2565",
+        "deployed_utc": "2018-06-21 01:01:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2567",
+        "deployed_utc": "2018-06-21 01:01:00"
+      }
+    ],
+    "OCC-TUT-012": [
+      {
+        "type": "CAU",
+        "instrument_id": "2603",
+        "deployed_utc": "2018-06-28 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2604",
+        "deployed_utc": "2018-06-28 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2605",
+        "deployed_utc": "2018-06-28 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2610",
+        "deployed_utc": "2018-06-28 00:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2613",
+        "deployed_utc": "2018-06-28 00:00:00"
+      }
+    ],
+    "OCC-ROS-014": [
+      {
+        "type": "CAU",
+        "instrument_id": "2455",
+        "deployed_utc": "2018-07-15 01:40:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2463",
+        "deployed_utc": "2018-07-15 01:40:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2464",
+        "deployed_utc": "2018-07-15 01:40:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2465",
+        "deployed_utc": "2018-07-15 01:40:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2466",
+        "deployed_utc": "2018-07-15 01:40:00"
+      }
+    ],
+    "OCC-ROS-013": [
+      {
+        "type": "CAU",
+        "instrument_id": "2456",
+        "deployed_utc": "2018-07-14 23:45:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2457",
+        "deployed_utc": "2018-07-14 23:45:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2458",
+        "deployed_utc": "2018-07-14 23:45:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2459",
+        "deployed_utc": "2018-07-14 23:45:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2460",
+        "deployed_utc": "2018-07-14 23:45:00"
+      }
+    ],
+    "OCC-JAR-013": [
+      {
+        "type": "BMU",
+        "instrument_id": "4594",
+        "deployed_utc": "2018-07-28 22:13:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4595",
+        "deployed_utc": "2018-07-28 22:13:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7516",
+        "deployed_utc": "2026-05-02 20:40:20"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7517",
+        "deployed_utc": "2026-05-02 20:40:20"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7518",
+        "deployed_utc": "2026-05-02 20:40:20"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7519",
+        "deployed_utc": "2026-05-02 20:40:20"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7520",
+        "deployed_utc": "2026-05-02 20:40:20"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "-2465",
+        "deployed_utc": "2018-07-28 22:13:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2447",
+        "deployed_utc": "2018-07-28 22:13:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2534",
+        "deployed_utc": "2018-07-28 22:13:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3430",
+        "deployed_utc": "2026-05-02 20:40:20"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3475",
+        "deployed_utc": "2026-05-02 20:40:20"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3479",
+        "deployed_utc": "2026-05-02 20:40:20"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3480",
+        "deployed_utc": "2026-05-02 20:40:20"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3481",
+        "deployed_utc": "2026-05-02 20:40:20"
+      }
+    ],
+    "OCC-JAR-011": [
+      {
+        "type": "CAU",
+        "instrument_id": "-2463",
+        "deployed_utc": "2018-07-30 00:16:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2439",
+        "deployed_utc": "2018-07-30 00:16:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2440",
+        "deployed_utc": "2018-07-30 00:16:00"
+      }
+    ],
+    "OCC-JAR-008": [
+      {
+        "type": "BMU",
+        "instrument_id": "4556",
+        "deployed_utc": "2018-07-31 19:49:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4557",
+        "deployed_utc": "2018-07-31 19:49:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4558",
+        "deployed_utc": "2018-07-31 19:49:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4559",
+        "deployed_utc": "2018-07-31 19:49:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4560",
+        "deployed_utc": "2018-07-31 19:49:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2426",
+        "deployed_utc": "2018-07-31 19:49:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2427",
+        "deployed_utc": "2018-07-31 19:49:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2428",
+        "deployed_utc": "2018-07-31 19:49:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2429",
+        "deployed_utc": "2018-07-31 19:49:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2430",
+        "deployed_utc": "2018-07-31 19:49:00"
+      }
+    ],
+    "OCC-PAL-003": [
+      {
+        "type": "BMU",
+        "instrument_id": "4571",
+        "deployed_utc": "2018-08-05 22:10:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4572",
+        "deployed_utc": "2018-08-05 22:10:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4573",
+        "deployed_utc": "2018-08-05 22:10:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4574",
+        "deployed_utc": "2018-08-05 22:10:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4575",
+        "deployed_utc": "2018-08-05 22:10:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2402",
+        "deployed_utc": "2018-08-05 22:10:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2407",
+        "deployed_utc": "2018-08-05 22:10:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2408",
+        "deployed_utc": "2018-08-05 22:10:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2424",
+        "deployed_utc": "2018-08-05 22:10:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2425",
+        "deployed_utc": "2018-08-05 22:10:00"
+      }
+    ],
+    "OCC-PAL-012": [
+      {
+        "type": "CAU",
+        "instrument_id": "2405",
+        "deployed_utc": "2018-08-06 21:00:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2406",
+        "deployed_utc": "2018-08-06 21:00:00"
+      }
+    ],
+    "OCC-KIN-002": [
+      {
+        "type": "CAU",
+        "instrument_id": "2517",
+        "deployed_utc": "2018-08-09 20:16:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3431",
+        "deployed_utc": "2026-04-27 22:27:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3432",
+        "deployed_utc": "2026-04-27 22:27:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3434",
+        "deployed_utc": "2026-04-27 22:27:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3452",
+        "deployed_utc": "2026-04-27 22:27:39"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3486",
+        "deployed_utc": "2026-04-27 22:27:39"
+      }
+    ],
+    "OCC-KIN-006": [
+      {
+        "type": "CAU",
+        "instrument_id": "2518",
+        "deployed_utc": "2018-08-11 00:13:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2519",
+        "deployed_utc": "2018-08-11 00:13:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2520",
+        "deployed_utc": "2018-08-11 00:13:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2521",
+        "deployed_utc": "2018-08-11 00:13:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2523",
+        "deployed_utc": "2018-08-11 00:13:00"
+      }
+    ],
+    "OCC-MOL-001": [
+      {
+        "type": "CAU",
+        "instrument_id": "-1231",
+        "deployed_utc": "2019-04-29 22:50:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "-1232",
+        "deployed_utc": "2019-04-29 22:50:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "-1233",
+        "deployed_utc": "2019-04-29 22:50:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "-1235",
+        "deployed_utc": "2019-04-29 22:50:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "-1291",
+        "deployed_utc": "2019-04-29 22:50:01"
+      }
+    ],
+    "OCC-HOW-001": [
+      {
+        "type": "CAU",
+        "instrument_id": "3060",
+        "deployed_utc": "2023-03-16 22:41:41"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3061",
+        "deployed_utc": "2023-03-16 22:41:41"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3062",
+        "deployed_utc": "2023-03-16 22:41:41"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3065",
+        "deployed_utc": "2023-03-16 22:41:41"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3466",
+        "deployed_utc": "2026-07-20 20:09:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3501",
+        "deployed_utc": "2026-07-20 20:09:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3502",
+        "deployed_utc": "2026-07-20 20:09:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3506",
+        "deployed_utc": "2026-07-20 20:09:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3507",
+        "deployed_utc": "2026-07-20 20:09:00"
+      }
+    ],
+    "OCC-BAK-011": [
+      {
+        "type": "CAU",
+        "instrument_id": "3071",
+        "deployed_utc": "2023-03-18 00:32:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3072",
+        "deployed_utc": "2023-03-18 00:32:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3073",
+        "deployed_utc": "2023-03-18 00:32:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3074",
+        "deployed_utc": "2023-03-18 00:32:09"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3083",
+        "deployed_utc": "2023-03-18 00:32:09"
+      }
+    ],
+    "OCC-BAK-008": [
+      {
+        "type": "CAU",
+        "instrument_id": "3089",
+        "deployed_utc": "2023-03-19 01:35:32"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3090",
+        "deployed_utc": "2023-03-19 01:35:32"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3447",
+        "deployed_utc": "2026-07-15 22:52:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3449",
+        "deployed_utc": "2026-07-15 22:52:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3459",
+        "deployed_utc": "2026-07-15 22:52:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3469",
+        "deployed_utc": "2026-07-15 22:52:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3470",
+        "deployed_utc": "2026-07-15 22:52:11"
+      }
+    ],
+    "OCC-BAK-003": [
+      {
+        "type": "CAU",
+        "instrument_id": "3067",
+        "deployed_utc": "2023-03-19 22:07:19"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3462",
+        "deployed_utc": "2026-07-17 20:26:49"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3464",
+        "deployed_utc": "2026-07-17 20:26:49"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3465",
+        "deployed_utc": "2026-07-17 20:26:49"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3508",
+        "deployed_utc": "2026-07-17 20:26:49"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3510",
+        "deployed_utc": "2026-07-17 20:26:49"
+      }
+    ],
+    "OCC-WAK-008": [
+      {
+        "type": "BMU",
+        "instrument_id": "6621",
+        "deployed_utc": "2025-04-04 22:14:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "6622",
+        "deployed_utc": "2025-04-04 22:14:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "6623",
+        "deployed_utc": "2025-04-04 22:14:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "6624",
+        "deployed_utc": "2025-04-04 22:14:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "6625",
+        "deployed_utc": "2025-04-04 22:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3344",
+        "deployed_utc": "2025-04-04 22:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3349",
+        "deployed_utc": "2025-04-04 22:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3356",
+        "deployed_utc": "2025-04-04 22:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3381",
+        "deployed_utc": "2025-04-04 22:14:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3385",
+        "deployed_utc": "2025-04-04 22:14:00"
+      }
+    ],
+    "OCC-WAK-005": [
+      {
+        "type": "BMU",
+        "instrument_id": "7021",
+        "deployed_utc": "2025-04-07 23:48:50"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7022",
+        "deployed_utc": "2025-04-07 23:48:50"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7023",
+        "deployed_utc": "2025-04-07 23:48:50"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7024",
+        "deployed_utc": "2025-04-07 23:48:50"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7025",
+        "deployed_utc": "2025-04-07 23:48:50"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3316",
+        "deployed_utc": "2025-04-07 23:48:50"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3348",
+        "deployed_utc": "2025-04-07 23:48:50"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3376",
+        "deployed_utc": "2025-04-07 23:48:50"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3388",
+        "deployed_utc": "2025-04-07 23:48:50"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3396",
+        "deployed_utc": "2025-04-07 23:48:50"
+      }
+    ],
+    "OCC-GUA-009": [
+      {
+        "type": "BMU",
+        "instrument_id": "7006",
+        "deployed_utc": "2025-05-12 01:02:51"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7007",
+        "deployed_utc": "2025-05-12 01:02:51"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7008",
+        "deployed_utc": "2025-05-12 01:02:51"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7009",
+        "deployed_utc": "2025-05-12 01:02:51"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7010",
+        "deployed_utc": "2025-05-12 01:02:51"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "1",
+        "deployed_utc": "2025-05-12 01:02:51"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3273",
+        "deployed_utc": "2025-05-12 01:02:51"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3276",
+        "deployed_utc": "2025-05-12 01:02:51"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3296",
+        "deployed_utc": "2025-05-12 01:02:51"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3297",
+        "deployed_utc": "2025-05-12 01:02:51"
+      }
+    ],
+    "OCC-SAI-012": [
+      {
+        "type": "BMU",
+        "instrument_id": "7381",
+        "deployed_utc": "2025-05-14 00:48:08"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7382",
+        "deployed_utc": "2025-05-14 00:48:08"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7383",
+        "deployed_utc": "2025-05-14 00:48:08"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7384",
+        "deployed_utc": "2025-05-14 00:48:08"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7385",
+        "deployed_utc": "2025-05-14 00:48:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3242",
+        "deployed_utc": "2025-05-14 00:48:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3253",
+        "deployed_utc": "2025-05-14 00:48:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3261",
+        "deployed_utc": "2025-05-14 00:48:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3295",
+        "deployed_utc": "2025-05-14 00:48:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3299",
+        "deployed_utc": "2025-05-14 00:48:08"
+      }
+    ],
+    "OCC-SAI-009": [
+      {
+        "type": "BMU",
+        "instrument_id": "6626",
+        "deployed_utc": "2025-05-15 01:45:55"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "6627",
+        "deployed_utc": "2025-05-15 01:45:55"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "6628",
+        "deployed_utc": "2025-05-15 01:45:55"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "6629",
+        "deployed_utc": "2025-05-15 01:45:55"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "6630",
+        "deployed_utc": "2025-05-15 01:45:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3241",
+        "deployed_utc": "2025-05-15 01:45:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3254",
+        "deployed_utc": "2025-05-15 01:45:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3288",
+        "deployed_utc": "2025-05-15 01:45:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3289",
+        "deployed_utc": "2025-05-15 01:45:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3302",
+        "deployed_utc": "2025-05-15 01:45:55"
+      }
+    ],
+    "OCC-PAG-006": [
+      {
+        "type": "CAU",
+        "instrument_id": "2209",
+        "deployed_utc": "2025-05-19 01:36:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3258",
+        "deployed_utc": "2025-05-19 01:36:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3259",
+        "deployed_utc": "2025-05-19 01:36:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3265",
+        "deployed_utc": "2025-05-19 01:36:11"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3267",
+        "deployed_utc": "2025-05-19 01:36:11"
+      }
+    ],
+    "OCC-MAU-002": [
+      {
+        "type": "CAU",
+        "instrument_id": "3281",
+        "deployed_utc": "2025-05-24 01:17:25"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3286",
+        "deployed_utc": "2025-05-24 01:17:25"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3291",
+        "deployed_utc": "2025-05-24 01:17:25"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3327",
+        "deployed_utc": "2025-05-24 01:17:25"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3375",
+        "deployed_utc": "2025-05-24 01:17:25"
+      }
+    ],
+    "OCC-SAI-016": [
+      {
+        "type": "CAU",
+        "instrument_id": "3262",
+        "deployed_utc": "2025-05-28 04:57:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3320",
+        "deployed_utc": "2025-05-28 04:57:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3342",
+        "deployed_utc": "2025-05-28 04:57:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3352",
+        "deployed_utc": "2025-05-28 04:57:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3387",
+        "deployed_utc": "2025-05-28 04:57:00"
+      }
+    ],
+    "OCC-SAI-005": [
+      {
+        "type": "CAU",
+        "instrument_id": "3251",
+        "deployed_utc": "2025-05-29 01:15:43"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3280",
+        "deployed_utc": "2025-05-29 01:15:43"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3282",
+        "deployed_utc": "2025-05-29 01:15:43"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3293",
+        "deployed_utc": "2025-05-29 01:15:43"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3392",
+        "deployed_utc": "2025-05-29 01:15:43"
+      }
+    ],
+    "OCC-TIN-005": [
+      {
+        "type": "CAU",
+        "instrument_id": "3322",
+        "deployed_utc": "2025-06-12 23:46:28"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3331",
+        "deployed_utc": "2025-06-12 23:46:28"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3334",
+        "deployed_utc": "2025-06-12 23:46:28"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3340",
+        "deployed_utc": "2025-06-12 23:46:28"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3386",
+        "deployed_utc": "2025-06-12 23:46:28"
+      }
+    ],
+    "OCC-TIN-004": [
+      {
+        "type": "CAU",
+        "instrument_id": "3328",
+        "deployed_utc": "2025-06-13 04:11:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3333",
+        "deployed_utc": "2025-06-13 04:11:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3336",
+        "deployed_utc": "2025-06-13 04:11:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3337",
+        "deployed_utc": "2025-06-13 04:11:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3382",
+        "deployed_utc": "2025-06-13 04:11:00"
+      }
+    ],
+    "OCC-TIN-002": [
+      {
+        "type": "CAU",
+        "instrument_id": "3338",
+        "deployed_utc": "2025-06-14 02:54:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3357",
+        "deployed_utc": "2025-06-14 02:54:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3380",
+        "deployed_utc": "2025-06-14 02:54:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3384",
+        "deployed_utc": "2025-06-14 02:54:30"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3393",
+        "deployed_utc": "2025-06-14 02:54:30"
+      }
+    ],
+    "OCC-ROT-003": [
+      {
+        "type": "CAU",
+        "instrument_id": "3335",
+        "deployed_utc": "2025-06-15 02:09:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3345",
+        "deployed_utc": "2025-06-15 02:09:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3350",
+        "deployed_utc": "2025-06-15 02:09:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3353",
+        "deployed_utc": "2025-06-15 02:09:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3355",
+        "deployed_utc": "2025-06-15 02:09:00"
+      }
+    ],
+    "OCC-GUA-002": [
+      {
+        "type": "CAU",
+        "instrument_id": "3279",
+        "deployed_utc": "2025-06-16 01:08:17"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3339",
+        "deployed_utc": "2025-06-16 01:08:17"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3377",
+        "deployed_utc": "2025-06-16 01:08:17"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3394",
+        "deployed_utc": "2025-06-16 01:08:17"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3399",
+        "deployed_utc": "2025-06-16 01:08:17"
+      }
+    ],
+    "OCC-GUA-005": [
+      {
+        "type": "CAU",
+        "instrument_id": "3278",
+        "deployed_utc": "2025-06-16 23:59:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3290",
+        "deployed_utc": "2025-06-16 23:59:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3294",
+        "deployed_utc": "2025-06-16 23:59:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3321",
+        "deployed_utc": "2025-06-16 23:59:00"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3343",
+        "deployed_utc": "2025-06-16 23:59:00"
+      }
+    ],
+    "OCC-AGR-001": [
+      {
+        "type": "CAU",
+        "instrument_id": "3245",
+        "deployed_utc": "2025-06-22 03:17:36"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3275",
+        "deployed_utc": "2025-06-22 03:17:36"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3283",
+        "deployed_utc": "2025-06-22 03:17:36"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3284",
+        "deployed_utc": "2025-06-22 03:17:36"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3329",
+        "deployed_utc": "2025-06-22 03:17:36"
+      }
+    ],
+    "OCC-TIN-001": [
+      {
+        "type": "CAU",
+        "instrument_id": "2650",
+        "deployed_utc": "2025-06-26 23:42:45"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2799",
+        "deployed_utc": "2025-06-26 23:42:45"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2870",
+        "deployed_utc": "2025-06-26 23:42:45"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3161",
+        "deployed_utc": "2025-06-26 23:42:45"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3163",
+        "deployed_utc": "2025-06-26 23:42:45"
+      }
+    ],
+    "OCC-PAL-017": [
+      {
+        "type": "BMU",
+        "instrument_id": "4561",
+        "deployed_utc": "2018-08-02 20:50:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4562",
+        "deployed_utc": "2018-08-02 20:50:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "4564",
+        "deployed_utc": "2018-08-02 20:50:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7501",
+        "deployed_utc": "2026-04-20 21:19:33"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7502",
+        "deployed_utc": "2026-04-20 21:19:33"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7591",
+        "deployed_utc": "2026-04-20 21:19:33"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7592",
+        "deployed_utc": "2026-04-20 21:19:33"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7593",
+        "deployed_utc": "2026-04-20 21:19:33"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3482",
+        "deployed_utc": "2026-04-20 21:19:33"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3485",
+        "deployed_utc": "2026-04-20 21:19:33"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3488",
+        "deployed_utc": "2026-04-20 21:19:33"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3492",
+        "deployed_utc": "2026-04-20 21:19:33"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3495",
+        "deployed_utc": "2026-04-20 21:19:33"
+      }
+    ],
+    "OCC-PAL-008": [
+      {
+        "type": "BMU",
+        "instrument_id": "4568",
+        "deployed_utc": "2018-08-05 01:08:00"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7503",
+        "deployed_utc": "2026-04-23 20:00:48"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7504",
+        "deployed_utc": "2026-04-23 20:00:48"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7505",
+        "deployed_utc": "2026-04-23 20:00:48"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7506",
+        "deployed_utc": "2026-04-23 20:00:48"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7507",
+        "deployed_utc": "2026-04-23 20:00:48"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3453",
+        "deployed_utc": "2026-04-23 20:00:48"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3491",
+        "deployed_utc": "2026-04-23 20:00:48"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3493",
+        "deployed_utc": "2026-04-23 20:00:48"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3494",
+        "deployed_utc": "2026-04-23 20:00:48"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3496",
+        "deployed_utc": "2026-04-23 20:00:48"
+      }
+    ],
+    "OCC-KIN-005": [
+      {
+        "type": "CAU",
+        "instrument_id": "3433",
+        "deployed_utc": "2026-04-26 22:39:40"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3483",
+        "deployed_utc": "2026-04-26 22:39:40"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3484",
+        "deployed_utc": "2026-04-26 22:39:40"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3490",
+        "deployed_utc": "2026-04-26 22:39:40"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3498",
+        "deployed_utc": "2026-04-26 22:39:40"
+      }
+    ],
+    "OCC-TUT-017": [
+      {
+        "type": "BMU",
+        "instrument_id": "7524",
+        "deployed_utc": "2026-05-22 21:53:08"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7525",
+        "deployed_utc": "2026-05-22 21:53:08"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7526",
+        "deployed_utc": "2026-05-22 21:53:08"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7527",
+        "deployed_utc": "2026-05-22 21:53:08"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7528",
+        "deployed_utc": "2026-05-22 21:53:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3425",
+        "deployed_utc": "2026-05-22 21:53:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3435",
+        "deployed_utc": "2026-05-22 21:53:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3487",
+        "deployed_utc": "2026-05-22 21:53:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3489",
+        "deployed_utc": "2026-05-22 21:53:08"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3499",
+        "deployed_utc": "2026-05-22 21:53:08"
+      }
+    ],
+    "OCC-TAU-011": [
+      {
+        "type": "BMU",
+        "instrument_id": "7576",
+        "deployed_utc": "2026-05-27 20:58:21"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7577",
+        "deployed_utc": "2026-05-27 20:58:21"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7578",
+        "deployed_utc": "2026-05-27 20:58:21"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7579",
+        "deployed_utc": "2026-05-27 20:58:21"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7580",
+        "deployed_utc": "2026-05-27 20:58:21"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3438",
+        "deployed_utc": "2026-05-27 20:58:21"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3441",
+        "deployed_utc": "2026-05-27 20:58:21"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3443",
+        "deployed_utc": "2026-05-27 20:58:21"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3478",
+        "deployed_utc": "2026-05-27 20:58:21"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3497",
+        "deployed_utc": "2026-05-27 20:58:21"
+      }
+    ],
+    "OCC-TAU-005": [
+      {
+        "type": "CAU",
+        "instrument_id": "2798",
+        "deployed_utc": "2026-05-28 22:23:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3171",
+        "deployed_utc": "2026-05-28 22:23:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3178",
+        "deployed_utc": "2026-05-28 22:23:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3181",
+        "deployed_utc": "2026-05-28 22:23:55"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3183",
+        "deployed_utc": "2026-05-28 22:23:55"
+      }
+    ],
+    "OCC-ROS-002": [
+      {
+        "type": "CAU",
+        "instrument_id": "2845",
+        "deployed_utc": "2026-05-29 21:16:36"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3165",
+        "deployed_utc": "2026-05-29 21:16:36"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3174",
+        "deployed_utc": "2026-05-29 21:16:36"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3176",
+        "deployed_utc": "2026-05-29 21:16:36"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3310",
+        "deployed_utc": "2026-05-29 21:16:36"
+      }
+    ],
+    "OCC-TUT-002": [
+      {
+        "type": "BMU",
+        "instrument_id": "7508",
+        "deployed_utc": "2026-06-03 00:42:17"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7509",
+        "deployed_utc": "2026-06-03 00:42:17"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7521",
+        "deployed_utc": "2026-06-03 00:42:17"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7522",
+        "deployed_utc": "2026-06-03 00:42:17"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7523",
+        "deployed_utc": "2026-06-03 00:42:17"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2851",
+        "deployed_utc": "2026-06-03 00:42:17"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3303",
+        "deployed_utc": "2026-06-03 00:42:17"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3442",
+        "deployed_utc": "2026-06-03 00:42:17"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3444",
+        "deployed_utc": "2026-06-03 00:42:17"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3454",
+        "deployed_utc": "2026-06-03 00:42:17"
+      }
+    ],
+    "OCC-TUT-007": [
+      {
+        "type": "BMU",
+        "instrument_id": "7439",
+        "deployed_utc": "2023-06-30 22:48:20"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7511",
+        "deployed_utc": "2026-06-04 23:26:23"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7512",
+        "deployed_utc": "2026-06-04 23:26:23"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7513",
+        "deployed_utc": "2026-06-04 23:26:23"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7514",
+        "deployed_utc": "2026-06-04 23:26:23"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7515",
+        "deployed_utc": "2026-06-04 23:26:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3048",
+        "deployed_utc": "2026-06-04 23:26:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3172",
+        "deployed_utc": "2026-06-04 23:26:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3180",
+        "deployed_utc": "2026-06-04 23:26:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3311",
+        "deployed_utc": "2026-06-04 23:26:23"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3314",
+        "deployed_utc": "2026-06-04 23:26:23"
+      }
+    ],
+    "OCC-OFU-002": [
+      {
+        "type": "BMU",
+        "instrument_id": "7586",
+        "deployed_utc": "2026-06-06 21:35:46"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7587",
+        "deployed_utc": "2026-06-06 21:35:46"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7588",
+        "deployed_utc": "2026-06-06 21:35:46"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7589",
+        "deployed_utc": "2026-06-06 21:35:46"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7590",
+        "deployed_utc": "2026-06-06 21:35:46"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3175",
+        "deployed_utc": "2026-06-06 21:35:46"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3177",
+        "deployed_utc": "2026-06-06 21:35:46"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3304",
+        "deployed_utc": "2026-06-06 21:35:46"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3305",
+        "deployed_utc": "2026-06-06 21:35:46"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3312",
+        "deployed_utc": "2026-06-06 21:35:46"
+      }
+    ],
+    "OCC-ROS-010": [
+      {
+        "type": "BMU",
+        "instrument_id": "7581",
+        "deployed_utc": "2026-06-07 22:25:26"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7582",
+        "deployed_utc": "2026-06-07 22:25:26"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7583",
+        "deployed_utc": "2026-06-07 22:25:26"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7584",
+        "deployed_utc": "2026-06-07 22:25:26"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7585",
+        "deployed_utc": "2026-06-07 22:25:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2841",
+        "deployed_utc": "2026-06-07 22:25:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2852",
+        "deployed_utc": "2026-06-07 22:25:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3448",
+        "deployed_utc": "2026-06-07 22:25:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3456",
+        "deployed_utc": "2026-06-07 22:25:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3457",
+        "deployed_utc": "2026-06-07 22:25:26"
+      }
+    ],
+    "OCC-OFU-009": [
+      {
+        "type": "BMU",
+        "instrument_id": "7546",
+        "deployed_utc": "2026-06-09 00:08:26"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7547",
+        "deployed_utc": "2026-06-09 00:08:26"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7548",
+        "deployed_utc": "2026-06-09 00:08:26"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7549",
+        "deployed_utc": "2026-06-09 00:08:26"
+      },
+      {
+        "type": "BMU",
+        "instrument_id": "7550",
+        "deployed_utc": "2026-06-09 00:08:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "2654",
+        "deployed_utc": "2026-06-09 00:08:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3173",
+        "deployed_utc": "2026-06-09 00:08:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3179",
+        "deployed_utc": "2026-06-09 00:08:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3460",
+        "deployed_utc": "2026-06-09 00:08:26"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3461",
+        "deployed_utc": "2026-06-09 00:08:26"
+      }
+    ],
+    "OCC-SWA-003": [
+      {
+        "type": "CAU",
+        "instrument_id": "3468",
+        "deployed_utc": "2026-07-09 20:44:45"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3471",
+        "deployed_utc": "2026-07-09 20:44:45"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3472",
+        "deployed_utc": "2026-07-09 20:44:45"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3509",
+        "deployed_utc": "2026-07-09 20:44:45"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3511",
+        "deployed_utc": "2026-07-09 20:44:45"
+      }
+    ],
+    "OCC-SWA-007": [
+      {
+        "type": "CAU",
+        "instrument_id": "3169",
+        "deployed_utc": "2026-07-10 22:31:38"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3467",
+        "deployed_utc": "2026-07-10 22:31:38"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3473",
+        "deployed_utc": "2026-07-10 22:31:38"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3474",
+        "deployed_utc": "2026-07-10 22:31:38"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3505",
+        "deployed_utc": "2026-07-10 22:31:38"
+      }
+    ],
+    "OCC-HOW-005": [
+      {
+        "type": "CAU",
+        "instrument_id": "3458",
+        "deployed_utc": "2026-07-19 21:11:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3463",
+        "deployed_utc": "2026-07-19 21:11:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3500",
+        "deployed_utc": "2026-07-19 21:11:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3503",
+        "deployed_utc": "2026-07-19 21:11:01"
+      },
+      {
+        "type": "CAU",
+        "instrument_id": "3504",
+        "deployed_utc": "2026-07-19 21:11:01"
+      }
+    ]
+  }
+}

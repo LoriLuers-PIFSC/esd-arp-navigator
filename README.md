@@ -15,9 +15,10 @@ The tool provides an interactive map interface to browse PIFSC ESD ARP datasets.
   * CTD casts & water chemistry (H2O)
   * Diel suites & Carbonate Budget (CB)
   * Benthic photoquads & SfM photogrammetry (links out to the Optics Data Viewer)
+  * **Explore Site:** CAU period averages and depth-aware CTD and water chemistry observations.
 * **Land-Based Sources of Pollution (LBSP):** monitoring sites across watersheds in American Samoa.
 * **Fish nSPC, Diel Suite, and Carbonate Budget:** survey or deployment records, with regional archive links.
-* **Subsurface Water Temperature:** instrument deployment locations and valid-data periods, with regional STR archive links.
+* **Subsurface Water Temperature (STR):** STR deployment locations and valid-data periods, with regional STR archive links.
 * **Targeted Projects (in progress / modular):**
   * Special CRCP initiatives (ARMS cryptic diversity, bleaching surveys, marine debris)
 
@@ -59,6 +60,44 @@ if a `YEAR` column is added to its source CSV, rerun `scripts/etl_occ_sites.py`
 (requires `pandas`) and publish the resulting GeoJSON. Sites without a year
 remain visible under All Years but are excluded when a specific year is selected.
 
+### Update current OCC deployments
+
+After updating `source/V_OCC_CURRENT_DEPLOYMENTS.csv`, run:
+
+```powershell
+python scripts\etl_occ_deployments.py
+```
+
+The script writes `data/occ_deployments.json` for the OCC Station Details
+panel. It reports and omits records without an associated OCC site ID; missing
+deployment dates are shown as not recorded. The export is a snapshot, not live
+deployment status. Publish the updated JSON with the site.
+
+### Update OCC site observations
+
+After updating `source/v_ncei_occ_cau.csv`, `source/v_ncei_occ_ctd_2013-2019.csv`,
+`source/V_NCEI_OCC_CTD_FIXED.csv`, or `source/v_ncei_occ_ocads_h2o.csv`, run:
+
+```powershell
+python scripts\etl_occ_site_observations.py
+```
+
+This writes `data/occ_site_observations.json` for the OCC station drawer and
+Explore Site page. Records without an OCC site ID and exact duplicate linked
+water-chemistry rows are reported and omitted; no site is inferred from
+coordinates. Publish the generated JSON with the website. The current CTD
+exports contain 2013–2019 and 2022 observations.
+
+CAU rates are grouped by their actual deployment–recovery dates. Within each
+period, selected measurements for a unit are averaged first, then units are
+equally weighted. Standard QC includes flags 0, 2 and 5; strict QC includes
+only 0. Counts distinguish units from source records, and individual records
+and flags remain visible on Explore Site. CTD and water chemistry charts show
+individual measurements by UTC date and recorded depth, not annual averages.
+Water-chemistry source flags are displayed without filtering values; calculated
+carbonate measurements display associated DIC and alkalinity flags, not a
+separate quality assessment of the calculated value.
+
 ### Update fish, diel suite, or carbonate budget records
 
 After updating the corresponding CSV in `source`, run
@@ -84,8 +123,9 @@ After updating `source/V_OCC_STR_FIELDDATA_20261229.csv`, run:
 python scripts\etl_str_sites.py
 ```
 
-The converter includes all instrument types and omits repeated rows with the
-same instrument summary ID. It reads the location and date columns before the
+The converter includes only `STR` instrument records; `SST-STR`, `SBE37`, and
+`STPR` are excluded. It omits repeated rows with the same instrument summary
+ID and reads the location and date columns before the
 free-text notes, which are excluded from the map. The year filter includes the
 deployment year and every year covered by the valid-data period; records with
 no dates remain visible under All Years. An STR archive is a regional match,

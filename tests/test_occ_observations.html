@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>OCC observations test</title></head>
+<body>
+  <p id="result">Running...</p>
+  <script src="../js/occ-observations.js"></script>
+  <script>
+    const records = [
+      { start: '2010-01-01', end: '2013-01-01', unit: 'A', rate: 0.015, flag: 0 },
+      { start: '2010-01-01', end: '2013-01-01', unit: 'A', rate: 0.013, flag: 5 },
+      { start: '2010-01-01', end: '2013-01-01', unit: 'B', rate: 0.020, flag: 0 },
+      { start: '2010-01-01', end: '2013-01-01', unit: 'C', rate: 0.100, flag: 7 },
+      { start: '2014-01-01', end: '2015-01-01', unit: 'D', rate: 0.040, flag: 2 },
+      { start: '2016-01-01', end: '2017-01-01', unit: 'E', rate: 0.100, flag: 3 }
+    ];
+    function check(condition, message) {
+      if (!condition) throw new Error(message);
+    }
+    try {
+      const standard = OccObservations.summarizeCau(records, [0, 2, 5]);
+      check(standard.length === 3, 'Periods must remain separate');
+      check(Math.abs(standard[0].mean - 0.017) < 1e-10, 'Units must be equally weighted');
+      check(standard[0].unitCount === 2 && standard[0].includedRecords === 3, 'Count units and records separately');
+      check(standard[0].flags[0] === 2 && standard[0].flags[5] === 1, 'Count included flags');
+      check(Math.abs(standard[0].units[0].mean - 0.014) < 1e-10, 'Average repeated unit rates');
+      check(standard[1].mean === 0.04 && standard[1].unitCount === 1, 'Standard QC must include flag 2');
+      check(standard[2].mean === null && standard[2].unitCount === 0, 'Show periods with no passing records');
+      const strict = OccObservations.summarizeCau(records, [0]);
+      check(Math.abs(strict[0].mean - 0.0175) < 1e-10, 'Strict QC must include flag 0 only');
+      check(strict[1].mean === null, 'Strict QC must exclude flag 2');
+      document.getElementById('result').textContent = 'PASS';
+    } catch (error) {
+      document.getElementById('result').textContent = `FAIL: ${error.message}`;
+      throw error;
+    }
+  </script>
+</body>
+</html>
