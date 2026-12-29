@@ -58,6 +58,14 @@
       "accession_project_titles": ["OCC - Diel Suite"]
     },
     {
+      "id": "subsurface_temperature",
+      "title": "Subsurface Water Temperature",
+      "short_name": "Subsurface Temperature",
+      "description": "Subsurface temperature instrument deployments and valid-data periods, including all instrument types in the source.",
+      "site_data_url": "data/str_sites.geojson",
+      "accession_project_titles": ["OCC - STR"]
+    },
+    {
       "id": "carbonate_budget",
       "title": "Carbonate Budget Surveys",
       "short_name": "Carbonate Budget",

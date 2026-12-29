@@ -248,7 +248,7 @@
   <header>
     <a href="#" class="brand">
       <div class="brand-icon"><i data-lucide="compass" style="color: white; width: 20px; height: 20px;"></i></div>
-      <div class="brand-title">esd-arp-navigator <span class="brand-badge">ESD / ARP</span></div>
+      <div class="brand-title">PIFSC ESD ARP Navigator<span class="brand-badge"> view and access ARP data </span></div>
     </a>
     <div class="header-controls">
       <select id="project-select" class="project-selector" disabled>
@@ -256,6 +256,7 @@
         <option value="crcp_lbsp">LBSP: Land-Based Sources of Pollution</option>
         <option value="fish_nspc">Fish Surveys (nSPC)</option>
         <option value="diel_suite">Diel Suite Deployments</option>
+        <option value="subsurface_temperature">Subsurface Water Temperature</option>
         <option value="carbonate_budget">Carbonate Budget Surveys</option>
         <option value="crcp_special" disabled>Special CRCP & Priority Initiatives (coming soon)</option>
       </select>
@@ -295,7 +296,7 @@
         </div>
 
         <div class="filter-group">
-          <label for="year-select">Site Year</label>
+          <label id="year-label" for="year-select">Site Year</label>
           <select id="year-select" class="search-input" disabled>
             <option value="">All Years</option>
           </select>
@@ -390,6 +391,8 @@
             <tr id="meta-depth-row" style="border-bottom: 1px solid var(--slate-200);"><td style="padding: 8px 0; color: var(--slate-600);">Depth (meters)</td><td id="meta-depth" style="font-weight: 600; text-align: right;">--</td></tr>
             <tr data-lbsp-only hidden><td style="padding: 8px 0; color: var(--slate-600);">Watershed</td><td id="meta-watershed" style="font-weight: 600; text-align: right;">--</td></tr>
             <tr id="meta-year-row" hidden><td style="padding: 8px 0; color: var(--slate-600);">Year</td><td id="meta-year" style="font-weight: 600; text-align: right;">--</td></tr>
+            <tr id="meta-deployment-row" hidden><td style="padding: 8px 0; color: var(--slate-600);">Deployment date</td><td id="meta-deployment" style="font-weight: 600; text-align: right;">--</td></tr>
+            <tr id="meta-instrument-type-row" hidden><td style="padding: 8px 0; color: var(--slate-600);">Instrument type</td><td id="meta-instrument-type" style="font-weight: 600; text-align: right;">--</td></tr>
             <tr data-lbsp-only hidden><td style="padding: 8px 0; color: var(--slate-600);">Mission</td><td id="meta-mission" style="font-weight: 600; text-align: right;">--</td></tr>
             <tr id="meta-date-row" hidden><td style="padding: 8px 0; color: var(--slate-600);">Date / Valid period</td><td id="meta-date" style="font-weight: 600; text-align: right;">--</td></tr>
             <tr id="meta-cruise-row" hidden><td style="padding: 8px 0; color: var(--slate-600);">Cruise</td><td id="meta-cruise" style="font-weight: 600; text-align: right;">--</td></tr>
@@ -588,6 +591,8 @@
           details = `Watershed: ${props.watershed}<br/>Year: ${props.year}`;
         } else if (currentProject.id === 'ncrmp_occ') {
           details = `Island: ${props.island}<br/>Region: ${props.region}<br/>Depth: ${props.depth_m !== null ? props.depth_m + ' m' : 'N/A'}`;
+        } else if (currentProject.id === 'subsurface_temperature') {
+          details = `Island: ${props.island}<br/>Region: ${props.region}<br/>Deployment: ${props.deployment_date || 'Unknown'}`;
         } else {
           details = `Island: ${props.island}<br/>Region: ${props.region}<br/>Year: ${props.year}`;
         }
@@ -608,8 +613,9 @@
         select.replaceChildren();
         overlappingFeatures.forEach((feature, index) => {
           const props = feature.properties;
-          const date = props.date_ || props.localdate || props.validdatastart || props.year || '';
-          select.add(new Option(`${props.site_id}${date ? ' - ' + date : ''}`, String(index)));
+          const date = props.date_ || props.localdate || props.validdatastart || props.deployment_date || props.valid_data_start || props.year || '';
+          const record = currentProject.id === 'subsurface_temperature' ? ` (${props.instrument_type}, record ${props.record_id})` : '';
+          select.add(new Option(`${props.site_id}${date ? ' - ' + date : ''}${record}`, String(index)));
         });
         document.getElementById('overlap-records').hidden = overlappingFeatures.length < 2;
         openDrawer(overlappingFeatures[0].properties, overlappingFeatures[0].geometry.coordinates);
@@ -623,15 +629,17 @@
 
     function populateYears() {
       const select = document.getElementById('year-select');
+      const isTemperature = currentProject.id === 'subsurface_temperature';
       const years = [...new Set(currentGeoJSON.features
-        .map(feature => feature.properties.year)
+        .flatMap(feature => isTemperature ? feature.properties.years : [feature.properties.year])
         .filter(Number.isInteger))].sort((a, b) => a - b);
       select.replaceChildren(new Option('All Years', ''));
       years.forEach(year => select.add(new Option(String(year), String(year))));
       selectedYear = null;
       select.disabled = years.length === 0;
+      document.getElementById('year-label').textContent = isTemperature ? 'Deployment / Data Year' : 'Site Year';
       document.getElementById('year-help').textContent = years.length
-        ? 'Filters site records by year; archives are listed by region.'
+        ? (isTemperature ? 'Includes the deployment year and every year in the valid-data period; archives are listed by region.' : 'Filters site records by year; archives are listed by region.')
         : 'No site years available for this project.';
     }
 
@@ -648,7 +656,9 @@
         }
       }
       if (selectedYear !== null) {
-        filters.push(['==', ['get', 'year'], selectedYear]);
+        filters.push(currentProject.id === 'subsurface_temperature'
+          ? ['in', selectedYear, ['get', 'years']]
+          : ['==', ['get', 'year'], selectedYear]);
       }
 
       const q = searchQuery.trim().toLowerCase();
@@ -663,11 +673,12 @@
       const filteredCount = currentGeoJSON.features.filter(f => {
         const props = f.properties;
         const regionMatches = selectedRegion === 'ALL' || props.region === selectedRegion || (selectedRegion === 'PRIAs' && props.region === 'PRIA');
-        const yearMatches = selectedYear === null || props.year === selectedYear;
+        const yearMatches = selectedYear === null || (currentProject.id === 'subsurface_temperature'
+          ? props.years.includes(selectedYear) : props.year === selectedYear);
         const searchMatches = !q || props.site_id.toLowerCase().includes(q) || props[locationField].toLowerCase().includes(q);
         return regionMatches && yearMatches && searchMatches;
       }).length;
-      const countLabel = ['fish_nspc', 'diel_suite', 'carbonate_budget'].includes(currentProject.id) ? 'Records' : 'Sites';
+      const countLabel = ['fish_nspc', 'diel_suite', 'carbonate_budget', 'subsurface_temperature'].includes(currentProject.id) ? 'Records' : 'Sites';
       document.getElementById('station-count-badge').textContent = `${filteredCount} ${countLabel}`;
       map.setFilter('occ-sites-circle', filters.length > 1 ? filters : null);
     }
@@ -718,6 +729,7 @@
       const isLBSP = currentProject.id === 'crcp_lbsp';
       const isOCC = currentProject.id === 'ncrmp_occ';
       const isDiel = currentProject.id === 'diel_suite';
+      const isTemperature = currentProject.id === 'subsurface_temperature';
       const depth = isDiel ? props.site_depth_m : props.depth_m;
       const hasDepth = depth !== null && depth !== undefined && depth !== '';
       document.getElementById('drawer-site-id').textContent = props.site_id;
@@ -738,10 +750,15 @@
       document.getElementById('meta-watershed').textContent = props.watershed || '';
       document.getElementById('meta-year-row').hidden = !Number.isInteger(props.year);
       document.getElementById('meta-year').textContent = props.year || '';
+      document.getElementById('meta-deployment-row').hidden = !isTemperature || !props.deployment_date;
+      document.getElementById('meta-deployment').textContent = isTemperature ? (props.deployment_date || '') : '';
+      document.getElementById('meta-instrument-type-row').hidden = !isTemperature;
+      document.getElementById('meta-instrument-type').textContent = isTemperature ? (props.instrument_type || 'Not recorded') : '';
       document.getElementById('meta-mission').textContent = props.mission_id || '';
       document.getElementById('meta-depth-row').hidden = isLBSP || (!isOCC && !hasDepth);
       document.getElementById('meta-depth').textContent = hasDepth ? `${depth} meters` : 'Not recorded';
-      const date = isDiel ? [props.validdatastart, props.validdataend].filter(Boolean).join(' to ') : (props.date_ || props.localdate || '');
+      const date = isTemperature ? [props.valid_data_start, props.valid_data_end].filter(Boolean).join(' to ')
+        : isDiel ? [props.validdatastart, props.validdataend].filter(Boolean).join(' to ') : (props.date_ || props.localdate || '');
       document.getElementById('meta-date-row').hidden = !date;
       document.getElementById('meta-date').textContent = date;
       document.getElementById('meta-cruise-row').hidden = !props.cruise_id;

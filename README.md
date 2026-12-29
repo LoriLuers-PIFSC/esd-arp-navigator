@@ -17,6 +17,7 @@ The tool provides an interactive map interface to browse PIFSC ESD ARP datasets.
   * Benthic photoquads & SfM photogrammetry (links out to the Optics Data Viewer)
 * **Land-Based Sources of Pollution (LBSP):** monitoring sites across watersheds in American Samoa.
 * **Fish nSPC, Diel Suite, and Carbonate Budget:** survey or deployment records, with regional archive links.
+* **Subsurface Water Temperature:** instrument deployment locations and valid-data periods, with regional STR archive links.
 * **Targeted Projects (in progress / modular):**
   * Special CRCP initiatives (ARMS cryptic diversity, bleaching surveys, marine debris)
 
@@ -74,6 +75,22 @@ both coordinates are reported and omitted from the map. Regional archive
 matches do not establish that an archive contains the selected record.
 When points overlap, select a record from the list in the site details.
 Commit updated source and GeoJSON files to publish them.
+
+### Update subsurface water temperature records
+
+After updating `source/V_OCC_STR_FIELDDATA_20261229.csv`, run:
+
+```powershell
+python scripts\etl_str_sites.py
+```
+
+The converter includes all instrument types and omits repeated rows with the
+same instrument summary ID. It reads the location and date columns before the
+free-text notes, which are excluded from the map. The year filter includes the
+deployment year and every year covered by the valid-data period; records with
+no dates remain visible under All Years. An STR archive is a regional match,
+not confirmation that it contains the selected record, instrument, or year.
+Commit the updated source and GeoJSON files to publish them.
 
 ## Resources
 
