@@ -19,6 +19,15 @@
     return Object.fromEntries(kinds.map(kind => [kind, site[kind].length > 0]));
   }
 
+  function depthCategory(value) {
+    if (value === null || value === undefined || String(value).trim() === '') return 'unknown';
+    const meters = Number(value);
+    if (!Number.isFinite(meters) || meters < 0) return 'unknown';
+    if (meters < 6.096) return 'shallow';
+    if (meters <= 18.288) return 'middle';
+    return 'deep';
+  }
+
   function summarizeCau(records, allowedFlags) {
     const groups = new Map();
     records.forEach(record => {
@@ -154,5 +163,5 @@
   }
 
   window.OccObservations = { summarizeCau, observationAvailability, flagLabels, parseStrCsv,
-    summarizeStr, strIndexFromManifest, fetchStrIndex };
+    summarizeStr, strIndexFromManifest, fetchStrIndex, depthCategory };
 })();

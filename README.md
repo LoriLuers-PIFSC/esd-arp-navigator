@@ -27,6 +27,18 @@ The site is built with MapLibre GL JS, Esri World Imagery, and vanilla JavaScrip
 
 For a new project, see [How to add a dataset](how-to-add-data.md).
 
+### Map depth markers
+
+The default marker style is region-colored circles. The optional Depth (feet)
+style uses recorded site depths from `depth_m` or `site_depth_m` (meters):
+green circles below 20 ft,
+yellow squares from 20 through 60 ft inclusive, and red triangles above 60 ft.
+Missing, invalid, or negative depths use gray circles. Projects without
+recorded site depths, including the current STR deployment-location export,
+also use gray circles; deployment depths are not inferred. The Map markers
+selector switches back to region-colored circles. Region, year, search, and
+record selection work with either style.
+
 ## Prerequisites
 * A standard modern web browser (Chrome, Firefox, Safari, Edge)
 * [Git](https://git-scm.com/)

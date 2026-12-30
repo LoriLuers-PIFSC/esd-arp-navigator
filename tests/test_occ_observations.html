@@ -17,6 +17,12 @@
       if (!condition) throw new Error(message);
     }
     try {
+      [[0, 'shallow'], ['5', 'shallow'], [6.0959, 'shallow'], [6.096, 'middle'],
+        [18.288, 'middle'], [18.2881, 'deep'], ['24.1', 'deep'], [null, 'unknown'],
+        [undefined, 'unknown'], ['', 'unknown'], [' ', 'unknown'], ['bad', 'unknown'],
+        [-1, 'unknown'], [Infinity, 'unknown']].forEach(([depth, expected]) => {
+        check(OccObservations.depthCategory(depth) === expected, `Incorrect depth category for ${depth}`);
+      });
       const standard = OccObservations.summarizeCau(records, [0, 2, 5]);
       check(standard.length === 3, 'Periods must remain separate');
       check(Math.abs(standard[0].mean - 0.017) < 1e-10, 'Units must be equally weighted');

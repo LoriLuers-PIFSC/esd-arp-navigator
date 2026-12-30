@@ -305,6 +305,21 @@
         </div>
 
         <div class="filter-group">
+          <label for="marker-style">Map markers</label>
+          <select id="marker-style" class="search-input" disabled>
+            <option value="region">Region colors</option>
+            <option value="depth">Depth (feet)</option>
+          </select>
+          <div id="depth-legend" hidden style="font-size: 0.75rem; line-height: 1.8; margin-top: 8px;">
+            <div><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="#16a34a"/></svg> Green circle: &lt;20 ft</div>
+            <div><svg width="16" height="16" aria-hidden="true"><rect x="2" y="2" width="12" height="12" fill="#facc15"/></svg> Yellow square: 20–60 ft</div>
+            <div><svg width="16" height="16" aria-hidden="true"><path d="M8 1 L15 14 L1 14 Z" fill="#dc2626"/></svg> Red triangle: &gt;60 ft</div>
+            <div><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="#94a3b8"/></svg> Gray circle: depth not recorded</div>
+            <div>Recorded meter depths are converted to feet. Instrument deployment depth is not inferred.</div>
+          </div>
+        </div>
+
+        <div class="filter-group">
           <label id="year-label" for="year-select">Site Year</label>
           <select id="year-select" class="search-input" disabled>
             <option value="">All Years</option>
@@ -548,6 +563,13 @@
     }
 
     // Load Data
+    function prepareSiteMarkers(sites) {
+      return { ...sites, features: sites.features.map(feature => ({ ...feature, properties: {
+        ...feature.properties,
+        depth_category: OccObservations.depthCategory(feature.properties.depth_m ?? feature.properties.site_depth_m)
+      } })) };
+    }
+
     Promise.all([
       fetchJSON('data/projects_config.json'),
       fetchJSON('data/occ_sites.geojson'),
@@ -558,7 +580,7 @@
       projects = config.project_groups;
       currentProject = projects.find(project => project.id === 'ncrmp_occ');
       if (!currentProject) throw new Error('OCC project configuration is missing');
-      currentGeoJSON = sitesData;
+      currentGeoJSON = prepareSiteMarkers(sitesData);
       accessionLookup = accData;
       if (!deploymentData.by_site || typeof deploymentData.by_site !== 'object') {
         throw new Error('OCC deployment data is invalid');
@@ -569,6 +591,7 @@
       applyFilters();
       document.getElementById('project-select').value = currentProject.id;
       document.getElementById('project-select').disabled = false;
+      document.getElementById('marker-style').disabled = false;
     }).catch(err => {
       console.error('Error loading data:', err);
       showLoadError(`Unable to load dashboard data: ${err.message}`);
@@ -593,7 +616,7 @@
       map.setLayoutProperty('occ-sites-circle', 'visibility', 'none');
       let sourceChanged = false;
       try {
-        const sites = await fetchJSON(project.site_data_url);
+        const sites = prepareSiteMarkers(await fetchJSON(project.site_data_url));
         sourceChanged = true;
         await setSiteData(sites);
         currentProject = project;
@@ -649,29 +672,60 @@
         data: currentGeoJSON
       });
 
-      // Point Layer
+      function addMarker(name, shape, color) {
+        const canvas = document.createElement('canvas');
+        canvas.width = canvas.height = 32;
+        const context = canvas.getContext('2d');
+        context.fillStyle = color;
+        context.strokeStyle = '#ffffff';
+        context.lineWidth = 2;
+        context.beginPath();
+        if (shape === 'triangle') {
+          context.moveTo(16, 3);
+          context.lineTo(29, 28);
+          context.lineTo(3, 28);
+          context.closePath();
+        } else if (shape === 'square') {
+          context.rect(4, 4, 24, 24);
+        } else {
+          context.arc(16, 16, 13, 0, 2 * Math.PI);
+        }
+        context.fill();
+        context.stroke();
+        map.addImage(name, context.getImageData(0, 0, 32, 32), { pixelRatio: 2 });
+      }
+      addMarker('depth-shallow', 'circle', '#16a34a');
+      addMarker('depth-middle', 'square', '#facc15');
+      addMarker('depth-deep', 'triangle', '#dc2626');
+      addMarker('depth-unknown', 'circle', '#94a3b8');
+      Object.entries(REGION_COLORS).forEach(([region, color]) => addMarker(`region-${region}`, 'circle', color));
+      const regionMarkerImages = [
+        'match', ['get', 'region'],
+        'PRIAs', 'region-PRIAs', 'PRIA', 'region-PRIA',
+        'MARIAN', 'region-MARIAN', 'MHI', 'region-MHI',
+        'NWHI', 'region-NWHI', 'AMSM', 'region-AMSM',
+        'SAMOA', 'region-SAMOA', 'CT', 'region-CT', 'region-DEFAULT'
+      ];
+
       map.addLayer({
         id: 'occ-sites-circle',
-        type: 'circle',
+        type: 'symbol',
         source: 'occ-sites',
-        paint: {
-          'circle-radius': ['interpolate', ['linear'], ['zoom'], 2, 4, 8, 8, 14, 12],
-          'circle-color': [
-            'match',
-            ['get', 'region'],
-            'PRIAs', REGION_COLORS.PRIAs,
-            'PRIA', REGION_COLORS.PRIA,
-            'MARIAN', REGION_COLORS.MARIAN,
-            'MHI', REGION_COLORS.MHI,
-            'NWHI', REGION_COLORS.NWHI,
-            'AMSM', REGION_COLORS.AMSM,
-            'SAMOA', REGION_COLORS.SAMOA,
-            'CT', REGION_COLORS.CT,
-            REGION_COLORS.DEFAULT
-          ],
-          'circle-stroke-width': 1.5,
-          'circle-stroke-color': '#ffffff'
+        layout: {
+          'icon-image': regionMarkerImages,
+          'icon-size': ['interpolate', ['linear'], ['zoom'], 2, 0.5, 8, 1, 14, 1.5],
+          'icon-allow-overlap': true,
+          'icon-ignore-placement': true
         }
+      });
+
+      document.getElementById('marker-style').addEventListener('change', event => {
+        sitePopup.remove();
+        const isDepth = event.target.value === 'depth';
+        document.getElementById('depth-legend').hidden = !isDepth;
+        map.setLayoutProperty('occ-sites-circle', 'icon-image', isDepth
+          ? ['concat', 'depth-', ['get', 'depth_category']]
+          : regionMarkerImages);
       });
 
       // Hover Popup
