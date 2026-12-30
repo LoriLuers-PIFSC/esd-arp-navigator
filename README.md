@@ -145,10 +145,13 @@ Explore Site share the same loader; the STR badge lists the indexed year span
 and count, with every indexed year in its tooltip. A missing site shows
 "No processed data indexed", while loading failures show an explicit error.
 Availability does not imply QC approval or complete yearly coverage.
-Selecting a record under Subsurface Water Temperature (STR) also shows the
-STR badge and Explore Site link in Station Details, using the record's OCC
-site ID. The explorer shows all indexed years for that site, not just the
-selected deployment. Other projects do not show this section.
+Selecting a record under Subsurface Water Temperature (STR), Carbonate Budget
+Surveys, or Diel Suite Deployments also shows the STR badge and Explore Site
+link in Station Details, using the record's OCC site ID. The explorer shows
+existing OCC observations and all indexed STR years for that site, not just
+the selected survey or deployment. This does not add visualizations of the
+carbonate-budget survey or diel instrument records themselves. Other projects
+do not show this section.
 The filename convention is `{base_url}/{year}/{site_id}_{year}_hourly.csv`.
 The preview does not scan the bucket or modify the all-sites STR processing.
 After processing publishes new hourly files and updates the manifest, reload

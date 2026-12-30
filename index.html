@@ -421,7 +421,7 @@
             <p style="font-size: 0.75rem; color: var(--slate-600); margin-bottom: 8px;">Mean by deployment–recovery period; standard QC (flags 0, 2, 5).</p>
             <div id="occ-cau-summary" style="font-size: 0.85rem;" aria-live="polite"></div>
           </section>
-          <section data-occ-or-str style="margin-top: 20px;">
+          <section data-explore-site style="margin-top: 20px;">
             <h4 style="font-size: 0.9rem; margin-top: 20px;">Explore Site Data</h4>
             <div id="occ-observation-availability" data-occ-only class="observation-availability" role="status">Loading data availability...</div>
             <div id="occ-str-availability" class="observation-availability" role="status"></div>
@@ -438,6 +438,7 @@
   <script src="js/occ-observations.js"></script>
   <script>
     // State
+    const EXPLORE_SITE_PROJECTS = ['ncrmp_occ', 'subsurface_temperature', 'carbonate_budget', 'diel_suite'];
     let currentGeoJSON = null;
     let accessionLookup = null;
     let occDeployments = null;
@@ -605,8 +606,8 @@
         document.getElementById('project-suite-info').hidden = isOCC || isLBSP;
         document.getElementById('project-suite-info').textContent = project.description;
         document.querySelectorAll('[data-occ-only]').forEach(element => element.hidden = !isOCC);
-        document.querySelectorAll('[data-occ-or-str]').forEach(element =>
-          element.hidden = !isOCC && project.id !== 'subsurface_temperature');
+        document.querySelectorAll('[data-explore-site]').forEach(element =>
+          element.hidden = !EXPLORE_SITE_PROJECTS.includes(project.id));
         document.querySelectorAll('[data-lbsp-only]').forEach(element => element.hidden = !isLBSP);
         document.getElementById('search-label').textContent = isLBSP ? 'Search Watershed or Site ID' : 'Search Island or Site ID';
         document.getElementById('search-input').placeholder = isLBSP ? 'e.g. Aua, Nuuuli, TUT-6002' : 'e.g. Tutuila, Howland, OCC-GUA...';
@@ -871,7 +872,7 @@
 
       const cauSummary = document.getElementById('occ-cau-summary');
       const availability = document.getElementById('occ-observation-availability');
-      if (isOCC || isTemperature) {
+      if (EXPLORE_SITE_PROJECTS.includes(currentProject.id)) {
         document.getElementById('explore-site-link').href = `explore-site.html?site=${encodeURIComponent(props.site_id)}`;
         const projectId = currentProject.id;
         const strAvailability = document.getElementById('occ-str-availability');
