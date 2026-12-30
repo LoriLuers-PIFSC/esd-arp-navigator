@@ -114,5 +114,45 @@
     })).sort((a, b) => a.month.localeCompare(b.month));
   }
 
-  window.OccObservations = { summarizeCau, observationAvailability, flagLabels, parseStrCsv, summarizeStr };
+  function strIndexFromManifest(manifest, baseUrl) {
+    if (!manifest || typeof manifest !== 'object' || Array.isArray(manifest)
+        || typeof baseUrl !== 'string' || !baseUrl.startsWith('https://storage.googleapis.com/')) {
+      throw new Error('Invalid STR manifest configuration.');
+    }
+    const sites = {};
+    Object.entries(manifest).forEach(([siteId, years]) => {
+      if (!/^OCC-[A-Z0-9-]+$/.test(siteId) || !Array.isArray(years) || !years.length
+          || years.some(year => !Number.isInteger(year) || year < 1900 || year > 9998)
+          || new Set(years).size !== years.length) {
+        throw new Error(`Invalid STR manifest entry: ${siteId}.`);
+      }
+      sites[siteId] = { base_url: `${baseUrl}/${siteId}`, years: [...years].sort((a, b) => a - b) };
+    });
+    return { sites };
+  }
+
+  let strIndexPromise;
+  function fetchStrIndex() {
+    if (!strIndexPromise) {
+      strIndexPromise = (async () => {
+        const configResponse = await fetch('data/str_timeseries_index.json');
+        if (!configResponse.ok) throw new Error(`Failed to load STR index (${configResponse.status}).`);
+        const config = await configResponse.json();
+        if (typeof config.manifest_url !== 'string'
+            || !config.manifest_url.startsWith('https://storage.googleapis.com/')) {
+          throw new Error('Invalid STR manifest URL.');
+        }
+        const response = await fetch(config.manifest_url, { cache: 'no-cache', signal: AbortSignal.timeout(30000) });
+        if (!response.ok) throw new Error(`Failed to load STR manifest (${response.status}).`);
+        return strIndexFromManifest(await response.json(), config.sites_base_url);
+      })().catch(error => {
+        strIndexPromise = undefined;
+        throw error;
+      });
+    }
+    return strIndexPromise;
+  }
+
+  window.OccObservations = { summarizeCau, observationAvailability, flagLabels, parseStrCsv,
+    summarizeStr, strIndexFromManifest, fetchStrIndex };
 })();

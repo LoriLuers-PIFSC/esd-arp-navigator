@@ -1,8 +1,4 @@
 {
-  "sites": {
-    "OCC-TUT-026": {
-      "base_url": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/data_management/dataset_index/subsurface-temperature-recorder/sites/OCC-TUT-026",
-      "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022]
-    }
-  }
+  "manifest_url": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/data_management/dataset_index/subsurface-temperature-recorder/manifest.json",
+  "sites_base_url": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/data_management/dataset_index/subsurface-temperature-recorder/sites"
 }

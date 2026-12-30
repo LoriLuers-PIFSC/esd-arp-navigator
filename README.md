@@ -16,7 +16,7 @@ The tool provides an interactive map interface to browse PIFSC ESD ARP datasets.
   * Diel suites & Carbonate Budget (CB)
   * Benthic photoquads & SfM photogrammetry (links out to the Optics Data Viewer)
   * **Explore Site:** CAU period averages and depth-aware CTD and water chemistry observations.
-  * **STR pilot preview:** OCC-TUT-026 monthly temperature overview for 2015–2022, with clickable year/month navigation, custom UTC timeframes, and hourly details.
+  * **STR time-series preview:** processed-data availability badges and monthly temperature overviews for sites in the published STR manifest, with clickable year/month navigation, custom UTC timeframes, and hourly details.
 * **Land-Based Sources of Pollution (LBSP):** monitoring sites across watersheds in American Samoa.
 * **Fish nSPC, Diel Suite, and Carbonate Budget:** survey or deployment records, with regional archive links.
 * **Subsurface Water Temperature (STR):** STR deployment locations and valid-data periods, with regional STR archive links.
@@ -136,12 +136,25 @@ no dates remain visible under All Years. An STR archive is a regional match,
 not confirmation that it contains the selected record, instrument, or year.
 Commit the updated source and GeoJSON files to publish them.
 
-The Explore Site page also includes a pilot visualization for OCC-TUT-026.
-[`data/str_timeseries_index.json`](data/str_timeseries_index.json) lists the
-available yearly files in the public Google Cloud Storage dataset index.
+The Explore Site page includes STR visualizations for sites in the published
+processing manifest.
+[`data/str_timeseries_index.json`](data/str_timeseries_index.json) configures
+the public Google Cloud Storage `manifest.json` URL and the site-file base URL.
+The manifest maps site IDs to actual available years. Station Details and
+Explore Site share the same loader; the STR badge lists the indexed year span
+and count, with every indexed year in its tooltip. A missing site shows
+"No processed data indexed", while loading failures show an explicit error.
+Availability does not imply QC approval or complete yearly coverage.
+Selecting a record under Subsurface Water Temperature (STR) also shows the
+STR badge and Explore Site link in Station Details, using the record's OCC
+site ID. The explorer shows all indexed years for that site, not just the
+selected deployment. Other projects do not show this section.
 The filename convention is `{base_url}/{year}/{site_id}_{year}_hourly.csv`.
-Only this site's 2015–2022 files are currently indexed; the preview does not
-scan the bucket or modify the all-sites STR processing.
+The preview does not scan the bucket or modify the all-sites STR processing.
+After processing publishes new hourly files and updates the manifest, reload
+the website to read the updated index. There is no local time-series index
+rebuild command. `etl_str_sites.py` remains a separate converter for
+deployment locations, not processed time-series availability.
 
 The browser reads the indexed yearly CSVs once on opening the site and keeps
 the hourly records in memory for navigation. The all-years overview plots
@@ -161,8 +174,9 @@ invalid yearly files are explicitly listed as an incomplete overview, with a
 retry button; they are not interpreted as confirmed absence of observations.
 Yearly CSV links remain available below the charts.
 
-To add processed years or sites, update the STR time-series index only after
-their hourly CSVs are published. The CSV must contain `hour_utc`,
+To add processed years or sites, publish their hourly CSVs and update the
+processing manifest. Change the local STR index configuration only if the
+manifest or site-file base URL changes. The CSV must contain `hour_utc`,
 `temp_mean_c`, `temp_min_c`, `temp_max_c`, and `n_obs`; timestamps must be
 unique UTC hours within the indexed year. Browser access depends on the
 bucket allowing cross-origin reads. This remains separate from the STR

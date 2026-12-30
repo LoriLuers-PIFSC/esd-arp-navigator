@@ -363,10 +363,7 @@
   async function loadStrPilot(siteId) {
     const status = byId('str-status');
     try {
-      const response = await fetch('data/str_timeseries_index.json');
-      if (!response.ok) throw new Error(`Failed to load STR index (${response.status}).`);
-      const index = await response.json();
-      if (!index.sites || typeof index.sites !== 'object') throw new Error('Invalid STR index.');
+      const index = await OccObservations.fetchStrIndex();
       const site = index.sites[siteId];
       if (!site) return;
       byId('str-pilot-section').hidden = false;

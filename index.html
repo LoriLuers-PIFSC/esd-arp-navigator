@@ -420,8 +420,11 @@
             <h4 style="font-size: 0.9rem; margin-bottom: 8px;">CAU Calcification Rates</h4>
             <p style="font-size: 0.75rem; color: var(--slate-600); margin-bottom: 8px;">Mean by deployment–recovery period; standard QC (flags 0, 2, 5).</p>
             <div id="occ-cau-summary" style="font-size: 0.85rem;" aria-live="polite"></div>
+          </section>
+          <section data-occ-or-str style="margin-top: 20px;">
             <h4 style="font-size: 0.9rem; margin-top: 20px;">Explore Site Data</h4>
-            <div id="occ-observation-availability" class="observation-availability" role="status">Loading data availability...</div>
+            <div id="occ-observation-availability" data-occ-only class="observation-availability" role="status">Loading data availability...</div>
+            <div id="occ-str-availability" class="observation-availability" role="status"></div>
             <p style="font-size: 0.75rem; color: var(--slate-600); margin-bottom: 12px;">Based on current site records, not a complete archive inventory. Records may not pass QC.</p>
             <a id="explore-site-link" class="explore-site-button" href="explore-site.html"><i data-lucide="chart-no-axes-combined" aria-hidden="true"></i>Explore Site <span aria-hidden="true">&rarr;</span></a>
           </section>
@@ -602,6 +605,8 @@
         document.getElementById('project-suite-info').hidden = isOCC || isLBSP;
         document.getElementById('project-suite-info').textContent = project.description;
         document.querySelectorAll('[data-occ-only]').forEach(element => element.hidden = !isOCC);
+        document.querySelectorAll('[data-occ-or-str]').forEach(element =>
+          element.hidden = !isOCC && project.id !== 'subsurface_temperature');
         document.querySelectorAll('[data-lbsp-only]').forEach(element => element.hidden = !isLBSP);
         document.getElementById('search-label').textContent = isLBSP ? 'Search Watershed or Site ID' : 'Search Island or Site ID';
         document.getElementById('search-input').placeholder = isLBSP ? 'e.g. Aua, Nuuuli, TUT-6002' : 'e.g. Tutuila, Howland, OCC-GUA...';
@@ -866,8 +871,34 @@
 
       const cauSummary = document.getElementById('occ-cau-summary');
       const availability = document.getElementById('occ-observation-availability');
-      if (isOCC) {
+      if (isOCC || isTemperature) {
         document.getElementById('explore-site-link').href = `explore-site.html?site=${encodeURIComponent(props.site_id)}`;
+        const projectId = currentProject.id;
+        const strAvailability = document.getElementById('occ-str-availability');
+        strAvailability.textContent = 'Loading STR availability...';
+        OccObservations.fetchStrIndex().then(index => {
+          if (requestId !== drawerRequestId || currentProject.id !== projectId) return;
+          const years = index.sites[props.site_id]?.years || [];
+          const badge = document.createElement('span');
+          badge.className = `observation-badge${years.length ? ' available' : ''}`;
+          const icon = document.createElement('i');
+          icon.setAttribute('data-lucide', years.length ? 'circle-check' : 'circle-minus');
+          icon.setAttribute('aria-hidden', 'true');
+          const yearLabel = years.length === 1 ? String(years[0]) : `${years[0]}–${years[years.length - 1]}`;
+          badge.append(icon, document.createTextNode(years.length
+            ? `STR: Processed data indexed · ${yearLabel} (${years.length} years)`
+            : 'STR: No processed data indexed'));
+          if (years.length) badge.title = `Indexed years: ${years.join(', ')}. Availability does not imply QC approval or complete yearly coverage.`;
+          strAvailability.replaceChildren(badge);
+          lucide.createIcons();
+        }).catch(error => {
+          console.error('Error loading STR availability:', error);
+          if (requestId === drawerRequestId && currentProject.id === projectId) {
+            strAvailability.textContent = `Unable to load STR availability: ${error.message}`;
+          }
+        });
+      }
+      if (isOCC) {
         cauSummary.textContent = 'Loading CAU observations...';
         availability.textContent = 'Loading data availability...';
         fetchSiteObservations().then(sites => {

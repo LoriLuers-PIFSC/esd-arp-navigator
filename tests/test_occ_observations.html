@@ -51,6 +51,19 @@
       check(monthly[1].observations === 13 && monthly[1].missingCounts === 1, 'Distinguish absent counts from recorded zero');
       check(OccObservations.summarizeStr([{ time: hourly[0].time, mean: null, min: null,
         max: null, observations: null }])[0].mean === null, 'Do not invent an average when all values are absent');
+      const manifest = { 'OCC-TUT-026': [2022, 2015], 'OCC-AGR-001': [2009] };
+      const strIndex = OccObservations.strIndexFromManifest(manifest, 'https://storage.googleapis.com/example/sites');
+      check(strIndex.sites['OCC-TUT-026'].years.join(',') === '2015,2022', 'Sort actual indexed years without filling gaps');
+      check(strIndex.sites['OCC-AGR-001'].base_url.endsWith('/OCC-AGR-001'), 'Build URLs for every published site');
+      check(!strIndex.sites['OCC-NONE-001'], 'An unindexed site must not gain STR availability');
+      check(manifest['OCC-TUT-026'][0] === 2022, 'Do not mutate the published manifest');
+      [null, [], { 'OCC-TUT-026': [] }, { 'OCC-TUT-026': ['2022'] },
+        { 'OCC-TUT-026': [2022, 2022] }, { '../bad': [2022] }].forEach(invalid => {
+        let rejected = false;
+        try { OccObservations.strIndexFromManifest(invalid, 'https://storage.googleapis.com/example/sites'); }
+        catch (error) { rejected = true; }
+        check(rejected, 'Reject invalid manifests rather than reporting false availability');
+      });
       [
         '', csvHeader + '2020-03-01T00:00:00Z,20,21,19,12',
         csvHeader + '2020-02-30T00:00:00Z,20,19,21,12',
