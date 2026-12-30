@@ -141,6 +141,18 @@
   }
 
   let strIndexPromise;
+  function storageMediaUrl(publicUrl) {
+    const url = new URL(publicUrl);
+    const parts = url.pathname.slice(1).split('/');
+    const bucket = parts.shift();
+    const object = decodeURIComponent(parts.join('/'));
+    if (url.protocol !== 'https:' || url.hostname !== 'storage.googleapis.com'
+        || !bucket || !object || url.search || url.hash) {
+      throw new Error('Invalid public Cloud Storage object URL.');
+    }
+    return `https://storage.googleapis.com/storage/v1/b/${encodeURIComponent(bucket)}/o/${encodeURIComponent(object)}?alt=media`;
+  }
+
   function fetchStrIndex() {
     if (!strIndexPromise) {
       strIndexPromise = (async () => {
@@ -151,7 +163,9 @@
             || !config.manifest_url.startsWith('https://storage.googleapis.com/')) {
           throw new Error('Invalid STR manifest URL.');
         }
-        const response = await fetch(config.manifest_url, { cache: 'no-cache', signal: AbortSignal.timeout(30000) });
+        const response = await fetch(storageMediaUrl(config.manifest_url), {
+          cache: 'no-cache', credentials: 'omit', signal: AbortSignal.timeout(30000)
+        });
         if (!response.ok) throw new Error(`Failed to load STR manifest (${response.status}).`);
         return strIndexFromManifest(await response.json(), config.sites_base_url);
       })().catch(error => {
@@ -163,5 +177,5 @@
   }
 
   window.OccObservations = { summarizeCau, observationAvailability, flagLabels, parseStrCsv,
-    summarizeStr, strIndexFromManifest, fetchStrIndex, depthCategory };
+    summarizeStr, strIndexFromManifest, fetchStrIndex, depthCategory, storageMediaUrl };
 })();

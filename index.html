@@ -103,6 +103,9 @@
     }
     .pill:hover { border-color: var(--primary); color: var(--primary); }
     .pill.active { background: var(--primary); color: var(--white); border-color: var(--primary); }
+    .availability-badge { background: var(--slate-100); color: var(--slate-600); }
+    .availability-badge[aria-pressed="true"] { background: var(--primary); color: var(--white); border-color: var(--primary); }
+    .availability-badge:disabled { opacity: 0.5; cursor: default; }
 
     .search-input {
       width: 100%;
@@ -327,6 +330,22 @@
           <div id="year-help" style="font-size: 0.75rem; color: var(--slate-600); margin-top: 4px;">No site years available for this project.</div>
         </div>
 
+        <!-- Site-wide Data Availability -->
+        <div id="availability-filter-group" class="filter-group" data-occ-only>
+          <label id="availability-filter-label">Data availability</label>
+          <fieldset id="availability-filters" class="pills-container" disabled aria-labelledby="availability-filter-label" style="border: 0; padding: 0; margin: 0;">
+            <button type="button" class="pill availability-badge" value="ctd" aria-pressed="false">CTD</button>
+            <button type="button" class="pill availability-badge" value="water" aria-pressed="false">H2O</button>
+            <button type="button" class="pill availability-badge" value="str" aria-pressed="false">STR</button>
+            <button type="button" class="pill availability-badge" value="carbonate" aria-pressed="false">Carb Budgets</button>
+            <button type="button" class="pill availability-badge" value="diel" aria-pressed="false">Diel Suite</button>
+            <button type="button" class="pill availability-badge" value="cau" aria-pressed="false">CAU</button>
+          </fieldset>
+          <div style="font-size: 0.75rem; color: var(--slate-600); margin-top: 4px;">Sites must have every selected type</div>
+          <p id="availability-filter-status" role="status" style="font-size: 0.75rem;">Loading data availability...</p>
+          <button id="availability-filter-retry" class="pill" type="button" hidden>Retry availability</button>
+        </div>
+
         <!-- Search by Island / Site ID -->
         <div class="filter-group">
           <label id="search-label">Search Island or Site ID</label>
@@ -466,6 +485,8 @@
     let selectedYear = null;
     let searchQuery = '';
     let overlappingFeatures = [];
+    let availabilityBySite = new Map();
+    let selectedDataTypes = [];
 
     // Region Color Palette
     const REGION_COLORS = {
@@ -528,6 +549,56 @@
       }
       return siteObservationsPromise;
     }
+
+    async function loadAvailabilityFilters() {
+      const controls = document.getElementById('availability-filters');
+      const status = document.getElementById('availability-filter-status');
+      const retry = document.getElementById('availability-filter-retry');
+      controls.disabled = true;
+      retry.hidden = true;
+      status.textContent = 'Loading data availability...';
+      try {
+        const [observations, strIndex, carbonate, diel] = await Promise.all([
+          fetchSiteObservations(), OccObservations.fetchStrIndex(),
+          fetchJSON('data/carb_budgets_sites.geojson'), fetchJSON('data/diel_suite_sites.geojson')
+        ]);
+        const availability = new Map();
+        Object.entries(observations).forEach(([siteId, site]) => {
+          availability.set(siteId, { ...OccObservations.observationAvailability(site), str: false });
+        });
+        Object.keys(strIndex.sites).forEach(siteId => {
+          availability.set(siteId, { ...(availability.get(siteId) || { ctd: false, water: false }), str: true });
+        });
+        [['carbonate', carbonate], ['diel', diel]].forEach(([kind, data]) => {
+          if (!Array.isArray(data.features)) throw new Error(`Invalid ${kind} site records.`);
+          data.features.forEach(feature => {
+            const siteId = feature.properties?.site_id;
+            if (typeof siteId !== 'string' || !siteId.trim()) throw new Error(`Missing ${kind} site ID.`);
+            availability.set(siteId, { ...availability.get(siteId), [kind]: true });
+          });
+        });
+        availabilityBySite = availability;
+        controls.disabled = false;
+        status.textContent = 'Explore More in Station Details';
+        applyFilters();
+      } catch (error) {
+        console.error('Error loading availability filters:', error);
+        status.textContent = `Unable to load availability filters: ${error.message}`;
+        retry.hidden = false;
+      }
+    }
+
+    document.getElementById('availability-filters').addEventListener('click', event => {
+      const button = event.target.closest('button.availability-badge');
+      if (!button || document.getElementById('availability-filters').disabled) return;
+      button.setAttribute('aria-pressed', String(button.getAttribute('aria-pressed') !== 'true'));
+      selectedDataTypes = [...document.querySelectorAll('#availability-filters button[aria-pressed="true"]')]
+        .map(button => button.value);
+      sitePopup.remove();
+      document.getElementById('detail-drawer').classList.remove('open');
+      applyFilters();
+    });
+    document.getElementById('availability-filter-retry').addEventListener('click', loadAvailabilityFilters);
 
     function showLoadError(message) {
       const error = document.getElementById('load-error');
@@ -592,6 +663,7 @@
       document.getElementById('project-select').value = currentProject.id;
       document.getElementById('project-select').disabled = false;
       document.getElementById('marker-style').disabled = false;
+      loadAvailabilityFilters();
     }).catch(err => {
       console.error('Error loading data:', err);
       showLoadError(`Unable to load dashboard data: ${err.message}`);
@@ -636,6 +708,10 @@
         document.getElementById('search-input').placeholder = isLBSP ? 'e.g. Aua, Nuuuli, TUT-6002' : 'e.g. Tutuila, Howland, OCC-GUA...';
         document.getElementById('search-input').value = '';
         searchQuery = '';
+        selectedDataTypes = [];
+        document.querySelectorAll('#availability-filters button').forEach(button => {
+          button.setAttribute('aria-pressed', 'false');
+        });
         selectedRegion = 'ALL';
         populateYears();
         document.querySelectorAll('#region-pills .pill').forEach(button => {
@@ -796,6 +872,14 @@
       if (!map.getSource('occ-sites')) return;
       
       const filters = ['all'];
+      let availableSiteIds = null;
+      if (currentProject.id === 'ncrmp_occ' && selectedDataTypes.length) {
+        availableSiteIds = new Set(currentGeoJSON.features
+          .filter(feature => selectedDataTypes.every(kind =>
+            availabilityBySite.get(feature.properties.site_id)?.[kind] === true))
+          .map(feature => feature.properties.site_id));
+        filters.push(['in', ['get', 'site_id'], ['literal', [...availableSiteIds]]]);
+      }
       if (selectedRegion !== 'ALL') {
         if (selectedRegion === 'PRIAs') {
           filters.push(['any', ['==', ['get', 'region'], 'PRIAs'], ['==', ['get', 'region'], 'PRIA']]);
@@ -824,7 +908,8 @@
         const yearMatches = selectedYear === null || (currentProject.id === 'subsurface_temperature'
           ? props.years.includes(selectedYear) : props.year === selectedYear);
         const searchMatches = !q || props.site_id.toLowerCase().includes(q) || props[locationField].toLowerCase().includes(q);
-        return regionMatches && yearMatches && searchMatches;
+        const availabilityMatches = availableSiteIds === null || availableSiteIds.has(props.site_id);
+        return regionMatches && yearMatches && searchMatches && availabilityMatches;
       }).length;
       const countLabel = ['fish_nspc', 'diel_suite', 'carbonate_budget', 'subsurface_temperature'].includes(currentProject.id) ? 'Records' : 'Sites';
       document.getElementById('station-count-badge').textContent = `${filteredCount} ${countLabel}`;

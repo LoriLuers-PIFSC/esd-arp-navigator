@@ -423,7 +423,9 @@
         status.textContent = `Loading ${years.length} yearly STR files...`;
         const results = await Promise.allSettled(years.map(async year => {
           const url = `${site.base_url}/${year}/${siteId}_${year}_hourly.csv`;
-          const response = await fetch(url, { signal: AbortSignal.timeout(30000) });
+          const response = await fetch(OccObservations.storageMediaUrl(url), {
+            credentials: 'omit', signal: AbortSignal.timeout(30000)
+          });
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
           const rows = OccObservations.parseStrCsv(await response.text());
           if (!rows.length) throw new Error('No hourly records');
@@ -441,12 +443,18 @@
             availableYears.push(years[i]);
           } else {
             console.error(`Error loading STR year ${years[i]}:`, result.reason);
-            errors.push(`${years[i]}: ${result.reason.message}`);
+            const reason = result.reason;
+            const message = reason instanceof TypeError
+              ? 'Browser could not fetch the CSV (network or cross-origin access failure)'
+              : reason.message;
+            errors.push(`${years[i]}: ${message}`);
           }
         });
         records.sort((a, b) => a.time - b.time);
         status.className = errors.length ? 'error' : '';
-        status.textContent = `${format(records.length)} hourly records loaded from ${availableYears.length} of ${years.length} indexed years.`
+        status.textContent = (availableYears.length
+          ? `${format(records.length)} hourly records loaded from ${availableYears.length} of ${years.length} indexed years.`
+          : `Unable to load any STR hourly data. The manifest lists ${years.length} years, but none of their CSVs could be read.`)
           + (errors.length ? ` Incomplete overview. Unavailable files: ${errors.join('; ')}.` : '');
         retry.hidden = !errors.length;
         retry.disabled = false;

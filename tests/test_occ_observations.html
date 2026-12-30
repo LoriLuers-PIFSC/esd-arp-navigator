@@ -63,6 +63,18 @@
       check(strIndex.sites['OCC-AGR-001'].base_url.endsWith('/OCC-AGR-001'), 'Build URLs for every published site');
       check(!strIndex.sites['OCC-NONE-001'], 'An unindexed site must not gain STR availability');
       check(manifest['OCC-TUT-026'][0] === 2022, 'Do not mutate the published manifest');
+      check(OccObservations.storageMediaUrl('https://storage.googleapis.com/example/sites/OCC-TUT-026/2015/data.csv')
+        === 'https://storage.googleapis.com/storage/v1/b/example/o/sites%2FOCC-TUT-026%2F2015%2Fdata.csv?alt=media',
+        'Read the exact public object through the CORS-supporting JSON media endpoint');
+      check(OccObservations.storageMediaUrl('https://storage.googleapis.com/example/a%20b.csv')
+        .includes('/o/a%20b.csv?alt=media'), 'Encode object paths exactly once');
+      ['https://example.com/bucket/file.csv', 'http://storage.googleapis.com/bucket/file.csv',
+        'https://storage.googleapis.com/bucket', 'https://storage.googleapis.com/bucket/file.csv?token=value']
+        .forEach(url => {
+          let rejected = false;
+          try { OccObservations.storageMediaUrl(url); } catch (error) { rejected = true; }
+          check(rejected, 'Reject invalid or authenticated source URLs');
+        });
       [null, [], { 'OCC-TUT-026': [] }, { 'OCC-TUT-026': ['2022'] },
         { 'OCC-TUT-026': [2022, 2022] }, { '../bad': [2022] }].forEach(invalid => {
         let rejected = false;

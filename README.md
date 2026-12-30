@@ -39,6 +39,25 @@ also use gray circles; deployment depths are not inferred. The Map markers
 selector switches back to region-colored circles. Region, year, search, and
 record selection work with either style.
 
+### Station data-availability filters
+
+NCRMP Permanent Sites includes CTD, H2O (water samples), STR, Carb Budgets,
+Diel Suite, and CAU toggle badges.
+Unselected badges are light; selected badges are dark. Click again to deselect,
+or use Enter/Space when focused.
+With multiple types selected, a site must have **all** selected types; clearing
+them shows all sites. These combine with region, year, and search filters and
+update both the map and count. Switching projects clears the selections, and
+other projects hide the controls.
+
+CTD/H2O/CAU availability uses linked site-observation records, matching Station
+Details; STR uses the published processing manifest. Carb Budgets and Diel Suite
+use site IDs in their survey/deployment GeoJSON files, not instrument flags or
+confirmation that processed measurements are available. These indicate site-wide
+indexed records, not a complete archive inventory, QC approval, or availability
+in a particular year. Controls remain disabled until all availability sources load.
+Loading failures are explicit and offer a retry without blocking the map.
+
 ## Prerequisites
 * A standard modern web browser (Chrome, Firefox, Safari, Edge)
 * [Git](https://git-scm.com/)
@@ -193,8 +212,13 @@ To add processed years or sites, publish their hourly CSVs and update the
 processing manifest. Change the local STR index configuration only if the
 manifest or site-file base URL changes. The CSV must contain `hour_utc`,
 `temp_mean_c`, `temp_min_c`, `temp_max_c`, and `n_obs`; timestamps must be
-unique UTC hours within the indexed year. Browser access depends on the
-bucket allowing cross-origin reads. This remains separate from the STR
+unique UTC hours within the indexed year. Browser reads use the
+Cloud Storage JSON API media endpoint, which supports cross-origin browser
+reads independently of bucket XML API CORS configuration. The manifest and
+hourly CSVs are fetched without credentials; source download links retain the
+public object URLs. If no yearly CSV can be fetched, the explorer explicitly
+reports a load failure rather than implying that no observations exist.
+This remains separate from the STR
 deployment-location index and works on the static GitHub Pages site.
 
 ## Resources
