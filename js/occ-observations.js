@@ -54,5 +54,65 @@
     }).sort((a, b) => a.start.localeCompare(b.start) || a.end.localeCompare(b.end));
   }
 
-  window.OccObservations = { summarizeCau, observationAvailability, flagLabels };
+  function parseStrCsv(text) {
+    if (!text.trim()) throw new Error('The STR CSV is empty.');
+    const lines = text.replace(/^\uFEFF/, '').trim().split(/\r?\n/);
+    const headers = lines.shift().split(',').map(value => value.trim());
+    const required = ['hour_utc', 'temp_mean_c', 'temp_min_c', 'temp_max_c', 'n_obs'];
+    const columns = Object.fromEntries(required.map(name => [name, headers.indexOf(name)]));
+    if (required.some(name => columns[name] < 0)) {
+      throw new Error(`The CSV must include ${required.join(', ')}.`);
+    }
+    const times = new Set();
+    return lines.filter(line => line.trim()).map((line, index) => {
+      const fields = line.split(',');
+      if (fields.length !== headers.length) {
+        throw new Error(`Unexpected number of columns on CSV line ${index + 2}.`);
+      }
+      const timestamp = fields[columns.hour_utc].trim();
+      const time = /^\d{4}-\d{2}-\d{2}T\d{2}:00:00Z$/.test(timestamp) ? Date.parse(timestamp) : NaN;
+      const number = name => {
+        const value = fields[columns[name]].trim();
+        return value === '' ? null : Number(value);
+      };
+      const mean = number('temp_mean_c'), min = number('temp_min_c'), max = number('temp_max_c');
+      const observations = number('n_obs');
+      if (!Number.isFinite(time) || new Date(time).toISOString().slice(0, 19) + 'Z' !== timestamp
+          || [mean, min, max, observations].some(value => value !== null && !Number.isFinite(value))) {
+        throw new Error(`Invalid value on CSV line ${index + 2}.`);
+      }
+      if (times.has(time)) throw new Error(`Duplicate hour on CSV line ${index + 2}.`);
+      times.add(time);
+      if (observations !== null && (!Number.isInteger(observations) || observations < 0)) {
+        throw new Error(`Invalid observation count on CSV line ${index + 2}.`);
+      }
+      if (Number.isFinite(min) && Number.isFinite(max) && min > max) {
+        throw new Error(`Minimum temperature exceeds maximum on CSV line ${index + 2}.`);
+      }
+      return { time, mean, min, max, observations };
+    }).sort((a, b) => a.time - b.time);
+  }
+
+  function summarizeStr(records) {
+    const months = new Map();
+    records.forEach(row => {
+      const month = new Date(row.time).toISOString().slice(0, 7);
+      if (!months.has(month)) {
+        months.set(month, { month, total: 0, hours: 0, records: 0, min: null, max: null,
+          observations: 0, missingCounts: 0 });
+      }
+      const summary = months.get(month);
+      summary.records++;
+      if (Number.isFinite(row.mean)) { summary.total += row.mean; summary.hours++; }
+      if (Number.isFinite(row.min)) summary.min = summary.min === null ? row.min : Math.min(summary.min, row.min);
+      if (Number.isFinite(row.max)) summary.max = summary.max === null ? row.max : Math.max(summary.max, row.max);
+      if (row.observations === null) summary.missingCounts++;
+      else summary.observations += row.observations;
+    });
+    return [...months.values()].map(({ total, ...summary }) => ({
+      ...summary, mean: summary.hours ? total / summary.hours : null
+    })).sort((a, b) => a.month.localeCompare(b.month));
+  }
+
+  window.OccObservations = { summarizeCau, observationAvailability, flagLabels, parseStrCsv, summarizeStr };
 })();

@@ -18,6 +18,30 @@
     <div id="site-content" hidden>
       <p class="notice">Observations are shown at their recorded depths and UTC dates. Points are individual observations, not a continuous record.</p>
 
+      <section id="str-pilot-section" hidden>
+        <h2>STR temperature over time (pilot)</h2>
+        <p>Start with monthly summaries across all years. Click a year, then a month to explore hourly temperatures. All dates are UTC.</p>
+        <p class="notice">Monthly averages give each recorded hourly mean equal weight, not each underlying sample. Range bars show the lowest hourly minimum and highest hourly maximum. Missing months are not interpolated; partial months are included.</p>
+        <div class="controls">
+          <label>Year <select id="str-year" disabled><option value="">All years</option></select></label>
+          <label>Month <select id="str-month" disabled><option value="">All months</option></select></label>
+          <button id="str-all-years" type="button" disabled>All years</button>
+        </div>
+        <div id="str-years" class="timeline-buttons" aria-label="Explore a year"></div>
+        <form id="str-range" class="controls">
+          <label>Start date (UTC) <input id="str-start" type="date" required disabled></label>
+          <label>End date (UTC) <input id="str-end" type="date" required disabled></label>
+          <button id="str-apply-range" type="submit" disabled>Explore timeframe</button>
+        </form>
+        <p id="str-range-error" class="error" role="alert"></p>
+        <p id="str-status" role="status">Loading STR yearly data...</p>
+        <button id="str-retry" type="button" hidden>Retry yearly files</button>
+        <p id="str-breadcrumb"></p>
+        <div id="str-overview" aria-live="polite"></div>
+        <div id="str-results" aria-live="polite"></div>
+        <details><summary>Yearly source CSVs</summary><ul id="str-sources"></ul></details>
+      </section>
+
       <section>
         <h2>CAU calcification rates</h2>
         <p>Mean per deployment–recovery period in g cm⁻² yr⁻¹. Rates for the same unit are averaged first; units then receive equal weight.</p>

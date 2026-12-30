@@ -16,6 +16,7 @@ The tool provides an interactive map interface to browse PIFSC ESD ARP datasets.
   * Diel suites & Carbonate Budget (CB)
   * Benthic photoquads & SfM photogrammetry (links out to the Optics Data Viewer)
   * **Explore Site:** CAU period averages and depth-aware CTD and water chemistry observations.
+  * **STR pilot preview:** OCC-TUT-026 monthly temperature overview for 2015–2022, with clickable year/month navigation, custom UTC timeframes, and hourly details.
 * **Land-Based Sources of Pollution (LBSP):** monitoring sites across watersheds in American Samoa.
 * **Fish nSPC, Diel Suite, and Carbonate Budget:** survey or deployment records, with regional archive links.
 * **Subsurface Water Temperature (STR):** STR deployment locations and valid-data periods, with regional STR archive links.
@@ -134,6 +135,38 @@ deployment year and every year covered by the valid-data period; records with
 no dates remain visible under All Years. An STR archive is a regional match,
 not confirmation that it contains the selected record, instrument, or year.
 Commit the updated source and GeoJSON files to publish them.
+
+The Explore Site page also includes a pilot visualization for OCC-TUT-026.
+[`data/str_timeseries_index.json`](data/str_timeseries_index.json) lists the
+available yearly files in the public Google Cloud Storage dataset index.
+The filename convention is `{base_url}/{year}/{site_id}_{year}_hourly.csv`.
+Only this site's 2015–2022 files are currently indexed; the preview does not
+scan the bucket or modify the all-sites STR processing.
+
+The browser reads the indexed yearly CSVs once on opening the site and keeps
+the hourly records in memory for navigation. The all-years overview plots
+monthly averages of recorded hourly means, equally weighted by hour, with
+bars from the lowest hourly minimum to the highest hourly maximum. These are
+not sample-count-weighted averages. Missing months are not interpolated;
+partial months contribute only their recorded hours. Monthly point details
+include the number of hourly means versus calendar hours and source sample
+counts, identifying missing counts separately.
+
+Click a year button or use the year selector, then click or keyboard-activate
+a monthly point to show hourly means, within-hour minimum–maximum ranges,
+and the source records. All Years resets the view. Custom start/end dates
+are UTC and include the entire end date; ranges of up to 31 days also show
+hourly details, while longer ranges show monthly summaries. Unavailable or
+invalid yearly files are explicitly listed as an incomplete overview, with a
+retry button; they are not interpreted as confirmed absence of observations.
+Yearly CSV links remain available below the charts.
+
+To add processed years or sites, update the STR time-series index only after
+their hourly CSVs are published. The CSV must contain `hour_utc`,
+`temp_mean_c`, `temp_min_c`, `temp_max_c`, and `n_obs`; timestamps must be
+unique UTC hours within the indexed year. Browser access depends on the
+bucket allowing cross-origin reads. This remains separate from the STR
+deployment-location index and works on the static GitHub Pages site.
 
 ## Resources
 

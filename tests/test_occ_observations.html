@@ -35,6 +35,32 @@
       let invalidRejected = false;
       try { OccObservations.observationAvailability({ cau: [], ctd: [] }); } catch (error) { invalidRejected = true; }
       check(invalidRejected, 'Malformed site records must not be reported as unavailable');
+      const csvHeader = 'hour_utc,temp_mean_c,temp_min_c,temp_max_c,n_obs\n';
+      const hourly = OccObservations.parseStrCsv(csvHeader
+        + '2020-03-01T00:00:00Z,0,0,1,1\n'
+        + '2020-02-29T23:00:00Z,30,29,31,12\n'
+        + '2020-03-01T01:00:00Z,20,19,21,12\n'
+        + '2020-03-01T02:00:00Z,,,,\n'
+        + '2020-05-01T00:00:00Z,25,24,26,0');
+      check(hourly[0].time === Date.parse('2020-02-29T23:00:00Z'), 'Sort hourly records by UTC date');
+      const monthly = OccObservations.summarizeStr(hourly);
+      check(monthly.map(row => row.month).join(',') === '2020-02,2020-03,2020-05', 'Preserve missing months and UTC boundaries');
+      check(monthly[1].mean === 10, 'Weight hourly means equally, not by underlying sample count');
+      check(monthly[1].hours === 2 && monthly[1].records === 3, 'Do not treat missing temperature as zero');
+      check(monthly[1].min === 0 && monthly[1].max === 21, 'Preserve zero and monthly temperature extrema');
+      check(monthly[1].observations === 13 && monthly[1].missingCounts === 1, 'Distinguish absent counts from recorded zero');
+      check(OccObservations.summarizeStr([{ time: hourly[0].time, mean: null, min: null,
+        max: null, observations: null }])[0].mean === null, 'Do not invent an average when all values are absent');
+      [
+        '', csvHeader + '2020-03-01T00:00:00Z,20,21,19,12',
+        csvHeader + '2020-02-30T00:00:00Z,20,19,21,12',
+        csvHeader + '2020-03-01T00:00:00Z,20,19,21,-1',
+        csvHeader + '2020-03-01T00:00:00Z,20,19,21,12\n2020-03-01T00:00:00Z,20,19,21,12'
+      ].forEach(csv => {
+        let rejected = false;
+        try { OccObservations.parseStrCsv(csv); } catch (error) { rejected = true; }
+        check(rejected, 'Reject malformed STR input instead of showing misleading summaries');
+      });
       document.getElementById('result').textContent = 'PASS';
     } catch (error) {
       document.getElementById('result').textContent = `FAIL: ${error.message}`;
